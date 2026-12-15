@@ -1,0 +1,9 @@
+case,decision,certified_lower,certified_lower_exact,physical_cap,detail
+on_grid,finite-grid compatible,0,0,2,"Exact zero-residual positive witness, q=0.5"
+off_grid,grid restriction only,0.0102564102564,2/195,2,Exact physical witness q=0.4; grid dual polynomial separates
+rapid_mode,grid restriction only,0.163636363636,9/55,5,Exact physical witness q=0.01; no fastest-rate cutoff
+insufficient_stiffness,physical cap restriction,0.1,1/10,1.5,Uncapped positive witness; tangent of 2/(1+q) certifies cap rejection
+signed_spectrum,positivity restriction,0.1,1/10,not needed,Signed two-atom witness; m1-m0>0 excludes all positive spectra
+nonproportional_response,linear architecture restriction,0.01,1/100,not needed,Violation of exact amplitude superposition; no linear moment witness
+uncertain_response,optimistic compatibility; robust status mixed,0,0,2,Nominal rejection and allowed exact compatible realization coexist; not robust rejection
+bounded_small_uncertainty,robust architecture rejection,0.005,1/200,not needed,Uniform perturbation allowance preserves rejection

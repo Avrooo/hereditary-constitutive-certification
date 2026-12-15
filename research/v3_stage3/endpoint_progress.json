@@ -1,0 +1,1158 @@
+[
+  {
+    "q": "1/25",
+    "T": 2,
+    "status": "certified",
+    "lower": 0.0,
+    "upper": 3.030758360261112e-10,
+    "gap": 6.040758360261112e-10,
+    "rounded_lower": "0",
+    "rounded_upper": "1426503655041/687194767360000000000000",
+    "rounding": "301/1000000000000",
+    "seconds": 0.05364651700006107,
+    "iterations": 4,
+    "rows": 2,
+    "rates": 12,
+    "history": [
+      {
+        "rows": 2,
+        "rates": 9,
+        "gap": 0.00284038831525,
+        "spectral_splits": 50,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 9.790557333e-13,
+        "spectral_defect": 0.008260825565219067
+      },
+      {
+        "rows": 2,
+        "rates": 10,
+        "gap": 0.001218564881000287,
+        "spectral_splits": 44,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 9.631634690730404e-13,
+        "spectral_defect": 0.0021913111022418157
+      },
+      {
+        "rows": 2,
+        "rates": 11,
+        "gap": 0.0003426799743544369,
+        "spectral_splits": 40,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 7.078570550004737e-13,
+        "spectral_defect": 0.0005499412195776378
+      },
+      {
+        "rows": 2,
+        "rates": 12,
+        "gap": 2.0758360261112104e-12,
+        "spectral_splits": 0,
+        "action": "",
+        "row_defect": 0.0,
+        "master_gap": 2.0758360261112104e-12,
+        "spectral_defect": 0.0
+      }
+    ],
+    "atoms": [
+      [
+        [
+          "8520781/335544320",
+          "5878125483/250000000000"
+        ],
+        [
+          "25318942043/687194767360",
+          "182718183853/1000000000000"
+        ],
+        [
+          "1/20",
+          "92010082813/1000000000000"
+        ]
+      ]
+    ],
+    "dual": null,
+    "physical_mass_upper": [
+      1.0049999999931138
+    ],
+    "caps": [
+      1.005
+    ],
+    "support_lower": "0"
+  },
+  {
+    "q": "1/25",
+    "T": 4,
+    "status": "certified",
+    "lower": 0.0,
+    "upper": 4.195727709770486e-08,
+    "gap": 4.245927709770486e-08,
+    "rounded_lower": "0",
+    "rounded_upper": "1345300656525648424605941888266721211719/32451855365842672678315602057625600000000000000",
+    "rounding": "251/500000000000",
+    "seconds": 0.08927518700011206,
+    "iterations": 8,
+    "rows": 4,
+    "rates": 16,
+    "history": [
+      {
+        "rows": 4,
+        "rates": 9,
+        "gap": 0.002840388315464375,
+        "spectral_splits": 50,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.1934307333e-12,
+        "spectral_defect": 0.008260825565219067
+      },
+      {
+        "rows": 4,
+        "rates": 10,
+        "gap": 0.0012185648813631573,
+        "spectral_splits": 44,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.3260338157271914e-12,
+        "spectral_defect": 0.0021913111022418157
+      },
+      {
+        "rows": 4,
+        "rates": 11,
+        "gap": 0.0003426799743544369,
+        "spectral_splits": 40,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 7.078570550004737e-13,
+        "spectral_defect": 0.0005499412195776378
+      },
+      {
+        "rows": 4,
+        "rates": 12,
+        "gap": 8.64599412403776e-06,
+        "spectral_splits": 24,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 2.739571456170156e-13,
+        "spectral_defect": 1.2187117903607903e-05
+      },
+      {
+        "rows": 4,
+        "rates": 13,
+        "gap": 3.0886894739013155e-06,
+        "spectral_splits": 18,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.7020126842214355e-13,
+        "spectral_defect": 3.120287396212894e-06
+      },
+      {
+        "rows": 4,
+        "rates": 14,
+        "gap": 2.1782122359146065e-07,
+        "spectral_splits": 15,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 4.5191983066620523e-13,
+        "spectral_defect": 7.986194465181538e-07
+      },
+      {
+        "rows": 4,
+        "rates": 15,
+        "gap": 1.0014719806691586e-07,
+        "spectral_splits": 13,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.8112229354582856e-13,
+        "spectral_defect": 2.0122874293781098e-07
+      },
+      {
+        "rows": 4,
+        "rates": 16,
+        "gap": 4.145527709770486e-08,
+        "spectral_splits": 11,
+        "action": "",
+        "row_defect": 0.0,
+        "master_gap": 5.533643454422668e-13,
+        "spectral_defect": 5.099936773815701e-08
+      }
+    ],
+    "atoms": [
+      [
+        [
+          "7097340071881067/180143985094819840",
+          "87470800177/1000000000000"
+        ],
+        [
+          "1812679295383673/45035996273704960",
+          "210770009877/1000000000000"
+        ]
+      ]
+    ],
+    "dual": null,
+    "physical_mass_upper": [
+      1.0000147285153003
+    ],
+    "caps": [
+      1.005
+    ],
+    "support_lower": "0"
+  },
+  {
+    "q": "1/25",
+    "T": 8,
+    "status": "certified",
+    "lower": 0.0,
+    "upper": 4.235927709770486e-08,
+    "gap": 4.326327709770486e-08,
+    "rounded_lower": "0",
+    "rounded_upper": "1345300656525648424605941888266721211719/32451855365842672678315602057625600000000000000",
+    "rounding": "113/125000000000",
+    "seconds": 0.11055971299992962,
+    "iterations": 8,
+    "rows": 8,
+    "rates": 16,
+    "history": [
+      {
+        "rows": 8,
+        "rates": 9,
+        "gap": 0.002840388315464375,
+        "spectral_splits": 50,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.1934307333e-12,
+        "spectral_defect": 0.008260825565219067
+      },
+      {
+        "rows": 8,
+        "rates": 10,
+        "gap": 0.0012185648813631573,
+        "spectral_splits": 44,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.3260338157271914e-12,
+        "spectral_defect": 0.0021913111022418157
+      },
+      {
+        "rows": 8,
+        "rates": 11,
+        "gap": 0.0003426799744090184,
+        "spectral_splits": 40,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 7.62438561466314e-13,
+        "spectral_defect": 0.0005499412195776378
+      },
+      {
+        "rows": 8,
+        "rates": 12,
+        "gap": 8.645994320272117e-06,
+        "spectral_splits": 24,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 4.701915018824109e-13,
+        "spectral_defect": 1.2187117903607903e-05
+      },
+      {
+        "rows": 8,
+        "rates": 13,
+        "gap": 3.0886894742949423e-06,
+        "spectral_splits": 18,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.7059489550909634e-13,
+        "spectral_defect": 3.120287396212894e-06
+      },
+      {
+        "rows": 8,
+        "rates": 14,
+        "gap": 2.1782132431596215e-07,
+        "spectral_splits": 15,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 5.526443321704189e-13,
+        "spectral_defect": 7.986194465181538e-07
+      },
+      {
+        "rows": 8,
+        "rates": 15,
+        "gap": 1.0014747323434155e-07,
+        "spectral_splits": 13,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 4.56289719235469e-13,
+        "spectral_defect": 2.0122874293781098e-07
+      },
+      {
+        "rows": 8,
+        "rates": 16,
+        "gap": 4.145527709770486e-08,
+        "spectral_splits": 11,
+        "action": "",
+        "row_defect": 0.0,
+        "master_gap": 5.533643454422668e-13,
+        "spectral_defect": 5.099936773815701e-08
+      }
+    ],
+    "atoms": [
+      [
+        [
+          "7097340071881067/180143985094819840",
+          "87470800177/1000000000000"
+        ],
+        [
+          "1812679295383673/45035996273704960",
+          "210770009877/1000000000000"
+        ]
+      ]
+    ],
+    "dual": null,
+    "physical_mass_upper": [
+      1.0000147285153003
+    ],
+    "caps": [
+      1.005
+    ],
+    "support_lower": "0"
+  },
+  {
+    "q": "1/100",
+    "T": 2,
+    "status": "certified",
+    "lower": 0.0,
+    "upper": 3.0302553034878833e-10,
+    "gap": 6.040255303487883e-10,
+    "rounded_lower": "0",
+    "rounded_upper": "2850680538759627/1407374883553280000000000000",
+    "rounding": "301/1000000000000",
+    "seconds": 0.05815746799999033,
+    "iterations": 5,
+    "rows": 2,
+    "rates": 13,
+    "history": [
+      {
+        "rows": 2,
+        "rates": 9,
+        "gap": 0.0081895530724,
+        "spectral_splits": 50,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 9.817678822e-13,
+        "spectral_defect": 0.008260825565219067
+      },
+      {
+        "rows": 2,
+        "rates": 10,
+        "gap": 0.000400432152227121,
+        "spectral_splits": 44,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 9.99362979818353e-13,
+        "spectral_defect": 0.0021913111022418157
+      },
+      {
+        "rows": 2,
+        "rates": 11,
+        "gap": 0.00015451855636005219,
+        "spectral_splits": 44,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 9.846289666898086e-13,
+        "spectral_defect": 0.0005291688874371802
+      },
+      {
+        "rows": 2,
+        "rates": 12,
+        "gap": 3.817580510592572e-05,
+        "spectral_splits": 44,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.2073878304062676e-12,
+        "spectral_defect": 0.00012863889232391068
+      },
+      {
+        "rows": 2,
+        "rates": 13,
+        "gap": 2.0255303487883415e-12,
+        "spectral_splits": 0,
+        "action": "",
+        "row_defect": 0.0,
+        "master_gap": 2.0255303487883415e-12,
+        "spectral_defect": 0.0
+      }
+    ],
+    "atoms": [
+      [
+        [
+          "2737/327680",
+          "31222436499/250000000000"
+        ],
+        [
+          "16641578909977/1407374883553280",
+          "87037312381/1000000000000"
+        ],
+        [
+          "8520781/335544320",
+          "3048710121/1000000000000"
+        ]
+      ]
+    ],
+    "dual": null,
+    "physical_mass_upper": [
+      1.0049999999910082
+    ],
+    "caps": [
+      1.005
+    ],
+    "support_lower": "0"
+  },
+  {
+    "q": "1/100",
+    "T": 4,
+    "status": "certified",
+    "lower": 0.0,
+    "upper": 5.0147479629640925e-08,
+    "gap": 5.0649479629640925e-08,
+    "rounded_lower": "0",
+    "rounded_upper": "18139237441199550229055665615756630113043331002240506931/365375409332725729550921208179070754913983135744000000000000000",
+    "rounding": "251/500000000000",
+    "seconds": 0.07409511900004873,
+    "iterations": 6,
+    "rows": 4,
+    "rates": 14,
+    "history": [
+      {
+        "rows": 4,
+        "rates": 9,
+        "gap": 0.00818955307243,
+        "spectral_splits": 50,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.0117678822e-12,
+        "spectral_defect": 0.008260825565219067
+      },
+      {
+        "rows": 4,
+        "rates": 10,
+        "gap": 0.00040043215238571173,
+        "spectral_splits": 44,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.1579537387920855e-12,
+        "spectral_defect": 0.0021913111022418157
+      },
+      {
+        "rows": 4,
+        "rates": 11,
+        "gap": 0.00015451855636005219,
+        "spectral_splits": 44,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 9.846289666898086e-13,
+        "spectral_defect": 0.0005291688874371802
+      },
+      {
+        "rows": 4,
+        "rates": 12,
+        "gap": 3.817580526971855e-05,
+        "spectral_splits": 44,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.3711806635817555e-12,
+        "spectral_defect": 0.00012863889232391068
+      },
+      {
+        "rows": 4,
+        "rates": 13,
+        "gap": 6.332802295509984e-07,
+        "spectral_splits": 14,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.7309805178093643e-14,
+        "spectral_defect": 6.402509834066912e-07
+      },
+      {
+        "rows": 4,
+        "rates": 14,
+        "gap": 4.9645479629640925e-08,
+        "spectral_splits": 12,
+        "action": "",
+        "row_defect": 0.0,
+        "master_gap": 2.627325223600246e-13,
+        "spectral_defect": 1.6788446365146215e-07
+      }
+    ],
+    "atoms": [
+      [
+        [
+          "2737/327680",
+          "8591408139/500000000000"
+        ],
+        [
+          "913587194192953/90071992547409920",
+          "98896500933/500000000000"
+        ]
+      ]
+    ],
+    "dual": null,
+    "physical_mass_upper": [
+      1.0002849434433427
+    ],
+    "caps": [
+      1.005
+    ],
+    "support_lower": "0"
+  },
+  {
+    "q": "1/100",
+    "T": 8,
+    "status": "certified",
+    "lower": 0.0,
+    "upper": 5.0549479629640924e-08,
+    "gap": 5.1453479629640924e-08,
+    "rounded_lower": "0",
+    "rounded_upper": "18139237441199550229055665615756630113043331002240506931/365375409332725729550921208179070754913983135744000000000000000",
+    "rounding": "113/125000000000",
+    "seconds": 0.08979748000001564,
+    "iterations": 6,
+    "rows": 8,
+    "rates": 14,
+    "history": [
+      {
+        "rows": 8,
+        "rates": 9,
+        "gap": 0.00818955307244827,
+        "spectral_splits": 50,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.030037079075e-12,
+        "spectral_defect": 0.008260825565219067
+      },
+      {
+        "rows": 8,
+        "rates": 10,
+        "gap": 0.0004004321524166296,
+        "spectral_splits": 44,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.188871603263492e-12,
+        "spectral_defect": 0.0021913111022418157
+      },
+      {
+        "rows": 8,
+        "rates": 11,
+        "gap": 0.00015451855649424226,
+        "spectral_splits": 44,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.1188190296501318e-12,
+        "spectral_defect": 0.0005291688874371802
+      },
+      {
+        "rows": 8,
+        "rates": 12,
+        "gap": 3.817580526971855e-05,
+        "spectral_splits": 44,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.3711806635817555e-12,
+        "spectral_defect": 0.00012863889232391068
+      },
+      {
+        "rows": 8,
+        "rates": 13,
+        "gap": 6.332803167384382e-07,
+        "spectral_splits": 14,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.044972449469952e-13,
+        "spectral_defect": 6.402509834066912e-07
+      },
+      {
+        "rows": 8,
+        "rates": 14,
+        "gap": 4.9645479629640925e-08,
+        "spectral_splits": 12,
+        "action": "",
+        "row_defect": 0.0,
+        "master_gap": 2.627325223600246e-13,
+        "spectral_defect": 1.6788446365146215e-07
+      }
+    ],
+    "atoms": [
+      [
+        [
+          "2737/327680",
+          "8591408139/500000000000"
+        ],
+        [
+          "913587194192953/90071992547409920",
+          "98896500933/500000000000"
+        ]
+      ]
+    ],
+    "dual": null,
+    "physical_mass_upper": [
+      1.0002849434433427
+    ],
+    "caps": [
+      1.005
+    ],
+    "support_lower": "0"
+  },
+  {
+    "q": "1/1000",
+    "T": 2,
+    "status": "certified",
+    "lower": 0.0,
+    "upper": 3.0200048639788093e-10,
+    "gap": 6.030004863978809e-10,
+    "rounded_lower": "0",
+    "rounded_upper": "2816118855428587/2814749767106560000000000000",
+    "rounding": "301/1000000000000",
+    "seconds": 0.06211480999991181,
+    "iterations": 5,
+    "rows": 2,
+    "rates": 13,
+    "history": [
+      {
+        "rows": 2,
+        "rates": 9,
+        "gap": 0.00674893621525,
+        "spectral_splits": 50,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 9.711792706e-13,
+        "spectral_defect": 0.008260825565219067
+      },
+      {
+        "rows": 2,
+        "rates": 10,
+        "gap": 0.0010545341100051575,
+        "spectral_splits": 50,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.056996058503125e-12,
+        "spectral_defect": 0.0010600386301655438
+      },
+      {
+        "rows": 2,
+        "rates": 11,
+        "gap": 8.283372042904791e-06,
+        "spectral_splits": 44,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.0039164722359237e-12,
+        "spectral_defect": 0.00010434946106836768
+      },
+      {
+        "rows": 2,
+        "rates": 12,
+        "gap": 2.9201420823497024e-06,
+        "spectral_splits": 48,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.999420978977207e-12,
+        "spectral_defect": 3.338035441251742e-05
+      },
+      {
+        "rows": 2,
+        "rates": 13,
+        "gap": 1.0004863978809152e-12,
+        "spectral_splits": 0,
+        "action": "",
+        "row_defect": 0.0,
+        "master_gap": 1.0004863978809152e-12,
+        "spectral_defect": 0.0
+      }
+    ],
+    "atoms": [
+      [
+        [
+          "570492069/5497558138880",
+          "1370407019/1000000000000"
+        ],
+        [
+          "2497617116351/5629499534213120",
+          "5691444267/500000000000"
+        ],
+        [
+          "2838269/2684354560",
+          "65933383473/500000000000"
+        ]
+      ]
+    ],
+    "dual": null,
+    "physical_mass_upper": [
+      1.004999999992329
+    ],
+    "caps": [
+      1.005
+    ],
+    "support_lower": "0"
+  },
+  {
+    "q": "1/1000",
+    "T": 4,
+    "status": "certified",
+    "lower": 0.0,
+    "upper": 5.128388484371462e-09,
+    "gap": 5.630388484371462e-09,
+    "rounded_lower": "0",
+    "rounded_upper": "13022125908929043703/2814749767106560000000000000",
+    "rounding": "251/500000000000",
+    "seconds": 0.06288762899998801,
+    "iterations": 5,
+    "rows": 4,
+    "rates": 13,
+    "history": [
+      {
+        "rows": 4,
+        "rates": 9,
+        "gap": 0.0067489362152875,
+        "spectral_splits": 50,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.0086792706e-12,
+        "spectral_defect": 0.008260825565219067
+      },
+      {
+        "rows": 4,
+        "rates": 10,
+        "gap": 0.0010545341103293424,
+        "spectral_splits": 50,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.3811810283671223e-12,
+        "spectral_defect": 0.0010600386301655438
+      },
+      {
+        "rows": 4,
+        "rates": 11,
+        "gap": 8.28337241135262e-06,
+        "spectral_splits": 44,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.3723643026376884e-12,
+        "spectral_defect": 0.00010434946106836768
+      },
+      {
+        "rows": 4,
+        "rates": 12,
+        "gap": 2.9201422982347515e-06,
+        "spectral_splits": 48,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 2.2153060280960695e-12,
+        "spectral_defect": 3.338035441251742e-05
+      },
+      {
+        "rows": 4,
+        "rates": 13,
+        "gap": 4.626388484371462e-09,
+        "spectral_splits": 11,
+        "action": "",
+        "row_defect": 0.0,
+        "master_gap": 1.811856959462944e-15,
+        "spectral_defect": 1.3941599407066183e-08
+      }
+    ],
+    "atoms": [
+      [
+        [
+          "2497617116351/5629499534213120",
+          "6759934519/500000000000"
+        ],
+        [
+          "2838269/2684354560",
+          "131100198087/1000000000000"
+        ]
+      ]
+    ],
+    "dual": null,
+    "physical_mass_upper": [
+      1.0036751793164622
+    ],
+    "caps": [
+      1.005
+    ],
+    "support_lower": "0"
+  },
+  {
+    "q": "1/1000",
+    "T": 8,
+    "status": "certified",
+    "lower": 0.0,
+    "upper": 5.5303884843714616e-09,
+    "gap": 6.434388484371462e-09,
+    "rounded_lower": "0",
+    "rounded_upper": "13022125908929043703/2814749767106560000000000000",
+    "rounding": "113/125000000000",
+    "seconds": 0.07989920099998926,
+    "iterations": 5,
+    "rows": 8,
+    "rates": 13,
+    "history": [
+      {
+        "rows": 8,
+        "rates": 9,
+        "gap": 0.006748936215460718,
+        "spectral_splits": 50,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.1818980206e-12,
+        "spectral_defect": 0.008260825565219067
+      },
+      {
+        "rows": 8,
+        "rates": 10,
+        "gap": 0.0010545341103293424,
+        "spectral_splits": 50,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.3811810283671223e-12,
+        "spectral_defect": 0.0010600386301655438
+      },
+      {
+        "rows": 8,
+        "rates": 11,
+        "gap": 8.28337241135262e-06,
+        "spectral_splits": 44,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.3723643026376884e-12,
+        "spectral_defect": 0.00010434946106836768
+      },
+      {
+        "rows": 8,
+        "rates": 12,
+        "gap": 2.9201422982347515e-06,
+        "spectral_splits": 48,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 2.2153060280960695e-12,
+        "spectral_defect": 3.338035441251742e-05
+      },
+      {
+        "rows": 8,
+        "rates": 13,
+        "gap": 4.626388484371462e-09,
+        "spectral_splits": 11,
+        "action": "",
+        "row_defect": 0.0,
+        "master_gap": 1.811856959462944e-15,
+        "spectral_defect": 1.3941599407066183e-08
+      }
+    ],
+    "atoms": [
+      [
+        [
+          "2497617116351/5629499534213120",
+          "6759934519/500000000000"
+        ],
+        [
+          "2838269/2684354560",
+          "131100198087/1000000000000"
+        ]
+      ]
+    ],
+    "dual": null,
+    "physical_mass_upper": [
+      1.0036751793164622
+    ],
+    "caps": [
+      1.005
+    ],
+    "support_lower": "0"
+  },
+  {
+    "q": "1/1000000",
+    "T": 2,
+    "status": "certified",
+    "lower": 0.0,
+    "upper": 7.733914146706524e-08,
+    "gap": 7.764014146706524e-08,
+    "rounded_lower": "0",
+    "rounded_upper": "5551183123270248852761/72057594037927936000000000000",
+    "rounding": "301/1000000000000",
+    "seconds": 0.0691512870000679,
+    "iterations": 6,
+    "rows": 2,
+    "rates": 14,
+    "history": [
+      {
+        "rows": 2,
+        "rates": 9,
+        "gap": 0.00344670920525,
+        "spectral_splits": 50,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 4.915420197e-13,
+        "spectral_defect": 0.008260825565219067
+      },
+      {
+        "rows": 2,
+        "rates": 10,
+        "gap": 0.0005995053052184906,
+        "spectral_splits": 50,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.0210300716859374e-12,
+        "spectral_defect": 0.0010600386301655438
+      },
+      {
+        "rows": 2,
+        "rates": 11,
+        "gap": 7.637941200766324e-05,
+        "spectral_splits": 44,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.7782072548553468e-14,
+        "spectral_defect": 0.00010434946106836768
+      },
+      {
+        "rows": 2,
+        "rates": 12,
+        "gap": 7.438082424198875e-06,
+        "spectral_splits": 39,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.0246473253184667e-12,
+        "spectral_defect": 8.20101882199396e-06
+      },
+      {
+        "rows": 2,
+        "rates": 13,
+        "gap": 5.217484113550462e-07,
+        "spectral_splits": 26,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 8.42854453811105e-13,
+        "spectral_defect": 5.349789673144047e-07
+      },
+      {
+        "rows": 2,
+        "rates": 14,
+        "gap": 7.703814146706523e-08,
+        "spectral_splits": 35,
+        "action": "",
+        "row_defect": 0.0,
+        "master_gap": 1.2833079862320837e-12,
+        "spectral_defect": 1.8759058391467398e-07
+      }
+    ],
+    "atoms": [
+      [
+        [
+          "785567579013/1441151880758558720",
+          "14507694567/250000000000"
+        ],
+        [
+          "46209857589/5629499534213120",
+          "7175742997/500000000000"
+        ]
+      ]
+    ],
+    "dual": null,
+    "physical_mass_upper": [
+      1.0049999999852248
+    ],
+    "caps": [
+      1.005
+    ],
+    "support_lower": "0"
+  },
+  {
+    "q": "1/1000000",
+    "T": 4,
+    "status": "certified",
+    "lower": 0.0,
+    "upper": 7.754014146706523e-08,
+    "gap": 7.804214146706523e-08,
+    "rounded_lower": "0",
+    "rounded_upper": "5551183123270248852761/72057594037927936000000000000",
+    "rounding": "251/500000000000",
+    "seconds": 0.0780325799998991,
+    "iterations": 6,
+    "rows": 4,
+    "rates": 14,
+    "history": [
+      {
+        "rows": 4,
+        "rates": 9,
+        "gap": 0.00344670920525,
+        "spectral_splits": 50,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 4.915420197e-13,
+        "spectral_defect": 0.008260825565219067
+      },
+      {
+        "rows": 4,
+        "rates": 10,
+        "gap": 0.0005995053053861267,
+        "spectral_splits": 50,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.188666206859899e-12,
+        "spectral_defect": 0.0010600386301655438
+      },
+      {
+        "rows": 4,
+        "rates": 11,
+        "gap": 7.637941247028134e-05,
+        "spectral_splits": 44,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 4.804001801128538e-13,
+        "spectral_defect": 0.00010434946106836768
+      },
+      {
+        "rows": 4,
+        "rates": 12,
+        "gap": 7.438082424198875e-06,
+        "spectral_splits": 39,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.0246473253184667e-12,
+        "spectral_defect": 8.20101882199396e-06
+      },
+      {
+        "rows": 4,
+        "rates": 13,
+        "gap": 5.217484113550462e-07,
+        "spectral_splits": 26,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 8.42854453811105e-13,
+        "spectral_defect": 5.349789673144047e-07
+      },
+      {
+        "rows": 4,
+        "rates": 14,
+        "gap": 7.703814146706523e-08,
+        "spectral_splits": 35,
+        "action": "",
+        "row_defect": 0.0,
+        "master_gap": 1.2833079862320837e-12,
+        "spectral_defect": 1.8759058391467398e-07
+      }
+    ],
+    "atoms": [
+      [
+        [
+          "785567579013/1441151880758558720",
+          "14507694567/250000000000"
+        ],
+        [
+          "46209857589/5629499534213120",
+          "7175742997/500000000000"
+        ]
+      ]
+    ],
+    "dual": null,
+    "physical_mass_upper": [
+      1.0049999999852248
+    ],
+    "caps": [
+      1.005
+    ],
+    "support_lower": "0"
+  },
+  {
+    "q": "1/1000000",
+    "T": 8,
+    "status": "certified",
+    "lower": 0.0,
+    "upper": 7.794214146706524e-08,
+    "gap": 7.884614146706524e-08,
+    "rounded_lower": "0",
+    "rounded_upper": "5551183123270248852761/72057594037927936000000000000",
+    "rounding": "113/125000000000",
+    "seconds": 0.09593165899991618,
+    "iterations": 6,
+    "rows": 8,
+    "rates": 14,
+    "history": [
+      {
+        "rows": 8,
+        "rates": 9,
+        "gap": 0.00344670920538503,
+        "spectral_splits": 50,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 6.265717072e-13,
+        "spectral_defect": 0.008260825565219067
+      },
+      {
+        "rows": 8,
+        "rates": 10,
+        "gap": 0.0005995053053977164,
+        "spectral_splits": 50,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.2002559113756188e-12,
+        "spectral_defect": 0.0010600386301655438
+      },
+      {
+        "rows": 8,
+        "rates": 11,
+        "gap": 7.637941247028134e-05,
+        "spectral_splits": 44,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 4.804001801128538e-13,
+        "spectral_defect": 0.00010434946106836768
+      },
+      {
+        "rows": 8,
+        "rates": 12,
+        "gap": 7.438082424198875e-06,
+        "spectral_splits": 39,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 1.0246473253184667e-12,
+        "spectral_defect": 8.20101882199396e-06
+      },
+      {
+        "rows": 8,
+        "rates": 13,
+        "gap": 5.217484113550462e-07,
+        "spectral_splits": 26,
+        "action": "rate",
+        "row_defect": 0.0,
+        "master_gap": 8.42854453811105e-13,
+        "spectral_defect": 5.349789673144047e-07
+      },
+      {
+        "rows": 8,
+        "rates": 14,
+        "gap": 7.703814146706523e-08,
+        "spectral_splits": 35,
+        "action": "",
+        "row_defect": 0.0,
+        "master_gap": 1.2833079862320837e-12,
+        "spectral_defect": 1.8759058391467398e-07
+      }
+    ],
+    "atoms": [
+      [
+        [
+          "785567579013/1441151880758558720",
+          "14507694567/250000000000"
+        ],
+        [
+          "46209857589/5629499534213120",
+          "7175742997/500000000000"
+        ]
+      ]
+    ],
+    "dual": null,
+    "physical_mass_upper": [
+      1.0049999999852248
+    ],
+    "caps": [
+      1.005
+    ],
+    "support_lower": "0"
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "scalar_checks": 1000,
+  "cases": [
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "wait": 0,
+      "nominal": 0.01049277209392512,
+      "memory_bound": 2.6733961803377104,
+      "lower": 0,
+      "initial_norm": 0.0006713994151271432
+    },
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "wait": 4,
+      "nominal": 0.0011476025659617037,
+      "memory_bound": 2.956832704203792,
+      "lower": 0,
+      "initial_norm": 8.354214324788088e-05
+    },
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "wait": 16,
+      "nominal": 5.273587697452561e-05,
+      "memory_bound": 3.867186310785031,
+      "lower": 0,
+      "initial_norm": 3.801140867903483e-05
+    },
+    {
+      "geom": "hole",
+      "gamma": 300,
+      "wait": 0,
+      "nominal": 0.01346776881309753,
+      "memory_bound": 2.6457071445146294,
+      "lower": 0,
+      "initial_norm": 0.00044808932428844325
+    },
+    {
+      "geom": "hole",
+      "gamma": 300,
+      "wait": 4,
+      "nominal": 0.012650829942680578,
+      "memory_bound": 2.0267679777755183,
+      "lower": 0,
+      "initial_norm": 6.551759772039188e-05
+    },
+    {
+      "geom": "hole",
+      "gamma": 300,
+      "wait": 16,
+      "nominal": 0.012804463859709484,
+      "memory_bound": 3.104983842541153,
+      "lower": 0,
+      "initial_norm": 4.9677728020243746e-05
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "wait": 0,
+      "nominal": 0.002447440305383319,
+      "memory_bound": 1.1377520483969148,
+      "lower": 0,
+      "initial_norm": 0.0003256459284257376
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "wait": 4,
+      "nominal": 0.00023968523743877777,
+      "memory_bound": 1.2429400983464645,
+      "lower": 0,
+      "initial_norm": 4.8471447652658476e-05
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "wait": 16,
+      "nominal": 1.2935363255931007e-05,
+      "memory_bound": 1.6247027779109067,
+      "lower": 0,
+      "initial_norm": 1.7348854021651033e-05
+    },
+    {
+      "geom": "notch",
+      "gamma": 300,
+      "wait": 0,
+      "nominal": 0.002603121177611794,
+      "memory_bound": 1.1477649992089807,
+      "lower": 0,
+      "initial_norm": 0.0003663189286064593
+    },
+    {
+      "geom": "notch",
+      "gamma": 300,
+      "wait": 4,
+      "nominal": 0.0022667323023765557,
+      "memory_bound": 1.040620728557752,
+      "lower": 0,
+      "initial_norm": 6.132297849902023e-05
+    },
+    {
+      "geom": "notch",
+      "gamma": 300,
+      "wait": 16,
+      "nominal": 0.002354174485776914,
+      "memory_bound": 1.5413116257942914,
+      "lower": 0,
+      "initial_norm": 1.7054843456712592e-05
+    }
+  ]
+}

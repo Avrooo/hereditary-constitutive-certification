@@ -1,0 +1,11 @@
+material,nominal_pct,stress_strain_memory_pct,plus_1ms_pct,nominal_excludes_W20,combined_excludes_W20,timing_excludes_W20,nominal_conditional_Wmin_lower,combined_conditional_Wmin_lower
+Cheetah,7.61,2.61,0,True,True,False,20.188714285714287,20.045726495726495
+Dragon Skin 20,28.55,23.55,19.76,True,True,True,20.787,20.642307692307693
+Dragon Skin 30,28.34,23.34,19.70,True,True,True,20.781,20.636324786324785
+Ecoflex 00-20,31.76,26.76,23.38,True,True,True,20.878714285714285,20.733760683760682
+Ecoflex 00-30,32.40,27.40,23.32,True,True,True,20.897,20.7519943019943
+Ecoflex 00-50,27.76,22.76,19.71,True,True,True,20.76442857142857,20.61980056980057
+Filaflex 60A,5.44,0.44,0,True,False,False,20.126714285714286,
+FsCO-BMI689,29.60,24.60,20.70,True,True,True,20.817,20.67222222222222
+Mold Max 14NV,28.96,23.96,19.84,True,True,True,20.798714285714286,20.653988603988605
+Mold Star 30,29.96,24.96,20.98,True,True,True,20.827285714285715,20.68247863247863

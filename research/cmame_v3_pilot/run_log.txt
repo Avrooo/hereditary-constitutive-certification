@@ -1,0 +1,20 @@
+8 analytic hierarchy checks and 11 stiffness frontier points passed.
+on_grid finite-grid compatible 0
+off_grid grid restriction only 0.0102564102564
+rapid_mode grid restriction only 0.163636363636
+insufficient_stiffness physical cap restriction 0.1
+signed_spectrum positivity restriction 0.1
+nonproportional_response linear architecture restriction 0.01
+uncertain_response optimistic compatibility; robust status mixed 0
+bounded_small_uncertainty robust architecture rejection 0.005
+frontier 0 2.01179739054 9.030e-38
+frontier 0.001 2.00855427772 7.010e-38
+frontier 0.01 1.97971509337 7.083e-39
+frontier 0.025 1.93299184818 1.466e-40
+frontier 0.05 1.8585822347 1.940e-43
+frontier 0.1 1.72119780389 1.730e-49
+frontier 0.2 1.4831265897 5.573e-63
+frontier 0.3 1.28215311678 6.577e-79
+frontier 0.4 1.1090354889 2.248e-98
+frontier 0.6 0.824356979722 9.791e-159
+frontier 0.8 0.6 0.000e+00

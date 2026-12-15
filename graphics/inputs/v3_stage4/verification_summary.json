@@ -1,0 +1,15 @@
+{
+  "hex_final_certified": 8,
+  "hex_final_decisions": {
+    "compatible": 4,
+    "incompatible": 4
+  },
+  "hex_audit_passes": 8,
+  "diagnostic_runs": 32,
+  "diagnostic_gap_passes": 30,
+  "diagnostic_audit_passes": 32,
+  "uncertainty_runs": 48,
+  "nonlinear_coupled_rejections": 21,
+  "nonlinear_independent_rejections": 4,
+  "recovered": 2
+}

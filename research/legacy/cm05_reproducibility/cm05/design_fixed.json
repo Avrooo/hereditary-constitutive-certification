@@ -1,0 +1,1153 @@
+{
+  "train": [
+    {
+      "name": "ramp_hold",
+      "k": 8,
+      "score": 0.0017518884180123151
+    },
+    {
+      "name": "ramp_unload",
+      "k": 4,
+      "score": 0.0016879305301413313
+    },
+    {
+      "name": "reversal",
+      "k": 3,
+      "score": 0.0006590614699814988
+    },
+    {
+      "name": "two_pulse",
+      "k": 8,
+      "score": 0.0016917359286706707
+    },
+    {
+      "name": "random_00",
+      "k": 1,
+      "score": 0.0
+    },
+    {
+      "name": "random_01",
+      "k": 8,
+      "score": 0.0006706553394042267
+    },
+    {
+      "name": "random_02",
+      "k": 8,
+      "score": 0.00013782668309546563
+    },
+    {
+      "name": "random_03",
+      "k": 7,
+      "score": 0.00013024197325780677
+    },
+    {
+      "name": "random_04",
+      "k": 8,
+      "score": 0.0017325044548453083
+    },
+    {
+      "name": "random_05",
+      "k": 8,
+      "score": 0.0006659042333383695
+    },
+    {
+      "name": "random_06",
+      "k": 4,
+      "score": 0.0006590614699815728
+    },
+    {
+      "name": "random_07",
+      "k": 6,
+      "score": 0.0001249650546471878
+    },
+    {
+      "name": "random_08",
+      "k": 8,
+      "score": 0.00012591357258279488
+    },
+    {
+      "name": "random_09",
+      "k": 6,
+      "score": 0.0006912017585848645
+    },
+    {
+      "name": "random_10",
+      "k": 5,
+      "score": 0.00012554204159474834
+    },
+    {
+      "name": "random_11",
+      "k": 7,
+      "score": 0.0006907960305801367
+    },
+    {
+      "name": "random_12",
+      "k": 7,
+      "score": 0.00012760677822605825
+    },
+    {
+      "name": "random_13",
+      "k": 6,
+      "score": 0.0017034234981775115
+    },
+    {
+      "name": "random_14",
+      "k": 6,
+      "score": 0.00013870139395511476
+    },
+    {
+      "name": "random_15",
+      "k": 5,
+      "score": 0.0006662273635494071
+    },
+    {
+      "name": "random_16",
+      "k": 7,
+      "score": 0.00012318347173948956
+    },
+    {
+      "name": "random_17",
+      "k": 5,
+      "score": 0.0006803115273014397
+    },
+    {
+      "name": "random_18",
+      "k": 8,
+      "score": 0.0006847402270723483
+    },
+    {
+      "name": "random_19",
+      "k": 8,
+      "score": 0.0006809528890152193
+    },
+    {
+      "name": "random_20",
+      "k": 7,
+      "score": 0.001725269524217003
+    },
+    {
+      "name": "random_21",
+      "k": 8,
+      "score": 0.0017171933177537947
+    },
+    {
+      "name": "random_22",
+      "k": 7,
+      "score": 0.0017280027184903457
+    },
+    {
+      "name": "random_23",
+      "k": 7,
+      "score": 0.00012680309216688983
+    },
+    {
+      "name": "random_24",
+      "k": 8,
+      "score": 0.0006902196738385191
+    },
+    {
+      "name": "random_25",
+      "k": 8,
+      "score": 0.000685292856913651
+    },
+    {
+      "name": "random_26",
+      "k": 8,
+      "score": 0.0006726833339421942
+    },
+    {
+      "name": "random_27",
+      "k": 5,
+      "score": 0.00013522859972109157
+    },
+    {
+      "name": "random_28",
+      "k": 1,
+      "score": 0.0
+    },
+    {
+      "name": "random_29",
+      "k": 2,
+      "score": 0.00012430425083098716
+    },
+    {
+      "name": "random_30",
+      "k": 8,
+      "score": 0.0007021583137782483
+    },
+    {
+      "name": "random_31",
+      "k": 8,
+      "score": 0.00012466725164251023
+    },
+    {
+      "name": "random_32",
+      "k": 6,
+      "score": 0.0006832709781556516
+    },
+    {
+      "name": "random_33",
+      "k": 5,
+      "score": 0.0001283064882472966
+    },
+    {
+      "name": "random_34",
+      "k": 1,
+      "score": 0.0
+    },
+    {
+      "name": "random_35",
+      "k": 7,
+      "score": 0.00012802122985280533
+    },
+    {
+      "name": "random_36",
+      "k": 4,
+      "score": 0.0001329833284985446
+    },
+    {
+      "name": "random_37",
+      "k": 6,
+      "score": 0.0006679132971257635
+    },
+    {
+      "name": "random_38",
+      "k": 1,
+      "score": 0.0
+    },
+    {
+      "name": "random_39",
+      "k": 8,
+      "score": 0.00013262425418042743
+    }
+  ],
+  "held": [
+    {
+      "name": "new_random_0",
+      "k": 8,
+      "score": 0.00012281225194606864
+    },
+    {
+      "name": "new_random_1",
+      "k": 8,
+      "score": 0.0006901137454021609
+    },
+    {
+      "name": "new_random_2",
+      "k": 7,
+      "score": 0.0017167707951383764
+    },
+    {
+      "name": "new_random_3",
+      "k": 1,
+      "score": 0.0
+    },
+    {
+      "name": "new_random_4",
+      "k": 8,
+      "score": 0.0001326764752095834
+    },
+    {
+      "name": "new_random_5",
+      "k": 3,
+      "score": 0.0006590614699815728
+    },
+    {
+      "name": "new_random_6",
+      "k": 5,
+      "score": 0.0017016586117185855
+    },
+    {
+      "name": "new_random_7",
+      "k": 5,
+      "score": 0.0006606680305359686
+    },
+    {
+      "name": "new_random_8",
+      "k": 8,
+      "score": 0.0017484090731437548
+    },
+    {
+      "name": "new_random_9",
+      "k": 4,
+      "score": 0.001687930530141396
+    },
+    {
+      "name": "new_random_10",
+      "k": 8,
+      "score": 0.0006824020202575332
+    },
+    {
+      "name": "new_random_11",
+      "k": 1,
+      "score": 0.0
+    },
+    {
+      "name": "new_random_12",
+      "k": 8,
+      "score": 0.001689638021678581
+    },
+    {
+      "name": "new_random_13",
+      "k": 8,
+      "score": 0.0017194413600112664
+    },
+    {
+      "name": "new_random_14",
+      "k": 4,
+      "score": 0.00012430425083098716
+    },
+    {
+      "name": "new_random_15",
+      "k": 8,
+      "score": 0.0006877325745275451
+    }
+  ],
+  "best": {
+    "name": "ramp_hold",
+    "k": 8,
+    "score": 0.0017518884180123151
+  },
+  "test": [
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "name": "ramp_hold",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "name": "ramp_unload",
+      "k": 4,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "name": "reversal",
+      "k": 3,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "name": "two_pulse",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "name": "new_random_0",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "name": "new_random_1",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "name": "new_random_2",
+      "k": 7,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "name": "new_random_3",
+      "k": 1,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "name": "new_random_4",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "name": "new_random_5",
+      "k": 3,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "name": "new_random_6",
+      "k": 5,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "name": "new_random_7",
+      "k": 5,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "name": "new_random_8",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "name": "new_random_9",
+      "k": 4,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "name": "new_random_10",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "name": "new_random_11",
+      "k": 1,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "name": "new_random_12",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "name": "new_random_13",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "name": "new_random_14",
+      "k": 4,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 0,
+      "name": "new_random_15",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 120,
+      "name": "ramp_hold",
+      "k": 8,
+      "score": 0.002644829497000163
+    },
+    {
+      "geom": "hole",
+      "gamma": 120,
+      "name": "ramp_unload",
+      "k": 4,
+      "score": 0.0025612971281152664
+    },
+    {
+      "geom": "hole",
+      "gamma": 120,
+      "name": "reversal",
+      "k": 3,
+      "score": 0.0010362260032684913
+    },
+    {
+      "geom": "hole",
+      "gamma": 120,
+      "name": "two_pulse",
+      "k": 8,
+      "score": 0.0025670917559925937
+    },
+    {
+      "geom": "hole",
+      "gamma": 120,
+      "name": "new_random_0",
+      "k": 8,
+      "score": 0.00023509669142813004
+    },
+    {
+      "geom": "hole",
+      "gamma": 120,
+      "name": "new_random_1",
+      "k": 8,
+      "score": 0.0010877725153119124
+    },
+    {
+      "geom": "hole",
+      "gamma": 120,
+      "name": "new_random_2",
+      "k": 7,
+      "score": 0.002590708257835508
+    },
+    {
+      "geom": "hole",
+      "gamma": 120,
+      "name": "new_random_3",
+      "k": 1,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 120,
+      "name": "new_random_4",
+      "k": 8,
+      "score": 0.00025343418101636826
+    },
+    {
+      "geom": "hole",
+      "gamma": 120,
+      "name": "new_random_5",
+      "k": 3,
+      "score": 0.0010362260032685607
+    },
+    {
+      "geom": "hole",
+      "gamma": 120,
+      "name": "new_random_6",
+      "k": 5,
+      "score": 0.0025765170265937398
+    },
+    {
+      "geom": "hole",
+      "gamma": 120,
+      "name": "new_random_7",
+      "k": 5,
+      "score": 0.0010378915155613826
+    },
+    {
+      "geom": "hole",
+      "gamma": 120,
+      "name": "new_random_8",
+      "k": 8,
+      "score": 0.0026440027626327073
+    },
+    {
+      "geom": "hole",
+      "gamma": 120,
+      "name": "new_random_9",
+      "k": 4,
+      "score": 0.002561297128115197
+    },
+    {
+      "geom": "hole",
+      "gamma": 120,
+      "name": "new_random_10",
+      "k": 8,
+      "score": 0.001062967665203879
+    },
+    {
+      "geom": "hole",
+      "gamma": 120,
+      "name": "new_random_11",
+      "k": 1,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 120,
+      "name": "new_random_12",
+      "k": 8,
+      "score": 0.0025633578370870347
+    },
+    {
+      "geom": "hole",
+      "gamma": 120,
+      "name": "new_random_13",
+      "k": 8,
+      "score": 0.0025939120580595176
+    },
+    {
+      "geom": "hole",
+      "gamma": 120,
+      "name": "new_random_14",
+      "k": 4,
+      "score": 0.00023631600144247893
+    },
+    {
+      "geom": "hole",
+      "gamma": 120,
+      "name": "new_random_15",
+      "k": 8,
+      "score": 0.001084926228359302
+    },
+    {
+      "geom": "hole",
+      "gamma": 360,
+      "name": "ramp_hold",
+      "k": 8,
+      "score": 0.00733714396395335
+    },
+    {
+      "geom": "hole",
+      "gamma": 360,
+      "name": "ramp_unload",
+      "k": 4,
+      "score": 0.00732152289099672
+    },
+    {
+      "geom": "hole",
+      "gamma": 360,
+      "name": "reversal",
+      "k": 3,
+      "score": 0.0031472686663899735
+    },
+    {
+      "geom": "hole",
+      "gamma": 360,
+      "name": "two_pulse",
+      "k": 8,
+      "score": 0.007329312825265238
+    },
+    {
+      "geom": "hole",
+      "gamma": 360,
+      "name": "new_random_0",
+      "k": 8,
+      "score": 0.0008825849818237187
+    },
+    {
+      "geom": "hole",
+      "gamma": 360,
+      "name": "new_random_1",
+      "k": 8,
+      "score": 0.0032222011677955293
+    },
+    {
+      "geom": "hole",
+      "gamma": 360,
+      "name": "new_random_2",
+      "k": 7,
+      "score": 0.007316030129653583
+    },
+    {
+      "geom": "hole",
+      "gamma": 360,
+      "name": "new_random_3",
+      "k": 1,
+      "score": 0.0
+    },
+    {
+      "geom": "hole",
+      "gamma": 360,
+      "name": "new_random_4",
+      "k": 8,
+      "score": 0.0009256879374245843
+    },
+    {
+      "geom": "hole",
+      "gamma": 360,
+      "name": "new_random_5",
+      "k": 3,
+      "score": 0.0031472686663899965
+    },
+    {
+      "geom": "hole",
+      "gamma": 360,
+      "name": "new_random_6",
+      "k": 5,
+      "score": 0.0073287479446361836
+    },
+    {
+      "geom": "hole",
+      "gamma": 360,
+      "name": "new_random_7",
+      "k": 5,
+      "score": 0.0031506853586934394
+    },
+    {
+      "geom": "hole",
+      "gamma": 360,
+      "name": "new_random_8",
+      "k": 8,
+      "score": 0.007351086335902791
+    },
+    {
+      "geom": "hole",
+      "gamma": 360,
+      "name": "new_random_9",
+      "k": 4,
+      "score": 0.007321522890996697
+    },
+    {
+      "geom": "hole",
+      "gamma": 360,
+      "name": "new_random_10",
+      "k": 8,
+      "score": 0.0031728124231678806
+    },
+    {
+      "geom": "hole",
+      "gamma": 360,
+      "name": "new_random_11",
+      "k": 1,
+      "score": 2.290293833179069e-05
+    },
+    {
+      "geom": "hole",
+      "gamma": 360,
+      "name": "new_random_12",
+      "k": 8,
+      "score": 0.007325082734119709
+    },
+    {
+      "geom": "hole",
+      "gamma": 360,
+      "name": "new_random_13",
+      "k": 8,
+      "score": 0.0073186524208372515
+    },
+    {
+      "geom": "hole",
+      "gamma": 360,
+      "name": "new_random_14",
+      "k": 4,
+      "score": 0.0008855467969858051
+    },
+    {
+      "geom": "hole",
+      "gamma": 360,
+      "name": "new_random_15",
+      "k": 8,
+      "score": 0.003225244942443092
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "name": "ramp_hold",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "name": "ramp_unload",
+      "k": 4,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "name": "reversal",
+      "k": 3,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "name": "two_pulse",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "name": "new_random_0",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "name": "new_random_1",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "name": "new_random_2",
+      "k": 7,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "name": "new_random_3",
+      "k": 1,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "name": "new_random_4",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "name": "new_random_5",
+      "k": 3,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "name": "new_random_6",
+      "k": 5,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "name": "new_random_7",
+      "k": 5,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "name": "new_random_8",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "name": "new_random_9",
+      "k": 4,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "name": "new_random_10",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "name": "new_random_11",
+      "k": 1,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "name": "new_random_12",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "name": "new_random_13",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "name": "new_random_14",
+      "k": 4,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 0,
+      "name": "new_random_15",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 120,
+      "name": "ramp_hold",
+      "k": 8,
+      "score": 0.00014400298109363234
+    },
+    {
+      "geom": "notch",
+      "gamma": 120,
+      "name": "ramp_unload",
+      "k": 4,
+      "score": 0.0001409025718181854
+    },
+    {
+      "geom": "notch",
+      "gamma": 120,
+      "name": "reversal",
+      "k": 3,
+      "score": 2.3324134386630427e-06
+    },
+    {
+      "geom": "notch",
+      "gamma": 120,
+      "name": "two_pulse",
+      "k": 8,
+      "score": 0.00014110300728024532
+    },
+    {
+      "geom": "notch",
+      "gamma": 120,
+      "name": "new_random_0",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 120,
+      "name": "new_random_1",
+      "k": 8,
+      "score": 4.0791567157121434e-06
+    },
+    {
+      "geom": "notch",
+      "gamma": 120,
+      "name": "new_random_2",
+      "k": 7,
+      "score": 0.0001418834473198334
+    },
+    {
+      "geom": "notch",
+      "gamma": 120,
+      "name": "new_random_3",
+      "k": 1,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 120,
+      "name": "new_random_4",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 120,
+      "name": "new_random_5",
+      "k": 3,
+      "score": 2.3324134386283482e-06
+    },
+    {
+      "geom": "notch",
+      "gamma": 120,
+      "name": "new_random_6",
+      "k": 5,
+      "score": 0.00014143801275214664
+    },
+    {
+      "geom": "notch",
+      "gamma": 120,
+      "name": "new_random_7",
+      "k": 5,
+      "score": 2.3831836710851574e-06
+    },
+    {
+      "geom": "notch",
+      "gamma": 120,
+      "name": "new_random_8",
+      "k": 8,
+      "score": 0.00014396334197305615
+    },
+    {
+      "geom": "notch",
+      "gamma": 120,
+      "name": "new_random_9",
+      "k": 4,
+      "score": 0.00014090257181826867
+    },
+    {
+      "geom": "notch",
+      "gamma": 120,
+      "name": "new_random_10",
+      "k": 8,
+      "score": 3.1856528283097797e-06
+    },
+    {
+      "geom": "notch",
+      "gamma": 120,
+      "name": "new_random_11",
+      "k": 1,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 120,
+      "name": "new_random_12",
+      "k": 8,
+      "score": 0.00014097617867296684
+    },
+    {
+      "geom": "notch",
+      "gamma": 120,
+      "name": "new_random_13",
+      "k": 8,
+      "score": 0.0001420146054983851
+    },
+    {
+      "geom": "notch",
+      "gamma": 120,
+      "name": "new_random_14",
+      "k": 4,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 120,
+      "name": "new_random_15",
+      "k": 8,
+      "score": 3.965057078329171e-06
+    },
+    {
+      "geom": "notch",
+      "gamma": 360,
+      "name": "ramp_hold",
+      "k": 8,
+      "score": 0.0005930248874095374
+    },
+    {
+      "geom": "notch",
+      "gamma": 360,
+      "name": "ramp_unload",
+      "k": 4,
+      "score": 0.0005943626542856804
+    },
+    {
+      "geom": "notch",
+      "gamma": 360,
+      "name": "reversal",
+      "k": 3,
+      "score": 0.00019953559242547796
+    },
+    {
+      "geom": "notch",
+      "gamma": 360,
+      "name": "two_pulse",
+      "k": 8,
+      "score": 0.0005947091314121814
+    },
+    {
+      "geom": "notch",
+      "gamma": 360,
+      "name": "new_random_0",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 360,
+      "name": "new_random_1",
+      "k": 8,
+      "score": 0.0002020080960084784
+    },
+    {
+      "geom": "notch",
+      "gamma": 360,
+      "name": "new_random_2",
+      "k": 7,
+      "score": 0.0005931042117580381
+    },
+    {
+      "geom": "notch",
+      "gamma": 360,
+      "name": "new_random_3",
+      "k": 1,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 360,
+      "name": "new_random_4",
+      "k": 8,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 360,
+      "name": "new_random_5",
+      "k": 3,
+      "score": 0.0001995355924255416
+    },
+    {
+      "geom": "notch",
+      "gamma": 360,
+      "name": "new_random_6",
+      "k": 5,
+      "score": 0.0005944630741063592
+    },
+    {
+      "geom": "notch",
+      "gamma": 360,
+      "name": "new_random_7",
+      "k": 5,
+      "score": 0.00019965777734325867
+    },
+    {
+      "geom": "notch",
+      "gamma": 360,
+      "name": "new_random_8",
+      "k": 8,
+      "score": 0.0005939202819042263
+    },
+    {
+      "geom": "notch",
+      "gamma": 360,
+      "name": "new_random_9",
+      "k": 4,
+      "score": 0.0005943626542855937
+    },
+    {
+      "geom": "notch",
+      "gamma": 360,
+      "name": "new_random_10",
+      "k": 8,
+      "score": 0.00020008470426754847
+    },
+    {
+      "geom": "notch",
+      "gamma": 360,
+      "name": "new_random_11",
+      "k": 1,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 360,
+      "name": "new_random_12",
+      "k": 8,
+      "score": 0.0005945344430356881
+    },
+    {
+      "geom": "notch",
+      "gamma": 360,
+      "name": "new_random_13",
+      "k": 8,
+      "score": 0.0005932749738208128
+    },
+    {
+      "geom": "notch",
+      "gamma": 360,
+      "name": "new_random_14",
+      "k": 4,
+      "score": 0.0
+    },
+    {
+      "geom": "notch",
+      "gamma": 360,
+      "name": "new_random_15",
+      "k": 8,
+      "score": 0.00020222825927699038
+    }
+  ]
+}

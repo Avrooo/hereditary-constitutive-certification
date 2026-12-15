@@ -1,0 +1,2 @@
+assembled {'n': 84, 'geometry': 'hole', 'gamma': 300, 'steps': 24, 'dofs': 11088, 'elements': 5292, 'rows': 257976, 'forward_eq_error': np.float64(6.058652332000675e-12), 'independent_assembly_difference': np.float64(2.3591455767808366e-17), 'assembly_seconds': 34.853892178000024}
+{'status': 'certified', 'lower': 0.003044533580586364, 'upper': 0.00304454523977766, 'gap': 1.1659191296089555e-08, 'rows': 20, 'columns': 30, 'seconds': 0.9434092820001752, 'raw_lower': 0.003044515169586364, 'raw_upper': 0.00304456365077766}

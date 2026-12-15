@@ -1,0 +1,9 @@
+{
+  "threshold_tests": 72,
+  "threshold_decisive": 7,
+  "threshold_unresolved": 65,
+  "wrong_decisions": 0,
+  "equality_tests": 8,
+  "goal_lag_checks": 16,
+  "max_goal_over_exact": 1.0299962170720787
+}

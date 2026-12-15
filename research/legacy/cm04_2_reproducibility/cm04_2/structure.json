@@ -1,0 +1,7 @@
+{
+  "compressions": 100,
+  "sharp_examples": 12,
+  "deletion_witnesses": 90,
+  "quadrature_tests": 40,
+  "quadrature_max_error": 8.326672684688674e-16
+}

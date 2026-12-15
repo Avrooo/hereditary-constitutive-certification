@@ -1,0 +1,74 @@
+[
+  {
+    "g": 2,
+    "T": 10,
+    "rank": 2,
+    "first_block_condition": 1.8020049722593285,
+    "max_pivot_innovation": 0.0258666196860873,
+    "exact_lower": 0.008127293823394263,
+    "support": 7,
+    "seconds": 0.08833696000010605,
+    "status": "verified",
+    "name": "fixed_hole_300"
+  },
+  {
+    "g": 2,
+    "T": 10,
+    "rank": 2,
+    "first_block_condition": 3.072000021793864,
+    "max_pivot_innovation": 0.0028993758011427403,
+    "exact_lower": 0.0013568580501618303,
+    "support": 3,
+    "seconds": 0.06822022400001515,
+    "status": "verified",
+    "name": "fixed_notch_300"
+  },
+  {
+    "g": 3,
+    "T": 16,
+    "rank": 3,
+    "first_block_condition": 32.369108252991666,
+    "max_pivot_innovation": 0.00229120526194592,
+    "exact_lower": 0.0010915481736295956,
+    "support": 13,
+    "seconds": 0.37163705600005414,
+    "status": "verified",
+    "name": "q1_hole_300"
+  },
+  {
+    "g": 3,
+    "T": 16,
+    "rank": 3,
+    "first_block_condition": 28.019333202563157,
+    "max_pivot_innovation": 0.0007070912105194108,
+    "exact_lower": 0.0002720260863460369,
+    "support": 13,
+    "seconds": 0.33844349300011345,
+    "status": "verified",
+    "name": "q1_notch_300"
+  },
+  {
+    "g": 2,
+    "T": 10,
+    "rank": 2,
+    "first_block_condition": 2.053901595091454,
+    "max_pivot_innovation": 0.0068030965522289785,
+    "exact_lower": 0.0026217362410893576,
+    "support": 7,
+    "seconds": 0.08198910600003728,
+    "status": "verified",
+    "name": "field_hole_nonlinear"
+  },
+  {
+    "g": 2,
+    "T": 10,
+    "rank": 2,
+    "first_block_condition": 4.394940686447072,
+    "max_pivot_innovation": 0.0008615666406572768,
+    "exact_lower": 0.0003069314170989065,
+    "support": 5,
+    "seconds": 0.09247812300009173,
+    "status": "verified",
+    "name": "field_notch_nonlinear"
+  }
+]

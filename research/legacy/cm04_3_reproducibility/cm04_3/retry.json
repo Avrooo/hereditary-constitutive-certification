@@ -1,0 +1,208 @@
+{
+  "first": {
+    "status": "iteration_limit",
+    "fallbacks": 0,
+    "raw_lower": 0.05961293176867969,
+    "raw_upper": 0.067832423406375,
+    "rounding_bound": 8.16e-10,
+    "lower": 0.05961293258467969,
+    "upper": 0.067832422590375,
+    "gap": 0.008219490005695312,
+    "lower_exact": "7630455370839/128000000000000",
+    "upper_exact": "542659380723/8000000000000",
+    "iterations": 1,
+    "rows": 3,
+    "columns": 9,
+    "seconds": 0.004538082999715698,
+    "lp_seconds": 0.00347663999946235,
+    "verify_seconds": 0.0007180740003605024,
+    "history": [
+      {
+        "rows": 3,
+        "columns": 9,
+        "L": 0.05961293258467969,
+        "U": 0.067832422590375,
+        "row_defect": 0.0,
+        "spectral_defect": 0.008219489980882812,
+        "restricted_gap": 2.48125e-11,
+        "action": "root"
+      }
+    ],
+    "weight_denominator": 100000000000,
+    "spectral_denominator": 100000000,
+    "atoms": [
+      [
+        [
+          40625000,
+          23953216374
+        ],
+        [
+          52500000,
+          82830025884
+        ]
+      ]
+    ],
+    "dual": {
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "w": [
+        -9945355191,
+        43424408015,
+        -46630236794
+      ],
+      "denominator": 100000000000
+    },
+    "resolved_gap": false
+  },
+  "retry": {
+    "status": "certified",
+    "fallbacks": 9,
+    "raw_lower": 0.06666664020435095,
+    "raw_upper": 0.06666667172248486,
+    "rounding_bound": 8.16e-10,
+    "lower": 0.06666664102035096,
+    "upper": 0.06666667090648486,
+    "gap": 2.9886133899145034e-08,
+    "lower_exact": "111848063639288839633/1677721600000000000000",
+    "upper_exact": "6666667090648485584309749249/100000000000000000000000000000",
+    "iterations": 10,
+    "rows": 3,
+    "columns": 18,
+    "seconds": 0.025067342000511417,
+    "lp_seconds": 0.012392275000820518,
+    "verify_seconds": 0.005862662998879387,
+    "history": [
+      {
+        "rows": 3,
+        "columns": 9,
+        "L": 0.059612932604884344,
+        "U": 0.06783242258749757,
+        "row_defect": 0.0,
+        "spectral_defect": 0.008219489981595654,
+        "restricted_gap": 1.0175703125e-12,
+        "action": "verified_bisection"
+      },
+      {
+        "rows": 3,
+        "columns": 10,
+        "L": 0.06510516795424738,
+        "U": 0.0670767940162,
+        "row_defect": 0.0,
+        "spectral_defect": 0.001971626061592617,
+        "restricted_gap": 3.6e-13,
+        "action": "verified_bisection"
+      },
+      {
+        "rows": 3,
+        "columns": 11,
+        "L": 0.06623836228305753,
+        "U": 0.0667214827763,
+        "row_defect": 0.0,
+        "spectral_defect": 0.00048312049265759584,
+        "restricted_gap": 5.84866943359375e-13,
+        "action": "verified_bisection"
+      },
+      {
+        "rows": 3,
+        "columns": 12,
+        "L": 0.06656718729462402,
+        "U": 0.0666891546005,
+        "row_defect": 0.0,
+        "spectral_defect": 0.00012196730492362702,
+        "restricted_gap": 9.52347412109375e-13,
+        "action": "verified_bisection"
+      },
+      {
+        "rows": 3,
+        "columns": 13,
+        "L": 0.0666421085991347,
+        "U": 0.06667275100249691,
+        "row_defect": 0.0,
+        "spectral_defect": 3.0642402179960175e-05,
+        "restricted_gap": 1.182241775765625e-12,
+        "action": "verified_bisection"
+      },
+      {
+        "rows": 3,
+        "columns": 14,
+        "L": 0.06666028943079105,
+        "U": 0.06666793110825459,
+        "row_defect": 0.0,
+        "spectral_defect": 7.64167736894474e-06,
+        "restricted_gap": 9.4579782e-14,
+        "action": "verified_bisection"
+      },
+      {
+        "rows": 3,
+        "columns": 15,
+        "L": 0.06666516080556069,
+        "U": 0.0666670735955,
+        "row_defect": 0.0,
+        "spectral_defect": 1.9127888516232625e-06,
+        "restricted_gap": 1.087684937527375e-12,
+        "action": "verified_bisection"
+      },
+      {
+        "rows": 3,
+        "columns": 16,
+        "L": 0.06666620909292877,
+        "U": 0.06666668700535171,
+        "row_defect": 0.0,
+        "spectral_defect": 4.779123245621221e-07,
+        "restricted_gap": 9.836795670052534e-14,
+        "action": "verified_bisection"
+      },
+      {
+        "rows": 3,
+        "columns": 17,
+        "L": 0.06666655675581415,
+        "U": 0.0666666762743,
+        "row_defect": 0.0,
+        "spectral_defect": 1.1951799917870756e-07,
+        "restricted_gap": 4.866666676273813e-13,
+        "action": "verified_bisection"
+      },
+      {
+        "rows": 3,
+        "columns": 18,
+        "L": 0.06666664102035096,
+        "U": 0.06666667090648486,
+        "row_defect": 0.0,
+        "spectral_defect": 2.988502871615072e-08,
+        "restricted_gap": 1.1051829943155204e-12,
+        "action": ""
+      }
+    ],
+    "weight_denominator": 10000000000000,
+    "spectral_denominator": 100000000,
+    "atoms": [
+      [
+        [
+          49995116,
+          8420745873509
+        ],
+        [
+          50018309,
+          2245920835545
+        ]
+      ]
+    ],
+    "dual": {
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "w": [
+        -1111309946878,
+        4444643333197,
+        -4444046719924
+      ],
+      "denominator": 10000000000000
+    },
+    "resolved_gap": true
+  }
+}

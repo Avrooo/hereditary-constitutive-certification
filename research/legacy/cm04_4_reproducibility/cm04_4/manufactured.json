@@ -1,0 +1,86 @@
+[
+  {
+    "n": 4,
+    "nt": 8,
+    "dofs": 25,
+    "max_H1_error": 0.03764723463488083,
+    "max_bound": 0.05709354916581926,
+    "uniform_bound": 0.07808780962527483,
+    "max_flux_error": 0.11918215929424714,
+    "max_temporal_defect": 0.0003856259226595197,
+    "equilibrium": 9.797926359134124e-13,
+    "checks": 8
+  },
+  {
+    "n": 8,
+    "nt": 8,
+    "dofs": 81,
+    "max_H1_error": 0.01868453805449168,
+    "max_bound": 0.028633723036798956,
+    "uniform_bound": 0.039162864227207085,
+    "max_flux_error": 0.05958041693176756,
+    "max_temporal_defect": 0.00038562592265951954,
+    "equilibrium": 1.9630998215891537e-14,
+    "checks": 8
+  },
+  {
+    "n": 16,
+    "nt": 8,
+    "dofs": 289,
+    "max_H1_error": 0.00932502538115281,
+    "max_bound": 0.014426464579751637,
+    "uniform_bound": 0.019713626144006808,
+    "max_flux_error": 0.029799810548721155,
+    "max_temporal_defect": 0.0003856259226595201,
+    "equilibrium": 2.8255175976710234e-14,
+    "checks": 8
+  },
+  {
+    "n": 24,
+    "nt": 8,
+    "dofs": 625,
+    "max_H1_error": 0.006215128176709924,
+    "max_bound": 0.00968962051849245,
+    "uniform_bound": 0.013227361229280398,
+    "max_flux_error": 0.019868064045577578,
+    "max_temporal_defect": 0.0003856259226595193,
+    "equilibrium": 2.4168492727960622e-14,
+    "checks": 8
+  },
+  {
+    "n": 16,
+    "nt": 4,
+    "dofs": 289,
+    "max_H1_error": 0.009340491845348927,
+    "max_bound": 0.015194843813332692,
+    "uniform_bound": 0.02009101273227556,
+    "max_flux_error": 0.029808538765631797,
+    "max_temporal_defect": 0.0015383247064052743,
+    "equilibrium": 8.496296114574031e-13,
+    "checks": 4
+  },
+  {
+    "n": 16,
+    "nt": 16,
+    "dofs": 289,
+    "max_H1_error": 0.009323305013497726,
+    "max_bound": 0.01423249189772364,
+    "uniform_bound": 0.01969236194675308,
+    "max_flux_error": 0.02979773394605316,
+    "max_temporal_defect": 9.647214018953365e-05,
+    "equilibrium": 9.625546887326308e-13,
+    "checks": 16
+  },
+  {
+    "n": 16,
+    "nt": 32,
+    "dofs": 289,
+    "max_H1_error": 0.009323012346745806,
+    "max_bound": 0.014183879072274476,
+    "uniform_bound": 0.019725656763836252,
+    "max_flux_error": 0.029797221529782723,
+    "max_temporal_defect": 2.4122144472807724e-05,
+    "equilibrium": 3.3622231518024015e-13,
+    "checks": 32
+  }
+]

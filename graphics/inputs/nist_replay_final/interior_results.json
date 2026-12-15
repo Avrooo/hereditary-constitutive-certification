@@ -1,0 +1,62 @@
+{
+  "triangles": 7443,
+  "boundary_nodes": 295,
+  "common_points": 3870,
+  "rows": 360,
+  "lag_breakpoints": 601,
+  "active_rows": 14,
+  "min_cumulative_exact": [
+    "0",
+    "0"
+  ],
+  "equilibrium_exact": [
+    "1635131604131322469/2499999999750000000000",
+    "92328994727457533/249999999975000000000"
+  ],
+  "equilibrium_float": [
+    0.0006540526417179342,
+    0.0003693159789467617
+  ],
+  "certificate_valid_on_rounded_arrays": true,
+  "equilibrium_fraction_0p1_margin_kPa": 0.03693159789467617,
+  "row_normalization": "reference projected area average; dev and vol projection tensors; no boundary force",
+  "time_lattice_s": 0.01,
+  "coefficient_lattice": 1e-12,
+  "weight_numerators": [
+    -3060153,
+    -3142839,
+    -7848880,
+    -1130443,
+    -1298344,
+    -1856687,
+    -3534037,
+    -4255653,
+    -5479228,
+    -6493991,
+    -7749540,
+    -10992652,
+    -6646048329,
+    -3297109223
+  ],
+  "weight_rows": [
+    30,
+    40,
+    49,
+    80,
+    90,
+    100,
+    119,
+    129,
+    139,
+    149,
+    159,
+    169,
+    219,
+    350
+  ],
+  "weight_denominator": 9999999999,
+  "mesh_filter": {
+    "maximum_edge_mm": 0.75,
+    "minimum_quality": 0.15
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "pages": 36,
+  "changed_pages": [
+    1,
+    12,
+    15,
+    24,
+    32,
+    33
+  ],
+  "unchanged_pages": 30,
+  "reference_count": 60,
+  "reference_text_extraction_differences": []
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "geometry": "hole",
+    "gamma": 0,
+    "screen_seconds": 0.07503295300011814,
+    "nominal_lower": 0.0,
+    "uncertainty_penalty": 0.0003990831720413963,
+    "robust_lower": 0,
+    "rejected": false,
+    "attempts": [
+      {
+        "seconds": 0.8778480350010796,
+        "forward_calls": 467,
+        "nfev": 31,
+        "max_scaled_residual": 1.3357370765021415e-10,
+        "rms_scaled": 2.2274162894332724e-11,
+        "termination": 3
+      },
+      {
+        "seconds": 0.8945857649996469,
+        "forward_calls": 456,
+        "nfev": 35,
+        "max_scaled_residual": 9.202996809186402,
+        "rms_scaled": 0.3510417994238589,
+        "termination": 0
+      }
+    ],
+    "dofs": 288
+  },
+  {
+    "geometry": "hole",
+    "gamma": 300,
+    "screen_seconds": 0.03579376699963177,
+    "nominal_lower": 0.01148232514411588,
+    "uncertainty_penalty": 0.0007253048376833776,
+    "robust_lower": 0.010757020206432504,
+    "rejected": true,
+    "attempts": [
+      {
+        "seconds": 0.9222082970009069,
+        "forward_calls": 456,
+        "nfev": 35,
+        "max_scaled_residual": 481.7571004817646,
+        "rms_scaled": 94.42960184054954,
+        "termination": 0
+      },
+      {
+        "seconds": 0.861292763000165,
+        "forward_calls": 456,
+        "nfev": 35,
+        "max_scaled_residual": 481.82788584652525,
+        "rms_scaled": 94.4187477682709,
+        "termination": 0
+      }
+    ],
+    "dofs": 288
+  },
+  {
+    "geometry": "notch",
+    "gamma": 0,
+    "screen_seconds": 0.0398560899993754,
+    "nominal_lower": 0.0,
+    "uncertainty_penalty": 0.00020601455905825517,
+    "robust_lower": 0,
+    "rejected": false,
+    "attempts": [
+      {
+        "seconds": 0.8592132049998327,
+        "forward_calls": 471,
+        "nfev": 35,
+        "max_scaled_residual": 1.3887954654970278,
+        "rms_scaled": 0.05412734555473752,
+        "termination": 0
+      },
+      {
+        "seconds": 0.8365030469994963,
+        "forward_calls": 456,
+        "nfev": 35,
+        "max_scaled_residual": 3.52016385601131,
+        "rms_scaled": 0.14782351688286316,
+        "termination": 0
+      }
+    ],
+    "dofs": 278
+  },
+  {
+    "geometry": "notch",
+    "gamma": 300,
+    "screen_seconds": 0.02797887700035062,
+    "nominal_lower": 0.0021255742226324306,
+    "uncertainty_penalty": 0.0003322059606505431,
+    "robust_lower": 0.0017933681619818876,
+    "rejected": true,
+    "attempts": [
+      {
+        "seconds": 0.8629578350009979,
+        "forward_calls": 441,
+        "nfev": 35,
+        "max_scaled_residual": 132.43017641487273,
+        "rms_scaled": 29.817466547202674,
+        "termination": 0
+      },
+      {
+        "seconds": 0.8724745380004606,
+        "forward_calls": 411,
+        "nfev": 35,
+        "max_scaled_residual": 132.2145368540332,
+        "rms_scaled": 29.82125626367067,
+        "termination": 0
+      }
+    ],
+    "dofs": 278
+  }
+]

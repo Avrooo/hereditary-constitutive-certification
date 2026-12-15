@@ -1,0 +1,106 @@
+[
+  {
+    "geometry": "hole",
+    "n": 12,
+    "elements": 108,
+    "dofs": 288,
+    "free_equilibrium_residual": 5.3910868824669223e-17,
+    "work_rounding_difference": 2.246189345633809e-13,
+    "positive_family_work": [
+      0.018123977782,
+      0.007202703547,
+      0.004208330675
+    ],
+    "signed_moments": [
+      "1",
+      "6/5",
+      "31/25"
+    ],
+    "signed_witness_residual": 0,
+    "positivity_lower": 0.0029535012004,
+    "positivity_lower_exact": "7383753001/2500000000000",
+    "dual": [
+      "-1/2",
+      "1/2",
+      "0"
+    ]
+  },
+  {
+    "geometry": "notch",
+    "n": 12,
+    "elements": 108,
+    "dofs": 278,
+    "free_equilibrium_residual": 3.8315704775637724e-17,
+    "work_rounding_difference": 8.120379368925512e-13,
+    "positive_family_work": [
+      0.005210114431,
+      0.001538002035,
+      0.000720283105
+    ],
+    "signed_moments": [
+      "1",
+      "6/5",
+      "31/25"
+    ],
+    "signed_witness_residual": 0,
+    "positivity_lower": 0.0007468399571,
+    "positivity_lower_exact": "7468399571/10000000000000",
+    "dual": [
+      "-1/2",
+      "1/2",
+      "0"
+    ]
+  },
+  {
+    "geometry": "hole",
+    "n": 24,
+    "elements": 432,
+    "dofs": 1008,
+    "free_equilibrium_residual": 9.46465128492946e-17,
+    "work_rounding_difference": 2.4377028173816484e-13,
+    "positive_family_work": [
+      0.018015305495,
+      0.007106385221,
+      0.004133496303
+    ],
+    "signed_moments": [
+      "1",
+      "6/5",
+      "31/25"
+    ],
+    "signed_witness_residual": 0,
+    "positivity_lower": 0.0029255187019,
+    "positivity_lower_exact": "29255187019/10000000000000",
+    "dual": [
+      "-1/2",
+      "1/2",
+      "0"
+    ]
+  },
+  {
+    "geometry": "notch",
+    "n": 24,
+    "elements": 432,
+    "dofs": 986,
+    "free_equilibrium_residual": 8.241237553496816e-17,
+    "work_rounding_difference": 7.137918728306047e-13,
+    "positive_family_work": [
+      0.004953712453,
+      0.001495169865,
+      0.000662165352
+    ],
+    "signed_moments": [
+      "1",
+      "6/5",
+      "31/25"
+    ],
+    "signed_witness_residual": 0,
+    "positivity_lower": 0.000711104767,
+    "positivity_lower_exact": "711104767/1000000000000",
+    "dual": [
+      "-1/2",
+      "1/2",
+      "0"
+    ]
+  }
+]

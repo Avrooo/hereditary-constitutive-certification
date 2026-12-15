@@ -1,0 +1,994 @@
+{
+  "residual_checks": 1600,
+  "rounding_checks": 20000,
+  "max_ratio": 0.38390625,
+  "fallback_tests": [
+    {
+      "status": "certified",
+      "fallbacks": 6,
+      "raw_lower": 0.012592386657285516,
+      "raw_upper": 0.012592482122589215,
+      "rounding_bound": 5.151e-09,
+      "lower": 0.012592391808285516,
+      "upper": 0.012592476971589215,
+      "gap": 8.516330369990034e-08,
+      "lower_exact": "522649415167468967543196952609726492783641431131/41505174165846491136000000000000000000000000000000",
+      "upper_exact": "5538229941105541343539204259164338875593/439804651110400000000000000000000000000000",
+      "iterations": 9,
+      "rows": 28,
+      "columns": 24,
+      "seconds": 0.09469039800023893,
+      "lp_seconds": 0.023121623000406544,
+      "verify_seconds": 0.043244132999461726,
+      "history": [
+        {
+          "rows": 12,
+          "columns": 18,
+          "L": 0.0037333070669743453,
+          "U": 0.02334145496140495,
+          "row_defect": 0.01959849905565164,
+          "spectral_defect": 9.648838663909915e-06,
+          "restricted_gap": 1.150533406372543e-13,
+          "action": "row"
+        },
+        {
+          "rows": 20,
+          "columns": 18,
+          "L": 0.012455756918516808,
+          "U": 0.015301992979885052,
+          "row_defect": 0.0028239122535453297,
+          "spectral_defect": 2.2323807723739587e-05,
+          "restricted_gap": 9.917479771662078e-14,
+          "action": "row"
+        },
+        {
+          "rows": 28,
+          "columns": 18,
+          "L": 0.0125877578409365,
+          "U": 0.01259332682577553,
+          "row_defect": 0.0,
+          "spectral_defect": 5.568984729518844e-06,
+          "restricted_gap": 1.0950941996775158e-13,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 28,
+          "columns": 19,
+          "L": 0.012590396222902487,
+          "U": 0.012592844292415757,
+          "row_defect": 0.0,
+          "spectral_defect": 2.4480693950415584e-06,
+          "restricted_gap": 1.1822832210405343e-13,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 28,
+          "columns": 20,
+          "L": 0.012591217201014039,
+          "U": 0.012592644484096211,
+          "row_defect": 0.0,
+          "spectral_defect": 1.4272829728215357e-06,
+          "restricted_gap": 1.0935155308706999e-13,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 28,
+          "columns": 21,
+          "L": 0.012591819435480725,
+          "U": 0.012592603874090566,
+          "row_defect": 0.0,
+          "spectral_defect": 7.84438507738854e-07,
+          "restricted_gap": 1.0210292314255947e-13,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 28,
+          "columns": 22,
+          "L": 0.012592146814006569,
+          "U": 0.012592499823352027,
+          "row_defect": 0.0,
+          "spectral_defect": 3.5300921098383856e-07,
+          "restricted_gap": 1.344744049553013e-13,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 28,
+          "columns": 23,
+          "L": 0.01259228462218696,
+          "U": 0.012592484332589849,
+          "row_defect": 0.0,
+          "spectral_defect": 1.997102928896241e-07,
+          "restricted_gap": 1.0999885090764424e-13,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 28,
+          "columns": 24,
+          "L": 0.012592391808285516,
+          "U": 0.012592476971589215,
+          "row_defect": 0.0,
+          "spectral_defect": 8.516317913329943e-08,
+          "restricted_gap": 1.2456660090615662e-13,
+          "action": ""
+        }
+      ],
+      "weight_denominator": 10000000000000,
+      "spectral_denominator": 100000000,
+      "atoms": [
+        [
+          [
+            5000000,
+            2100978045918
+          ],
+          [
+            56953125,
+            3882746149373
+          ],
+          [
+            58437500,
+            3769014337310
+          ],
+          [
+            100000000,
+            12424194088173
+          ]
+        ],
+        [
+          [
+            55468750,
+            7650855786593
+          ],
+          [
+            56953125,
+            2438305153033
+          ],
+          [
+            100000000,
+            9761876506984
+          ]
+        ]
+      ],
+      "dual": {
+        "indices": [
+          3,
+          4,
+          8,
+          12,
+          13,
+          17,
+          21,
+          22,
+          26,
+          30,
+          31,
+          35,
+          39,
+          40,
+          44,
+          48,
+          53,
+          57,
+          62,
+          66,
+          67,
+          71,
+          75,
+          76,
+          80,
+          84,
+          85,
+          89
+        ],
+        "w": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -776192660419,
+          -5049229749721,
+          917768224587,
+          -580192923407,
+          -2532225835672,
+          0,
+          -5070289699,
+          0,
+          0,
+          0,
+          -93055714839,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          46264601656,
+          0,
+          0,
+          0
+        ],
+        "denominator": 10000000000000
+      },
+      "resolved_gap": true,
+      "name": "fixed_hole_300"
+    },
+    {
+      "status": "certified",
+      "fallbacks": 10,
+      "raw_lower": 0.0,
+      "raw_upper": 6.43576101257989e-08,
+      "rounding_bound": 5.151e-09,
+      "lower": 0.0,
+      "upper": 5.92066101257989e-08,
+      "gap": 5.92066101257989e-08,
+      "lower_exact": "0",
+      "upper_exact": "592066101257989/10000000000000000000000",
+      "iterations": 13,
+      "rows": 28,
+      "columns": 28,
+      "seconds": 0.1497591500001363,
+      "lp_seconds": 0.02745331499954773,
+      "verify_seconds": 0.06823863799945684,
+      "history": [
+        {
+          "rows": 12,
+          "columns": 18,
+          "L": 0.0,
+          "U": 0.00019031809810615114,
+          "row_defect": 0.00018763749707588639,
+          "spectral_defect": 1.2195119231452666e-05,
+          "restricted_gap": 8.779909133546084e-14,
+          "action": "row"
+        },
+        {
+          "rows": 20,
+          "columns": 18,
+          "L": 0.0,
+          "U": 3.362885559075207e-06,
+          "row_defect": 0.0,
+          "spectral_defect": 6.71235032786711e-05,
+          "restricted_gap": 8.382160233003252e-14,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 20,
+          "columns": 19,
+          "L": 0.0,
+          "U": 3.362885559075207e-06,
+          "row_defect": 4.038608823982162e-06,
+          "spectral_defect": 1.219511923403756e-05,
+          "restricted_gap": 8.317534629656419e-14,
+          "action": "row"
+        },
+        {
+          "rows": 28,
+          "columns": 19,
+          "L": 0.0,
+          "U": 3.286740120442721e-06,
+          "row_defect": 0.0,
+          "spectral_defect": 1.437807123716099e-05,
+          "restricted_gap": 7.798301245954977e-14,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 28,
+          "columns": 20,
+          "L": 0.0,
+          "U": 1.4336267612165767e-06,
+          "row_defect": 0.0,
+          "spectral_defect": 1.575528285692774e-05,
+          "restricted_gap": 8.699043348e-14,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 28,
+          "columns": 21,
+          "L": 0.0,
+          "U": 7.564682141308546e-07,
+          "row_defect": 0.0,
+          "spectral_defect": 7.5292169575436675e-06,
+          "restricted_gap": 1.4088454525393407e-11,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 28,
+          "columns": 22,
+          "L": 0.0,
+          "U": 4.7064751902255114e-07,
+          "row_defect": 0.0,
+          "spectral_defect": 3.7056526380374087e-06,
+          "restricted_gap": 9.17713787154518e-14,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 28,
+          "columns": 23,
+          "L": 0.0,
+          "U": 3.4715181258709494e-07,
+          "row_defect": 0.0,
+          "spectral_defect": 3.890225712248561e-06,
+          "restricted_gap": 7.541780122356569e-14,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 28,
+          "columns": 24,
+          "L": 0.0,
+          "U": 2.8718959854696283e-07,
+          "row_defect": 0.0,
+          "spectral_defect": 3.9602753312483064e-06,
+          "restricted_gap": 3.506680546176057e-13,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 28,
+          "columns": 25,
+          "L": 0.0,
+          "U": 2.713188927463081e-07,
+          "row_defect": 0.0,
+          "spectral_defect": 2.1175041782748573e-06,
+          "restricted_gap": 4.766413663359744e-13,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 28,
+          "columns": 26,
+          "L": 0.0,
+          "U": 1.84072118519822e-07,
+          "row_defect": 0.0,
+          "spectral_defect": 9.133348638121105e-07,
+          "restricted_gap": 8.914417342094222e-14,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 28,
+          "columns": 27,
+          "L": 0.0,
+          "U": 1.035399532863337e-07,
+          "row_defect": 0.0,
+          "spectral_defect": 8.625938224139062e-07,
+          "restricted_gap": 9.634831873e-14,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 28,
+          "columns": 28,
+          "L": 0.0,
+          "U": 5.92066101257989e-08,
+          "row_defect": 0.0,
+          "spectral_defect": 1.5516824499295425e-06,
+          "restricted_gap": 8.085733564065293e-14,
+          "action": ""
+        }
+      ],
+      "weight_denominator": 10000000000000,
+      "spectral_denominator": 100000000,
+      "atoms": [
+        [
+          [
+            21328125,
+            4318081107468
+          ],
+          [
+            22812500,
+            3683527407063
+          ],
+          [
+            68828125,
+            3579830908349
+          ],
+          [
+            70312500,
+            414568018914
+          ],
+          [
+            88125000,
+            5532295027
+          ],
+          [
+            100000000,
+            6998405402302
+          ]
+        ],
+        [
+          [
+            37656250,
+            8817286832781
+          ],
+          [
+            40625000,
+            1177233314472
+          ],
+          [
+            82187500,
+            705003725296
+          ],
+          [
+            88125000,
+            3354749208104
+          ],
+          [
+            100000000,
+            11945587178012
+          ]
+        ]
+      ],
+      "dual": null,
+      "resolved_gap": true,
+      "name": "fixed_notch_0"
+    },
+    {
+      "status": "certified",
+      "fallbacks": 4,
+      "raw_lower": 0.0037025685326094017,
+      "raw_upper": 0.0037026597545180514,
+      "rounding_bound": 5.151e-09,
+      "lower": 0.003702573683609402,
+      "upper": 0.003702654603518051,
+      "gap": 8.091990864932035e-08,
+      "lower_exact": "533597102778083430770893594364044720349072951/144115188075855872000000000000000000000000000000",
+      "upper_exact": "121328586048079502836700981263/32768000000000000000000000000000",
+      "iterations": 9,
+      "rows": 44,
+      "columns": 22,
+      "seconds": 0.08705870100038737,
+      "lp_seconds": 0.021955148999950325,
+      "verify_seconds": 0.04350971599887998,
+      "history": [
+        {
+          "rows": 12,
+          "columns": 18,
+          "L": 0.001359077531034807,
+          "U": 0.010111341762698659,
+          "row_defect": 0.008749244379722911,
+          "spectral_defect": 3.0198519013802416e-06,
+          "restricted_gap": 3.956142170902768e-14,
+          "action": "row"
+        },
+        {
+          "rows": 20,
+          "columns": 18,
+          "L": 0.0014137982000987201,
+          "U": 0.004081623260039411,
+          "row_defect": 0.0026633973562359328,
+          "spectral_defect": 4.427703662272619e-06,
+          "restricted_gap": 4.248568177789133e-14,
+          "action": "row"
+        },
+        {
+          "rows": 28,
+          "columns": 18,
+          "L": 0.0033851647461079714,
+          "U": 0.004081623260039411,
+          "row_defect": 0.004294029432109979,
+          "spectral_defect": 4.7687969898943785e-05,
+          "restricted_gap": 4.267850420746535e-14,
+          "action": "row"
+        },
+        {
+          "rows": 36,
+          "columns": 18,
+          "L": 0.0037009982304933037,
+          "U": 0.004081623260039411,
+          "row_defect": 0.000808805254345464,
+          "spectral_defect": 1.4443651978675343e-06,
+          "restricted_gap": 4.39191497e-14,
+          "action": "row"
+        },
+        {
+          "rows": 44,
+          "columns": 18,
+          "L": 0.0037015107077133617,
+          "U": 0.0037027211254259977,
+          "row_defect": 0.0,
+          "spectral_defect": 1.2104176681867054e-06,
+          "restricted_gap": 4.4449171215308364e-14,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 44,
+          "columns": 19,
+          "L": 0.0037021057409231087,
+          "U": 0.0037026813271850948,
+          "row_defect": 0.0,
+          "spectral_defect": 5.755862264898412e-07,
+          "restricted_gap": 3.549632675384596e-14,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 44,
+          "columns": 20,
+          "L": 0.003702360171459506,
+          "U": 0.0037026777921240614,
+          "row_defect": 0.0,
+          "spectral_defect": 3.176206234345491e-07,
+          "restricted_gap": 4.1121111837928017e-14,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 44,
+          "columns": 21,
+          "L": 0.0037025095520438604,
+          "U": 0.0037026564713378606,
+          "row_defect": 0.0,
+          "spectral_defect": 1.4691924160554827e-07,
+          "restricted_gap": 5.239476132724455e-14,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 44,
+          "columns": 22,
+          "L": 0.003702573683609402,
+          "U": 0.003702654603518051,
+          "row_defect": 0.0,
+          "spectral_defect": 8.091986289125246e-08,
+          "restricted_gap": 4.575806789018131e-14,
+          "action": ""
+        }
+      ],
+      "weight_denominator": 10000000000000,
+      "spectral_denominator": 100000000,
+      "atoms": [
+        [
+          [
+            5000000,
+            883779335926
+          ],
+          [
+            64375000,
+            1256109392880
+          ],
+          [
+            67343750,
+            4650936358112
+          ],
+          [
+            100000000,
+            9281729068534
+          ]
+        ],
+        [
+          [
+            5000000,
+            8457663166846
+          ],
+          [
+            52500000,
+            6840763540808
+          ],
+          [
+            55468750,
+            1063850458896
+          ],
+          [
+            100000000,
+            15042521246014
+          ]
+        ]
+      ],
+      "dual": {
+        "indices": [
+          180,
+          361,
+          423,
+          425,
+          427,
+          428,
+          474,
+          477,
+          479,
+          481,
+          542,
+          609,
+          655,
+          723,
+          790,
+          836,
+          904,
+          966,
+          968,
+          970,
+          1020,
+          1022,
+          1024,
+          1085,
+          1151,
+          1201,
+          1266,
+          1328,
+          1330,
+          1332,
+          1382,
+          1384,
+          1386,
+          1447,
+          1509,
+          1513,
+          1514,
+          1560,
+          1563,
+          1567,
+          1628,
+          1694,
+          1744,
+          1809
+        ],
+        "w": [
+          0,
+          0,
+          0,
+          0,
+          -679929955694,
+          0,
+          -5598119571467,
+          0,
+          0,
+          0,
+          721960199659,
+          0,
+          -2866355290320,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -30434254051,
+          0,
+          0,
+          -65143433551,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -3836834317,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -6207982542,
+          0,
+          0,
+          0,
+          0,
+          28012478399,
+          0,
+          0,
+          0
+        ],
+        "denominator": 10000000000000
+      },
+      "resolved_gap": true,
+      "name": "field_hole_nonlinear"
+    },
+    {
+      "status": "certified",
+      "fallbacks": 6,
+      "raw_lower": 0.0,
+      "raw_upper": 9.97241970090541e-08,
+      "rounding_bound": 5.151e-09,
+      "lower": 0.0,
+      "upper": 9.457319700905409e-08,
+      "gap": 9.457319700905409e-08,
+      "lower_exact": "0",
+      "upper_exact": "396668738507863604181023079/4194304000000000000000000000000000",
+      "iterations": 10,
+      "rows": 36,
+      "columns": 24,
+      "seconds": 0.09436924300007377,
+      "lp_seconds": 0.019697699000971625,
+      "verify_seconds": 0.04579611600092903,
+      "history": [
+        {
+          "rows": 12,
+          "columns": 18,
+          "L": 0.0,
+          "U": 0.004646986391793965,
+          "row_defect": 0.004645297916012036,
+          "spectral_defect": 7.386809678374425e-06,
+          "restricted_gap": 2.5812416807220576e-14,
+          "action": "row"
+        },
+        {
+          "rows": 20,
+          "columns": 18,
+          "L": 0.0,
+          "U": 1.7704228085018163e-05,
+          "row_defect": 1.6015752301820403e-05,
+          "spectral_defect": 7.386809678374425e-06,
+          "restricted_gap": 2.7081461485781734e-14,
+          "action": "row"
+        },
+        {
+          "rows": 28,
+          "columns": 18,
+          "L": 0.0,
+          "U": 4.3516039409644295e-06,
+          "row_defect": 2.6631281593367707e-06,
+          "spectral_defect": 7.386809678374425e-06,
+          "restricted_gap": 2.551136044e-14,
+          "action": "row"
+        },
+        {
+          "rows": 36,
+          "columns": 18,
+          "L": 0.0,
+          "U": 1.6884757810612893e-06,
+          "row_defect": 0.0,
+          "spectral_defect": 7.386809678374425e-06,
+          "restricted_gap": 2.494499094e-14,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 36,
+          "columns": 19,
+          "L": 0.0,
+          "U": 7.366420007219992e-07,
+          "row_defect": 0.0,
+          "spectral_defect": 8.095358080980464e-06,
+          "restricted_gap": 2.7030199430707987e-14,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 36,
+          "columns": 20,
+          "L": 0.0,
+          "U": 3.326225060976958e-07,
+          "row_defect": 0.0,
+          "spectral_defect": 1.646857161801913e-05,
+          "restricted_gap": 2.7542988164118066e-14,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 36,
+          "columns": 21,
+          "L": 0.0,
+          "U": 2.4540118147097526e-07,
+          "row_defect": 3.4915244114496e-09,
+          "spectral_defect": 1.9045950239896712e-06,
+          "restricted_gap": 3.056536184377441e-14,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 36,
+          "columns": 22,
+          "L": 0.0,
+          "U": 2.3433994073926935e-07,
+          "row_defect": 2.80424191121928e-08,
+          "spectral_defect": 2.0297204303548725e-06,
+          "restricted_gap": 2.6681011279456343e-14,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 36,
+          "columns": 23,
+          "L": 0.0,
+          "U": 1.9824668888491207e-07,
+          "row_defect": 1.9832430705707e-08,
+          "spectral_defect": 1.9998017368733433e-06,
+          "restricted_gap": 2.67150954008125e-14,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 36,
+          "columns": 24,
+          "L": 0.0,
+          "U": 9.457319700905409e-08,
+          "row_defect": 0.0,
+          "spectral_defect": 4.695301466946186e-07,
+          "restricted_gap": 2.5410596716906522e-14,
+          "action": ""
+        }
+      ],
+      "weight_denominator": 10000000000000,
+      "spectral_denominator": 100000000,
+      "atoms": [
+        [
+          [
+            19843750,
+            2101947494939
+          ],
+          [
+            22812500,
+            5901077274786
+          ],
+          [
+            67343750,
+            1782214282166
+          ],
+          [
+            70312500,
+            2217007743076
+          ],
+          [
+            100000000,
+            6997584995127
+          ]
+        ],
+        [
+          [
+            28750000,
+            247519028888
+          ],
+          [
+            34687500,
+            3364542487945
+          ],
+          [
+            40625000,
+            6499077929378
+          ],
+          [
+            76250000,
+            80091116243
+          ],
+          [
+            88125000,
+            3939181708960
+          ],
+          [
+            100000000,
+            11868600794745
+          ]
+        ]
+      ],
+      "dual": null,
+      "resolved_gap": true,
+      "name": "field_notch_linear"
+    },
+    {
+      "status": "certified",
+      "fallbacks": 9,
+      "raw_lower": 0.06666664020435095,
+      "raw_upper": 0.06666667172248486,
+      "rounding_bound": 8.16e-10,
+      "lower": 0.06666664102035096,
+      "upper": 0.06666667090648486,
+      "gap": 2.9886133899145034e-08,
+      "lower_exact": "111848063639288839633/1677721600000000000000",
+      "upper_exact": "6666667090648485584309749249/100000000000000000000000000000",
+      "iterations": 10,
+      "rows": 3,
+      "columns": 18,
+      "seconds": 0.0271847539997907,
+      "lp_seconds": 0.014233377996788477,
+      "verify_seconds": 0.0063076319984247675,
+      "history": [
+        {
+          "rows": 3,
+          "columns": 9,
+          "L": 0.059612932604884344,
+          "U": 0.06783242258749757,
+          "row_defect": 0.0,
+          "spectral_defect": 0.008219489981595654,
+          "restricted_gap": 1.0175703125e-12,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 3,
+          "columns": 10,
+          "L": 0.06510516795424738,
+          "U": 0.0670767940162,
+          "row_defect": 0.0,
+          "spectral_defect": 0.001971626061592617,
+          "restricted_gap": 3.6e-13,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 3,
+          "columns": 11,
+          "L": 0.06623836228305753,
+          "U": 0.0667214827763,
+          "row_defect": 0.0,
+          "spectral_defect": 0.00048312049265759584,
+          "restricted_gap": 5.84866943359375e-13,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 3,
+          "columns": 12,
+          "L": 0.06656718729462402,
+          "U": 0.0666891546005,
+          "row_defect": 0.0,
+          "spectral_defect": 0.00012196730492362702,
+          "restricted_gap": 9.52347412109375e-13,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 3,
+          "columns": 13,
+          "L": 0.0666421085991347,
+          "U": 0.06667275100249691,
+          "row_defect": 0.0,
+          "spectral_defect": 3.0642402179960175e-05,
+          "restricted_gap": 1.182241775765625e-12,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 3,
+          "columns": 14,
+          "L": 0.06666028943079105,
+          "U": 0.06666793110825459,
+          "row_defect": 0.0,
+          "spectral_defect": 7.64167736894474e-06,
+          "restricted_gap": 9.4579782e-14,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 3,
+          "columns": 15,
+          "L": 0.06666516080556069,
+          "U": 0.0666670735955,
+          "row_defect": 0.0,
+          "spectral_defect": 1.9127888516232625e-06,
+          "restricted_gap": 1.087684937527375e-12,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 3,
+          "columns": 16,
+          "L": 0.06666620909292877,
+          "U": 0.06666668700535171,
+          "row_defect": 0.0,
+          "spectral_defect": 4.779123245621221e-07,
+          "restricted_gap": 9.836795670052534e-14,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 3,
+          "columns": 17,
+          "L": 0.06666655675581415,
+          "U": 0.0666666762743,
+          "row_defect": 0.0,
+          "spectral_defect": 1.1951799917870756e-07,
+          "restricted_gap": 4.866666676273813e-13,
+          "action": "verified_bisection"
+        },
+        {
+          "rows": 3,
+          "columns": 18,
+          "L": 0.06666664102035096,
+          "U": 0.06666667090648486,
+          "row_defect": 0.0,
+          "spectral_defect": 2.988502871615072e-08,
+          "restricted_gap": 1.1051829943155204e-12,
+          "action": ""
+        }
+      ],
+      "weight_denominator": 10000000000000,
+      "spectral_denominator": 100000000,
+      "atoms": [
+        [
+          [
+            49995116,
+            8420745873509
+          ],
+          [
+            50018309,
+            2245920835545
+          ]
+        ]
+      ],
+      "dual": {
+        "indices": [
+          0,
+          1,
+          2
+        ],
+        "w": [
+          -1111309946878,
+          4444643333197,
+          -4444046719924
+        ],
+        "denominator": 10000000000000
+      },
+      "resolved_gap": true,
+      "name": "exact_moment_case"
+    }
+  ]
+}

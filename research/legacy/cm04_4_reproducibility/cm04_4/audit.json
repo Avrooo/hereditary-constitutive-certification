@@ -1,0 +1,15 @@
+{
+  "causal_systems": 60,
+  "exact_prefix_certificate_checks": 270,
+  "rank_lift": {
+    "delta": "1/1000000000",
+    "signed_moment": "1000000000",
+    "old_error": 0.5,
+    "new_error": 0
+  },
+  "unknown_initial_vandermonde_det": "1/3888",
+  "delayed_rank": 3,
+  "positivity_gap": "1/15",
+  "physical_cap_counterexample": "m0=1,m1=1/5, W=3/2; physical mass >= 2*m0-m1=9/5",
+  "nonuniform_example": "q=1/2 vs q^2=1/4"
+}

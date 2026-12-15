@@ -1,0 +1,16 @@
+[
+  {
+    "minimum": "0",
+    "equilibrium": "1635131604131322469/2499999999750000000000",
+    "minimum_float": 0.0,
+    "equilibrium_float": 0.0006540526417179342,
+    "event_breakpoints": 162
+  },
+  {
+    "minimum": "0",
+    "equilibrium": "92328994727457533/249999999975000000000",
+    "minimum_float": 0.0,
+    "equilibrium_float": 0.0003693159789467617,
+    "event_breakpoints": 162
+  }
+]

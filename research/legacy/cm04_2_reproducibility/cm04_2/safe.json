@@ -1,0 +1,1849 @@
+[
+  {
+    "reason": "certified",
+    "lower": 0.0,
+    "upper": 8.84423351697384e-08,
+    "gap": 8.84423351697384e-08,
+    "seconds": 0.17285652900045534,
+    "iterations": 11,
+    "history": [
+      {
+        "rows": 12,
+        "columns": 18,
+        "gap": 0.006747918373948034,
+        "master": 2.6195597622819466e-11,
+        "row": 0.006747908516940127,
+        "spec": 7.945118337971583e-07,
+        "action": "row"
+      },
+      {
+        "rows": 20,
+        "columns": 18,
+        "gap": 3.7907149523341846e-06,
+        "master": 3.2142614993252276e-11,
+        "row": 0.0,
+        "spec": 0.00018840355389839364,
+        "action": "spectral_bisection",
+        "block": 1,
+        "width": 0.11875
+      },
+      {
+        "rows": 20,
+        "columns": 19,
+        "gap": 2.546451805413344e-06,
+        "master": 2.39484865930704e-11,
+        "row": 0.0,
+        "spec": 1.6559483849070776e-05,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.11875
+      },
+      {
+        "rows": 20,
+        "columns": 20,
+        "gap": 1.3124941378044693e-06,
+        "master": 2.3901541626720174e-11,
+        "row": 0.0,
+        "spec": 1.4110806789832567e-05,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.11875
+      },
+      {
+        "rows": 20,
+        "columns": 21,
+        "gap": 8.624437850459789e-07,
+        "master": 2.407380195541037e-11,
+        "row": 0.0,
+        "spec": 8.74379074897405e-06,
+        "action": "spectral_bisection",
+        "block": 1,
+        "width": 0.11875
+      },
+      {
+        "rows": 20,
+        "columns": 22,
+        "gap": 4.719530086989085e-07,
+        "master": 2.3984535440186294e-11,
+        "row": 0.0,
+        "spec": 4.487302541320596e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.059375
+      },
+      {
+        "rows": 20,
+        "columns": 23,
+        "gap": 3.67254095001537e-07,
+        "master": 2.3960366471896476e-11,
+        "row": 0.0,
+        "spec": 3.5236190866865494e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.059375
+      },
+      {
+        "rows": 20,
+        "columns": 24,
+        "gap": 3.137308981814747e-07,
+        "master": 2.402073015810287e-11,
+        "row": 0.0,
+        "spec": 2.5733445248475743e-06,
+        "action": "spectral_bisection",
+        "block": 1,
+        "width": 0.11875
+      },
+      {
+        "rows": 20,
+        "columns": 25,
+        "gap": 3.0620003394361587e-07,
+        "master": 2.4189282919763434e-11,
+        "row": 0.0,
+        "spec": 1.7158471929980833e-06,
+        "action": "spectral_bisection",
+        "block": 1,
+        "width": 0.059375
+      },
+      {
+        "rows": 20,
+        "columns": 26,
+        "gap": 1.397239954998014e-07,
+        "master": 2.3870815228800312e-11,
+        "row": 0.0,
+        "spec": 1.0213238056901975e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0296875
+      },
+      {
+        "rows": 20,
+        "columns": 27,
+        "gap": 8.84423351697384e-08,
+        "master": 2.390399657260887e-11,
+        "row": 0.0,
+        "spec": 8.452963625943726e-07,
+        "action": "certified"
+      }
+    ],
+    "name": "fixed_hole_0"
+  },
+  {
+    "reason": "certified",
+    "lower": 0.012592382324881222,
+    "upper": 0.012592477010003962,
+    "gap": 9.468512274011096e-08,
+    "seconds": 0.11795901499954198,
+    "iterations": 9,
+    "history": [
+      {
+        "rows": 12,
+        "columns": 18,
+        "gap": 0.01960930840904427,
+        "master": 4.272379423520087e-11,
+        "row": 0.019598499006589356,
+        "spec": 1.0809359731117667e-05,
+        "action": "row"
+      },
+      {
+        "rows": 20,
+        "columns": 18,
+        "gap": 0.002849610600901001,
+        "master": 4.271636522704621e-11,
+        "row": 0.002823912209967373,
+        "spec": 2.5698348217262693e-05,
+        "action": "row"
+      },
+      {
+        "rows": 28,
+        "columns": 18,
+        "gap": 6.223283128105461e-06,
+        "master": 4.2855838015352326e-11,
+        "row": 0.0,
+        "spec": 6.223240272267445e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.11875
+      },
+      {
+        "rows": 28,
+        "columns": 19,
+        "gap": 2.7562558337902288e-06,
+        "master": 4.2735521469999e-11,
+        "row": 0.0,
+        "spec": 2.7562130982687587e-06,
+        "action": "spectral_bisection",
+        "block": 1,
+        "width": 0.11875
+      },
+      {
+        "rows": 28,
+        "columns": 20,
+        "gap": 1.590624763768448e-06,
+        "master": 4.275200790387221e-11,
+        "row": 0.0,
+        "spec": 1.5905820117605442e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.059375
+      },
+      {
+        "rows": 28,
+        "columns": 21,
+        "gap": 8.732093397841933e-07,
+        "master": 4.2798720962860135e-11,
+        "row": 0.0,
+        "spec": 8.731665410632305e-07,
+        "action": "spectral_bisection",
+        "block": 1,
+        "width": 0.059375
+      },
+      {
+        "rows": 28,
+        "columns": 22,
+        "gap": 3.924323303948303e-07,
+        "master": 4.2720591419066036e-11,
+        "row": 0.0,
+        "spec": 3.923896098034112e-07,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0296875
+      },
+      {
+        "rows": 28,
+        "columns": 23,
+        "gap": 2.2200216605604362e-07,
+        "master": 4.2655603095329256e-11,
+        "row": 0.0,
+        "spec": 2.2195951045294828e-07,
+        "action": "spectral_bisection",
+        "block": 1,
+        "width": 0.0296875
+      },
+      {
+        "rows": 28,
+        "columns": 24,
+        "gap": 9.468512274011096e-08,
+        "master": 4.276467207939658e-11,
+        "row": 0.0,
+        "spec": 9.464235806803155e-08,
+        "action": "certified"
+      }
+    ],
+    "name": "fixed_hole_300"
+  },
+  {
+    "reason": "certified",
+    "lower": 0.0,
+    "upper": 5.921566355607617e-08,
+    "gap": 5.921566355607617e-08,
+    "seconds": 0.1765875060000326,
+    "iterations": 13,
+    "history": [
+      {
+        "rows": 12,
+        "columns": 18,
+        "gap": 0.00019031809795066494,
+        "master": 9.77398203443062e-12,
+        "row": 0.0001876374872473717,
+        "spec": 1.3801593364026547e-05,
+        "action": "row"
+      },
+      {
+        "rows": 20,
+        "columns": 18,
+        "gap": 3.362894594686362e-06,
+        "master": 9.210633464235362e-12,
+        "row": 0.0,
+        "spec": 7.558855642017649e-05,
+        "action": "spectral_bisection",
+        "block": 1,
+        "width": 0.11875
+      },
+      {
+        "rows": 20,
+        "columns": 19,
+        "gap": 3.362894594686362e-06,
+        "master": 9.791252927589143e-12,
+        "row": 4.038598221468655e-06,
+        "spec": 1.3801593361368514e-05,
+        "action": "row"
+      },
+      {
+        "rows": 28,
+        "columns": 19,
+        "gap": 3.286749156501531e-06,
+        "master": 9.11993440313375e-12,
+        "row": 0.0,
+        "spec": 1.6272734198626506e-05,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.11875
+      },
+      {
+        "rows": 28,
+        "columns": 20,
+        "gap": 1.4336357914854816e-06,
+        "master": 9.142066853147071e-12,
+        "row": 0.0,
+        "spec": 1.7848362536483848e-05,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.11875
+      },
+      {
+        "rows": 28,
+        "columns": 21,
+        "gap": 7.564646588160999e-07,
+        "master": 9.931288982117665e-12,
+        "row": 0.0,
+        "spec": 8.551228937140807e-06,
+        "action": "spectral_bisection",
+        "block": 1,
+        "width": 0.11875
+      },
+      {
+        "rows": 28,
+        "columns": 22,
+        "gap": 4.7065655464799397e-07,
+        "master": 9.131487388836492e-12,
+        "row": 0.0,
+        "spec": 4.164775596918152e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.059375
+      },
+      {
+        "rows": 28,
+        "columns": 23,
+        "gap": 3.471608795339964e-07,
+        "master": 9.153635135000501e-12,
+        "row": 0.0,
+        "spec": 4.373855140822123e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.059375
+      },
+      {
+        "rows": 28,
+        "columns": 24,
+        "gap": 2.8719813280335186e-07,
+        "master": 8.798620059335e-12,
+        "row": 0.0,
+        "spec": 4.518436006710964e-06,
+        "action": "spectral_bisection",
+        "block": 1,
+        "width": 0.11875
+      },
+      {
+        "rows": 28,
+        "columns": 25,
+        "gap": 2.7132763787566985e-07,
+        "master": 9.167492815929748e-12,
+        "row": 0.0,
+        "spec": 2.4243450195528353e-06,
+        "action": "spectral_bisection",
+        "block": 1,
+        "width": 0.059375
+      },
+      {
+        "rows": 28,
+        "columns": 26,
+        "gap": 1.8408116199547435e-07,
+        "master": 9.155480764059375e-12,
+        "row": 0.0,
+        "spec": 1.0217965055511415e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0296875
+      },
+      {
+        "rows": 28,
+        "columns": 27,
+        "gap": 1.0354896944171829e-07,
+        "master": 9.135346965485313e-12,
+        "row": 0.0,
+        "spec": 9.64115880524827e-07,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0296875
+      },
+      {
+        "rows": 28,
+        "columns": 28,
+        "gap": 5.921566355607617e-08,
+        "master": 9.150039376272344e-12,
+        "row": 0.0,
+        "spec": 1.7785989308074339e-06,
+        "action": "certified"
+      }
+    ],
+    "name": "fixed_notch_0"
+  },
+  {
+    "reason": "certified",
+    "lower": 0.002492888932060653,
+    "upper": 0.0024929883826670784,
+    "gap": 9.945060642530896e-08,
+    "seconds": 0.09694102800040127,
+    "iterations": 8,
+    "history": [
+      {
+        "rows": 12,
+        "columns": 18,
+        "gap": 0.002654421033208291,
+        "master": 1.2379652899493712e-11,
+        "row": 0.0026487734509759962,
+        "spec": 5.647569852641981e-06,
+        "action": "row"
+      },
+      {
+        "rows": 20,
+        "columns": 18,
+        "gap": 5.1747231287830614e-06,
+        "master": 1.2365504394037073e-11,
+        "row": 0.0,
+        "spec": 5.174710763278667e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.11875
+      },
+      {
+        "rows": 20,
+        "columns": 19,
+        "gap": 1.922160912657999e-06,
+        "master": 1.2376292102036207e-11,
+        "row": 0.0,
+        "spec": 1.922148536365897e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.11875
+      },
+      {
+        "rows": 20,
+        "columns": 20,
+        "gap": 1.5789916231432964e-06,
+        "master": 1.2356461048582094e-11,
+        "row": 0.0,
+        "spec": 1.6558577093486243e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.059375
+      },
+      {
+        "rows": 20,
+        "columns": 21,
+        "gap": 5.290742531908765e-07,
+        "master": 1.2377048410981353e-11,
+        "row": 0.0,
+        "spec": 5.290618761424655e-07,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.059375
+      },
+      {
+        "rows": 20,
+        "columns": 22,
+        "gap": 4.029614668856042e-07,
+        "master": 1.2342629640466367e-11,
+        "row": 0.0,
+        "spec": 4.0294912425596377e-07,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0296875
+      },
+      {
+        "rows": 20,
+        "columns": 23,
+        "gap": 1.289419960005874e-07,
+        "master": 1.237564388721543e-11,
+        "row": 0.0,
+        "spec": 1.289296203567002e-07,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0296875
+      },
+      {
+        "rows": 20,
+        "columns": 24,
+        "gap": 9.945060642530896e-08,
+        "master": 1.2356807485561475e-11,
+        "row": 0.0,
+        "spec": 9.94382496178234e-08,
+        "action": "certified"
+      }
+    ],
+    "name": "fixed_notch_300"
+  },
+  {
+    "reason": "certified",
+    "lower": 0.0037025646590198263,
+    "upper": 0.00370265462905863,
+    "gap": 8.997003880391653e-08,
+    "seconds": 0.3108456540003317,
+    "iterations": 9,
+    "history": [
+      {
+        "rows": 12,
+        "columns": 18,
+        "gap": 0.008752624309255752,
+        "master": 2.770876650424472e-11,
+        "row": 0.008749244347118615,
+        "spec": 3.3799344283698705e-06,
+        "action": "row"
+      },
+      {
+        "rows": 20,
+        "columns": 18,
+        "gap": 0.002668739487305915,
+        "master": 2.7691010190545163e-11,
+        "row": 0.00266339732706933,
+        "spec": 5.342132545574886e-06,
+        "action": "row"
+      },
+      {
+        "rows": 28,
+        "columns": 18,
+        "gap": 0.0007023304809576843,
+        "master": 2.7693242055047087e-11,
+        "row": 0.004294029402027656,
+        "spec": 5.3559937297185226e-05,
+        "action": "row"
+      },
+      {
+        "rows": 36,
+        "columns": 18,
+        "gap": 0.00038079652186060126,
+        "master": 2.769403419168071e-11,
+        "row": 0.0008088052262125741,
+        "spec": 1.615857752443053e-06,
+        "action": "row"
+      },
+      {
+        "rows": 44,
+        "columns": 18,
+        "gap": 1.3559551656057204e-06,
+        "master": 2.7689631516491326e-11,
+        "row": 0.0,
+        "spec": 1.355927475974204e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.11875
+      },
+      {
+        "rows": 44,
+        "columns": 19,
+        "gap": 6.425492850045599e-07,
+        "master": 2.7705536465064204e-11,
+        "row": 0.0,
+        "spec": 6.425215794680948e-07,
+        "action": "spectral_bisection",
+        "block": 1,
+        "width": 0.11875
+      },
+      {
+        "rows": 44,
+        "columns": 20,
+        "gap": 3.5334084783967113e-07,
+        "master": 2.770290553358645e-11,
+        "row": 0.0,
+        "spec": 3.5331314493413753e-07,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.059375
+      },
+      {
+        "rows": 44,
+        "columns": 21,
+        "gap": 1.6342725154130237e-07,
+        "master": 2.7681883966959776e-11,
+        "row": 0.0,
+        "spec": 1.633995696573354e-07,
+        "action": "spectral_bisection",
+        "block": 1,
+        "width": 0.059375
+      },
+      {
+        "rows": 44,
+        "columns": 22,
+        "gap": 8.997003880391653e-08,
+        "master": 2.7698815175341458e-11,
+        "row": 0.0,
+        "spec": 8.994233998874119e-08,
+        "action": "certified"
+      }
+    ],
+    "name": "field_hole_nonlinear"
+  },
+  {
+    "reason": "certified",
+    "lower": 0.0005970032803022626,
+    "upper": 0.0005971010865226072,
+    "gap": 9.780622034460785e-08,
+    "seconds": 0.23020168499988358,
+    "iterations": 7,
+    "history": [
+      {
+        "rows": 12,
+        "columns": 18,
+        "gap": 0.0044951438525669815,
+        "master": 1.053264583418424e-11,
+        "row": 0.004487944524924727,
+        "spec": 7.199317109608556e-06,
+        "action": "row"
+      },
+      {
+        "rows": 20,
+        "columns": 18,
+        "gap": 0.0005922608436414562,
+        "master": 1.053264583418424e-11,
+        "row": 0.0005850615159992018,
+        "spec": 7.199317109608556e-06,
+        "action": "row"
+      },
+      {
+        "rows": 28,
+        "columns": 18,
+        "gap": 7.219018291764846e-05,
+        "master": 1.0540251526071279e-11,
+        "row": 6.954237875541258e-05,
+        "spec": 2.647793621984353e-06,
+        "action": "row"
+      },
+      {
+        "rows": 36,
+        "columns": 18,
+        "gap": 2.660684881966383e-06,
+        "master": 1.0541271190338854e-11,
+        "row": 0.0,
+        "spec": 2.704248255476318e-06,
+        "action": "spectral_bisection",
+        "block": 1,
+        "width": 0.11875
+      },
+      {
+        "rows": 36,
+        "columns": 19,
+        "gap": 1.225947657903039e-06,
+        "master": 1.0546963075758013e-11,
+        "row": 0.0,
+        "spec": 1.2259371109399632e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.11875
+      },
+      {
+        "rows": 36,
+        "columns": 20,
+        "gap": 2.9484155749789316e-07,
+        "master": 1.0557312267304704e-11,
+        "row": 0.0,
+        "spec": 2.9483100018562587e-07,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.059375
+      },
+      {
+        "rows": 36,
+        "columns": 21,
+        "gap": 9.780622034460785e-08,
+        "master": 1.0545938076492021e-11,
+        "row": 0.0,
+        "spec": 9.779567440653136e-08,
+        "action": "certified"
+      }
+    ],
+    "name": "field_notch_nonlinear"
+  },
+  {
+    "reason": "certified",
+    "lower": 0.0,
+    "upper": 5.8098083900200535e-08,
+    "gap": 5.8098083900200535e-08,
+    "seconds": 0.0712929979999899,
+    "iterations": 11,
+    "history": [
+      {
+        "rows": 12,
+        "columns": 9,
+        "gap": 0.016360510154047242,
+        "master": 6.347892322324404e-11,
+        "row": 0.00401697547087208,
+        "spec": 0.07324974395985386,
+        "action": "row"
+      },
+      {
+        "rows": 20,
+        "columns": 9,
+        "gap": 0.0156826911142357,
+        "master": 5.593620141228772e-11,
+        "row": 0.0,
+        "spec": 0.09272650089972749,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.11875
+      },
+      {
+        "rows": 20,
+        "columns": 10,
+        "gap": 0.0013943790632518372,
+        "master": 6.044966688848685e-11,
+        "row": 0.0,
+        "spec": 0.02091944414158115,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.059375
+      },
+      {
+        "rows": 20,
+        "columns": 11,
+        "gap": 0.0006332525047000597,
+        "master": 5.9907596947553e-11,
+        "row": 0.0,
+        "spec": 0.005456435643820932,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0296875
+      },
+      {
+        "rows": 20,
+        "columns": 12,
+        "gap": 0.00023694570752029072,
+        "master": 5.585735298700033e-11,
+        "row": 0.0,
+        "spec": 0.0013634638070367396,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.01484375
+      },
+      {
+        "rows": 20,
+        "columns": 13,
+        "gap": 3.455046602273757e-05,
+        "master": 5.536588868549372e-11,
+        "row": 0.0,
+        "spec": 0.0003400968191313562,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.007421875
+      },
+      {
+        "rows": 20,
+        "columns": 14,
+        "gap": 1.3705408698427979e-05,
+        "master": 5.839329298054824e-11,
+        "row": 0.0,
+        "spec": 8.39761025654996e-05,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0037109375
+      },
+      {
+        "rows": 20,
+        "columns": 15,
+        "gap": 3.339318950531118e-06,
+        "master": 5.6185555975205134e-11,
+        "row": 0.0,
+        "spec": 2.0863332158309965e-05,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.00185546875
+      },
+      {
+        "rows": 20,
+        "columns": 16,
+        "gap": 8.742355870247511e-07,
+        "master": 6.638208014959475e-11,
+        "row": 0.0,
+        "spec": 5.214415260330755e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.000927734375
+      },
+      {
+        "rows": 20,
+        "columns": 17,
+        "gap": 1.9732946499651703e-07,
+        "master": 5.982663982902099e-11,
+        "row": 0.0,
+        "spec": 1.3015606456033041e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0004638671875
+      },
+      {
+        "rows": 20,
+        "columns": 18,
+        "gap": 5.8098083900200535e-08,
+        "master": 6.051742614897882e-11,
+        "row": 0.0,
+        "spec": 3.2536940664007455e-07,
+        "action": "certified"
+      }
+    ],
+    "name": "synthetic_00"
+  },
+  {
+    "reason": "certified",
+    "lower": 4.047659706331189,
+    "upper": 4.0476597064,
+    "gap": 6.88102150088e-11,
+    "seconds": 0.004937038000207394,
+    "iterations": 1,
+    "history": [
+      {
+        "rows": 12,
+        "columns": 9,
+        "gap": 6.88102150088e-11,
+        "master": 6.88102150088e-11,
+        "row": 0.0,
+        "spec": 0.0,
+        "action": "certified"
+      }
+    ],
+    "name": "synthetic_01"
+  },
+  {
+    "reason": "certified",
+    "lower": 0.03872857389412441,
+    "upper": 0.03872861565713925,
+    "gap": 4.1763014837857906e-08,
+    "seconds": 0.09019626700046501,
+    "iterations": 12,
+    "history": [
+      {
+        "rows": 12,
+        "columns": 9,
+        "gap": 0.027915974166793936,
+        "master": 3.6349784629723457e-11,
+        "row": 0.014117384376644795,
+        "spec": 0.013798589753799356,
+        "action": "row"
+      },
+      {
+        "rows": 20,
+        "columns": 9,
+        "gap": 0.02466071064400775,
+        "master": 2.996863177961026e-11,
+        "row": 0.0,
+        "spec": 0.041575997061183506,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.11875
+      },
+      {
+        "rows": 20,
+        "columns": 10,
+        "gap": 0.01140573142107404,
+        "master": 3.312033591269624e-11,
+        "row": 0.0,
+        "spec": 0.011405731387953706,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.059375
+      },
+      {
+        "rows": 20,
+        "columns": 11,
+        "gap": 0.0027473585062111065,
+        "master": 3.2971313115800826e-11,
+        "row": 0.0,
+        "spec": 0.0027473584732397934,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0296875
+      },
+      {
+        "rows": 20,
+        "columns": 12,
+        "gap": 0.0006824766956635343,
+        "master": 3.17543434619396e-11,
+        "row": 0.0,
+        "spec": 0.0006824766639091909,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.01484375
+      },
+      {
+        "rows": 20,
+        "columns": 13,
+        "gap": 0.0001708574603083787,
+        "master": 3.416157208557319e-11,
+        "row": 0.0,
+        "spec": 0.0001708574261468066,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.007421875
+      },
+      {
+        "rows": 20,
+        "columns": 14,
+        "gap": 4.2742850847619504e-05,
+        "master": 3.324024981759969e-11,
+        "row": 0.0,
+        "spec": 4.274281760736969e-05,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0037109375
+      },
+      {
+        "rows": 20,
+        "columns": 15,
+        "gap": 1.068920844166312e-05,
+        "master": 3.363226424871523e-11,
+        "row": 0.0,
+        "spec": 1.0689174809398872e-05,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.00185546875
+      },
+      {
+        "rows": 20,
+        "columns": 16,
+        "gap": 2.6711751799661277e-06,
+        "master": 3.506550616861265e-11,
+        "row": 0.0,
+        "spec": 2.6711401144599594e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.000927734375
+      },
+      {
+        "rows": 20,
+        "columns": 17,
+        "gap": 6.678685276996081e-07,
+        "master": 3.1654379336067524e-11,
+        "row": 0.0,
+        "spec": 6.678368733202721e-07,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0004638671875
+      },
+      {
+        "rows": 20,
+        "columns": 18,
+        "gap": 1.669722352477171e-07,
+        "master": 3.339031569892123e-11,
+        "row": 0.0,
+        "spec": 1.6693884493201817e-07,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.00023193359375
+      },
+      {
+        "rows": 20,
+        "columns": 19,
+        "gap": 4.1763014837857906e-08,
+        "master": 3.2133240316441613e-11,
+        "row": 0.0,
+        "spec": 4.173088159754146e-08,
+        "action": "certified"
+      }
+    ],
+    "name": "synthetic_02"
+  },
+  {
+    "reason": "certified",
+    "lower": 0.0,
+    "upper": 1.2077846953452644e-09,
+    "gap": 1.2077846953452644e-09,
+    "seconds": 0.07158336100019369,
+    "iterations": 11,
+    "history": [
+      {
+        "rows": 12,
+        "columns": 9,
+        "gap": 0.007074281994931474,
+        "master": 3.894073842007187e-11,
+        "row": 0.0011881560573445697,
+        "spec": 0.07889282221731721,
+        "action": "row"
+      },
+      {
+        "rows": 20,
+        "columns": 9,
+        "gap": 0.006405598285742794,
+        "master": 3.769771027487379e-11,
+        "row": 0.0,
+        "spec": 0.08705043052722163,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.11875
+      },
+      {
+        "rows": 20,
+        "columns": 10,
+        "gap": 0.002785901533287766,
+        "master": 3.884371920463301e-11,
+        "row": 0.0,
+        "spec": 0.02082492078349446,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.059375
+      },
+      {
+        "rows": 20,
+        "columns": 11,
+        "gap": 0.0009105548988706034,
+        "master": 3.936660058893993e-11,
+        "row": 0.0,
+        "spec": 0.0048481486806900235,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0296875
+      },
+      {
+        "rows": 20,
+        "columns": 12,
+        "gap": 4.055846447529287e-05,
+        "master": 3.9350182821080266e-11,
+        "row": 0.0,
+        "spec": 0.0011800921106334126,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.01484375
+      },
+      {
+        "rows": 20,
+        "columns": 13,
+        "gap": 1.9342695914280767e-05,
+        "master": 3.6959609709787826e-11,
+        "row": 0.0,
+        "spec": 0.00028987900500693095,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.007421875
+      },
+      {
+        "rows": 20,
+        "columns": 14,
+        "gap": 8.683436431869639e-06,
+        "master": 3.822726939095176e-11,
+        "row": 0.0,
+        "spec": 7.183953521725456e-05,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0037109375
+      },
+      {
+        "rows": 20,
+        "columns": 15,
+        "gap": 3.340798166137539e-06,
+        "master": 3.8331796575006197e-11,
+        "row": 0.0,
+        "spec": 1.7881892447063258e-05,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.00185546875
+      },
+      {
+        "rows": 20,
+        "columns": 16,
+        "gap": 6.662108032955586e-07,
+        "master": 4.550492670492062e-11,
+        "row": 0.0,
+        "spec": 4.460757635304188e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.000927734375
+      },
+      {
+        "rows": 20,
+        "columns": 17,
+        "gap": 2.2270186766443837e-07,
+        "master": 4.065578980458493e-11,
+        "row": 0.0,
+        "spec": 1.1142468892501623e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0004638671875
+      },
+      {
+        "rows": 20,
+        "columns": 18,
+        "gap": 1.2077846953452644e-09,
+        "master": 5.406621081425644e-10,
+        "row": 0.0,
+        "spec": 2.4660780665186056e-07,
+        "action": "certified"
+      }
+    ],
+    "name": "synthetic_03"
+  },
+  {
+    "reason": "certified",
+    "lower": 2.354942398327621,
+    "upper": 2.3549423983704387,
+    "gap": 4.28176877044e-11,
+    "seconds": 0.004990847999579273,
+    "iterations": 1,
+    "history": [
+      {
+        "rows": 12,
+        "columns": 9,
+        "gap": 4.28176877044e-11,
+        "master": 4.28176877044e-11,
+        "row": 0.0,
+        "spec": 0.0,
+        "action": "certified"
+      }
+    ],
+    "name": "synthetic_04"
+  },
+  {
+    "reason": "certified",
+    "lower": 0.03868017661820636,
+    "upper": 0.038680237718444054,
+    "gap": 6.110023770159086e-08,
+    "seconds": 0.12967730799937272,
+    "iterations": 18,
+    "history": [
+      {
+        "rows": 12,
+        "columns": 9,
+        "gap": 0.08031336771784289,
+        "master": 1.7738458522512784e-11,
+        "row": 0.04750150861120988,
+        "spec": 0.053199477330921195,
+        "action": "row"
+      },
+      {
+        "rows": 20,
+        "columns": 9,
+        "gap": 0.04812049887520059,
+        "master": 1.9412473567800554e-11,
+        "row": 0.0,
+        "spec": 0.06276474244551757,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.11875
+      },
+      {
+        "rows": 20,
+        "columns": 10,
+        "gap": 0.010135483867709008,
+        "master": 1.7662688327020534e-11,
+        "row": 0.0,
+        "spec": 0.010135483850046319,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.059375
+      },
+      {
+        "rows": 20,
+        "columns": 11,
+        "gap": 0.002501115809031278,
+        "master": 1.718153525944322e-11,
+        "row": 0.0,
+        "spec": 0.002501115791849743,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0296875
+      },
+      {
+        "rows": 20,
+        "columns": 12,
+        "gap": 0.0009444912769649569,
+        "master": 2.685881930969004e-11,
+        "row": 0.0,
+        "spec": 0.0009444912501061376,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.11875
+      },
+      {
+        "rows": 20,
+        "columns": 13,
+        "gap": 0.000621195280351324,
+        "master": 3.002864970311048e-11,
+        "row": 0.0,
+        "spec": 0.0006211952503226743,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.059375
+      },
+      {
+        "rows": 20,
+        "columns": 14,
+        "gap": 6.043181067702826e-05,
+        "master": 2.7180026625390722e-11,
+        "row": 0.0,
+        "spec": 6.043178349700164e-05,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.01484375
+      },
+      {
+        "rows": 20,
+        "columns": 15,
+        "gap": 1.5890796038026547e-05,
+        "master": 2.6800901781688306e-11,
+        "row": 0.0,
+        "spec": 1.5890769237124765e-05,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.007421875
+      },
+      {
+        "rows": 20,
+        "columns": 16,
+        "gap": 3.8508688457020135e-06,
+        "master": 2.8658999104425434e-11,
+        "row": 0.0,
+        "spec": 3.850840186702909e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0037109375
+      },
+      {
+        "rows": 20,
+        "columns": 17,
+        "gap": 3.5183714999090604e-06,
+        "master": 2.6483873891886314e-11,
+        "row": 0.0,
+        "spec": 6.832531754273255e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0296875
+      },
+      {
+        "rows": 20,
+        "columns": 18,
+        "gap": 3.4162915594795826e-06,
+        "master": 2.6483873891886314e-11,
+        "row": 0.0,
+        "spec": 3.4162650756056907e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.01484375
+      },
+      {
+        "rows": 20,
+        "columns": 19,
+        "gap": 1.7081582201458e-06,
+        "master": 2.6483873891886314e-11,
+        "row": 0.0,
+        "spec": 1.7081317362719083e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.007421875
+      },
+      {
+        "rows": 20,
+        "columns": 20,
+        "gap": 1.274684185838697e-06,
+        "master": 2.6483873891886314e-11,
+        "row": 0.0,
+        "spec": 1.2746577019648053e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0037109375
+      },
+      {
+        "rows": 20,
+        "columns": 21,
+        "gap": 9.749101369028284e-07,
+        "master": 2.8591057885944277e-11,
+        "row": 0.0,
+        "spec": 9.748815458449423e-07,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.00185546875
+      },
+      {
+        "rows": 20,
+        "columns": 22,
+        "gap": 6.623714629391015e-07,
+        "master": 2.6794195227355383e-11,
+        "row": 0.0,
+        "spec": 6.623446687438742e-07,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.00185546875
+      },
+      {
+        "rows": 20,
+        "columns": 23,
+        "gap": 1.6649846321651165e-07,
+        "master": 2.693109861897849e-11,
+        "row": 0.0,
+        "spec": 1.6647153211789267e-07,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.000927734375
+      },
+      {
+        "rows": 20,
+        "columns": 24,
+        "gap": 1.664216118501404e-07,
+        "master": 2.9844835634665934e-11,
+        "row": 0.0,
+        "spec": 2.168734677748888e-07,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.000927734375
+      },
+      {
+        "rows": 20,
+        "columns": 25,
+        "gap": 6.110023770159086e-08,
+        "master": 2.7072856070821786e-11,
+        "row": 0.0,
+        "spec": 6.107316484552005e-08,
+        "action": "certified"
+      }
+    ],
+    "name": "synthetic_05"
+  },
+  {
+    "reason": "certified",
+    "lower": 0.0,
+    "upper": 5.7791010010794476e-08,
+    "gap": 5.7791010010794476e-08,
+    "seconds": 0.06671219999952882,
+    "iterations": 11,
+    "history": [
+      {
+        "rows": 12,
+        "columns": 9,
+        "gap": 0.00868595552975296,
+        "master": 2.406454484535893e-11,
+        "row": 0.00025719436660562333,
+        "spec": 0.07500330522988849,
+        "action": "row"
+      },
+      {
+        "rows": 20,
+        "columns": 9,
+        "gap": 0.008613309369436146,
+        "master": 2.0672713697739054e-11,
+        "row": 0.0,
+        "spec": 0.0762826127455605,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.11875
+      },
+      {
+        "rows": 20,
+        "columns": 10,
+        "gap": 0.003592272848045249,
+        "master": 2.0119977217916884e-11,
+        "row": 0.0,
+        "spec": 0.021854839132809594,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.059375
+      },
+      {
+        "rows": 20,
+        "columns": 11,
+        "gap": 0.0007586007941856609,
+        "master": 2.092489662282709e-11,
+        "row": 0.0,
+        "spec": 0.00584368726351751,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0296875
+      },
+      {
+        "rows": 20,
+        "columns": 12,
+        "gap": 0.00024478974688911314,
+        "master": 1.8815370447147003e-11,
+        "row": 0.0,
+        "spec": 0.0014035332996980858,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.01484375
+      },
+      {
+        "rows": 20,
+        "columns": 13,
+        "gap": 4.489063739829263e-06,
+        "master": 1.9477035220529406e-11,
+        "row": 0.0,
+        "spec": 0.00035681178458581505,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.007421875
+      },
+      {
+        "rows": 20,
+        "columns": 14,
+        "gap": 2.1912781735789093e-06,
+        "master": 2.080110507724986e-11,
+        "row": 0.0,
+        "spec": 8.831105006159974e-05,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0037109375
+      },
+      {
+        "rows": 20,
+        "columns": 15,
+        "gap": 1.0509345078479472e-06,
+        "master": 2.063040184921617e-11,
+        "row": 0.0,
+        "spec": 2.1966927461197946e-05,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.00185546875
+      },
+      {
+        "rows": 20,
+        "columns": 16,
+        "gap": 4.828920683753201e-07,
+        "master": 2.0392712974074466e-11,
+        "row": 0.0,
+        "spec": 5.477914206083762e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.000927734375
+      },
+      {
+        "rows": 20,
+        "columns": 17,
+        "gap": 1.9940258295709402e-07,
+        "master": 1.9604370924827217e-11,
+        "row": 0.0,
+        "spec": 1.367754242956402e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0004638671875
+      },
+      {
+        "rows": 20,
+        "columns": 18,
+        "gap": 5.7791010010794476e-08,
+        "master": 2.1030630253714142e-11,
+        "row": 0.0,
+        "spec": 3.4172368712389265e-07,
+        "action": "certified"
+      }
+    ],
+    "name": "synthetic_06"
+  },
+  {
+    "reason": "certified",
+    "lower": 2.595765595158468,
+    "upper": 2.5957655952,
+    "gap": 4.15322495232e-11,
+    "seconds": 0.004116209000130766,
+    "iterations": 1,
+    "history": [
+      {
+        "rows": 12,
+        "columns": 9,
+        "gap": 4.15322495232e-11,
+        "master": 4.15322495232e-11,
+        "row": 0.0,
+        "spec": 0.0,
+        "action": "certified"
+      }
+    ],
+    "name": "synthetic_07"
+  },
+  {
+    "reason": "certified",
+    "lower": 0.03497314918835756,
+    "upper": 0.03497323151451579,
+    "gap": 8.232615822539017e-08,
+    "seconds": 0.06655555800080037,
+    "iterations": 11,
+    "history": [
+      {
+        "rows": 12,
+        "columns": 9,
+        "gap": 0.05865530194778371,
+        "master": 3.7155033924455624e-11,
+        "row": 0.019156794674763097,
+        "spec": 0.12901253038870375,
+        "action": "row"
+      },
+      {
+        "rows": 20,
+        "columns": 9,
+        "gap": 0.04799165706027443,
+        "master": 2.7436976409448187e-11,
+        "row": 0.0,
+        "spec": 0.10427300384192922,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.11875
+      },
+      {
+        "rows": 20,
+        "columns": 10,
+        "gap": 0.022870976099757682,
+        "master": 2.4695803680584443e-11,
+        "row": 0.0,
+        "spec": 0.022870976075061878,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.059375
+      },
+      {
+        "rows": 20,
+        "columns": 11,
+        "gap": 0.001463209202817695,
+        "master": 2.6322166865975302e-11,
+        "row": 0.0,
+        "spec": 0.0014632091764955283,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0296875
+      },
+      {
+        "rows": 20,
+        "columns": 12,
+        "gap": 0.0003430415018317955,
+        "master": 2.5052992938806505e-11,
+        "row": 0.0,
+        "spec": 0.00034304147677880257,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.01484375
+      },
+      {
+        "rows": 20,
+        "columns": 13,
+        "gap": 8.300337077563459e-05,
+        "master": 2.6663269411725132e-11,
+        "row": 0.0,
+        "spec": 8.300334411236518e-05,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.007421875
+      },
+      {
+        "rows": 20,
+        "columns": 14,
+        "gap": 2.1012828744676093e-05,
+        "master": 2.798467604847442e-11,
+        "row": 0.0,
+        "spec": 2.1012800760000044e-05,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0037109375
+      },
+      {
+        "rows": 20,
+        "columns": 15,
+        "gap": 5.286147781881922e-06,
+        "master": 3.0377040954679557e-11,
+        "row": 0.0,
+        "spec": 5.2861174048409675e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.00185546875
+      },
+      {
+        "rows": 20,
+        "columns": 16,
+        "gap": 1.3161720868711187e-06,
+        "master": 2.533492962633001e-11,
+        "row": 0.0,
+        "spec": 1.3161467519414924e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.000927734375
+      },
+      {
+        "rows": 20,
+        "columns": 17,
+        "gap": 3.2957760323652056e-07,
+        "master": 2.6511189330474567e-11,
+        "row": 0.0,
+        "spec": 3.295510920471901e-07,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0004638671875
+      },
+      {
+        "rows": 20,
+        "columns": 18,
+        "gap": 8.232615822539017e-08,
+        "master": 2.611878589965687e-11,
+        "row": 0.0,
+        "spec": 8.230003943949051e-08,
+        "action": "certified"
+      }
+    ],
+    "name": "synthetic_08"
+  },
+  {
+    "reason": "certified",
+    "lower": 0.0,
+    "upper": 6.006388324229469e-08,
+    "gap": 6.006388324229469e-08,
+    "seconds": 0.0669580349995158,
+    "iterations": 11,
+    "history": [
+      {
+        "rows": 12,
+        "columns": 9,
+        "gap": 0.028336489280514708,
+        "master": 2.941407516762019e-11,
+        "row": 0.006431009939760479,
+        "spec": 0.12922504246595745,
+        "action": "row"
+      },
+      {
+        "rows": 20,
+        "columns": 9,
+        "gap": 0.026446199026308393,
+        "master": 2.889832538401956e-11,
+        "row": 0.0,
+        "spec": 0.15517697253113688,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.11875
+      },
+      {
+        "rows": 20,
+        "columns": 10,
+        "gap": 0.00019512884646809606,
+        "master": 2.894628209132064e-11,
+        "row": 0.0,
+        "spec": 0.03729457451782364,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.059375
+      },
+      {
+        "rows": 20,
+        "columns": 11,
+        "gap": 9.532647655584019e-05,
+        "master": 2.942052702458455e-11,
+        "row": 0.0,
+        "spec": 0.009449738884254145,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0296875
+      },
+      {
+        "rows": 20,
+        "columns": 12,
+        "gap": 4.65690859484885e-05,
+        "master": 2.944414185463898e-11,
+        "row": 0.0,
+        "spec": 0.0023757261327813973,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.01484375
+      },
+      {
+        "rows": 20,
+        "columns": 13,
+        "gap": 2.2501164362467332e-05,
+        "master": 3.257381261545171e-11,
+        "row": 0.0,
+        "spec": 0.0005954447610083869,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.007421875
+      },
+      {
+        "rows": 20,
+        "columns": 14,
+        "gap": 1.0547639431839964e-05,
+        "master": 2.9926931800260155e-11,
+        "row": 0.0,
+        "spec": 0.00014904128528541035,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0037109375
+      },
+      {
+        "rows": 20,
+        "columns": 15,
+        "gap": 4.591302896274606e-06,
+        "master": 2.943094943840308e-11,
+        "row": 0.0,
+        "spec": 3.728227354619367e-05,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.00185546875
+      },
+      {
+        "rows": 20,
+        "columns": 16,
+        "gap": 1.618282729705671e-06,
+        "master": 2.8111748607112873e-11,
+        "row": 0.0,
+        "spec": 9.323277635468957e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.000927734375
+      },
+      {
+        "rows": 20,
+        "columns": 17,
+        "gap": 1.3306284277123e-07,
+        "master": 2.7420791743088335e-11,
+        "row": 0.0,
+        "spec": 2.331154792749149e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0004638671875
+      },
+      {
+        "rows": 20,
+        "columns": 18,
+        "gap": 6.006388324229469e-08,
+        "master": 1.1890229516695044e-10,
+        "row": 0.0,
+        "spec": 5.82574465094655e-07,
+        "action": "certified"
+      }
+    ],
+    "name": "synthetic_09"
+  },
+  {
+    "reason": "certified",
+    "lower": 2.952005628943912,
+    "upper": 2.952005629,
+    "gap": 5.6088106951e-11,
+    "seconds": 0.004219073000058415,
+    "iterations": 1,
+    "history": [
+      {
+        "rows": 12,
+        "columns": 9,
+        "gap": 5.6088106951e-11,
+        "master": 5.6088106951e-11,
+        "row": 0.0,
+        "spec": 0.0,
+        "action": "certified"
+      }
+    ],
+    "name": "synthetic_10"
+  },
+  {
+    "reason": "certified",
+    "lower": 0.047517684112372525,
+    "upper": 0.04751776301335313,
+    "gap": 7.890098060508486e-08,
+    "seconds": 0.07034400999964419,
+    "iterations": 11,
+    "history": [
+      {
+        "rows": 12,
+        "columns": 9,
+        "gap": 0.052411772977236336,
+        "master": 3.349589007218549e-11,
+        "row": 0.01450485212706619,
+        "spec": 0.04374436275851882,
+        "action": "row"
+      },
+      {
+        "rows": 20,
+        "columns": 9,
+        "gap": 0.015255130887918857,
+        "master": 1.7705775538320415e-11,
+        "row": 0.0,
+        "spec": 0.01525513087021308,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.11875
+      },
+      {
+        "rows": 20,
+        "columns": 10,
+        "gap": 0.004574622574100259,
+        "master": 1.7479712161007956e-11,
+        "row": 0.0,
+        "spec": 0.004574622556620547,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.059375
+      },
+      {
+        "rows": 20,
+        "columns": 11,
+        "gap": 0.001240263445070796,
+        "master": 1.8526634296435157e-11,
+        "row": 0.0,
+        "spec": 0.0012402634265441617,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0296875
+      },
+      {
+        "rows": 20,
+        "columns": 12,
+        "gap": 0.0003222013372289348,
+        "master": 1.8351410900572706e-11,
+        "row": 0.0,
+        "spec": 0.00032220131887752393,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.01484375
+      },
+      {
+        "rows": 20,
+        "columns": 13,
+        "gap": 8.206998840326752e-05,
+        "master": 1.744023545175671e-11,
+        "row": 0.0,
+        "spec": 8.206997096303207e-05,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.007421875
+      },
+      {
+        "rows": 20,
+        "columns": 14,
+        "gap": 2.0274450060760875e-05,
+        "master": 1.769660144910884e-11,
+        "row": 0.0,
+        "spec": 2.0274432364159425e-05,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0037109375
+      },
+      {
+        "rows": 20,
+        "columns": 15,
+        "gap": 5.038324733250278e-06,
+        "master": 1.8532087205909575e-11,
+        "row": 0.0,
+        "spec": 5.038306201163072e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.00185546875
+      },
+      {
+        "rows": 20,
+        "columns": 16,
+        "gap": 1.2625025708297247e-06,
+        "master": 1.9934388383021775e-11,
+        "row": 0.0,
+        "spec": 1.2624826364413417e-06,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.000927734375
+      },
+      {
+        "rows": 20,
+        "columns": 17,
+        "gap": 3.151617957105181e-07,
+        "master": 1.8426188929590217e-11,
+        "row": 0.0,
+        "spec": 3.151433695215885e-07,
+        "action": "spectral_bisection",
+        "block": 0,
+        "width": 0.0004638671875
+      },
+      {
+        "rows": 20,
+        "columns": 18,
+        "gap": 7.890098060508486e-08,
+        "master": 7.159613231644192e-11,
+        "row": 0.0,
+        "spec": 7.882938447276842e-08,
+        "action": "certified"
+      }
+    ],
+    "name": "synthetic_11"
+  }
+]

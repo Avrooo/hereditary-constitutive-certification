@@ -1,0 +1,368 @@
+[
+  {
+    "name": "field_hole_broad80",
+    "kind": "compatible",
+    "rows": 1810,
+    "archived_physical_upper": 2.647563840910318e-08,
+    "archived_physical_lower": 0.0,
+    "archived_architecture_lower": 4.425956238862529e-10,
+    "restricted_grid": {
+      "lower": 0.0019145422618080526,
+      "lower_exact": "1196588913630032943399/625000000000000000000000",
+      "grid": [
+        "1/2",
+        "1"
+      ],
+      "dual_indices": [
+        723,
+        970,
+        1151,
+        1266,
+        1447
+      ],
+      "dual_weights": [
+        328285033525,
+        -8183658614,
+        -21800143540,
+        -82045767191,
+        -559685397130
+      ],
+      "dual_denominator": 1000000000000
+    },
+    "cap_90_percent_rejected": true,
+    "minimum_scale_lower": 0.9864384949587423,
+    "signed_control": {
+      "status": "verified_rounded_observation_control",
+      "lower": 0.0045309192,
+      "lower_exact": "5663649/1250000000",
+      "row": 180,
+      "dual_sign": -1,
+      "signed_moments": "all -1",
+      "architecture_residual": 0
+    }
+  },
+  {
+    "name": "field_hole_linear",
+    "kind": "compatible",
+    "rows": 1810,
+    "archived_physical_upper": 5.1407075409630354e-08,
+    "archived_physical_lower": 0.0,
+    "archived_architecture_lower": 4.407726356482847e-10,
+    "restricted_grid": {
+      "lower": 0.001921084241796851,
+      "lower_exact": "6003388255615159473067261588530343/3125000000000000000000000000000000000",
+      "grid": [
+        "1/2",
+        "1"
+      ],
+      "dual_indices": [
+        1020,
+        1266,
+        1447,
+        1809
+      ],
+      "dual_weights": [
+        -11940366059,
+        106677026291,
+        553757428101,
+        -327625179549
+      ],
+      "dual_denominator": 1000000000000
+    },
+    "cap_90_percent_rejected": true,
+    "minimum_scale_lower": 0.9865339475284932,
+    "signed_control": {
+      "status": "verified_rounded_observation_control",
+      "lower": 0.0045309192,
+      "lower_exact": "5663649/1250000000",
+      "row": 180,
+      "dual_sign": -1,
+      "signed_moments": "all -1",
+      "architecture_residual": 0
+    }
+  },
+  {
+    "name": "field_hole_nonlinear",
+    "kind": "nonlinear",
+    "rows": 1810,
+    "archived_physical_upper": 0.003723310542376863,
+    "archived_physical_lower": 0.0037232668758865675,
+    "archived_architecture_lower": 0.0026217362410893576
+  },
+  {
+    "name": "field_notch_broad80",
+    "kind": "compatible",
+    "rows": 1910,
+    "archived_physical_upper": 2.38654903111005e-08,
+    "archived_physical_lower": 0.0,
+    "archived_architecture_lower": 5.420916388030183e-10,
+    "restricted_grid": {
+      "lower": 0.00022149891495392934,
+      "lower_exact": "553747287384823325291045823390373/2500000000000000000000000000000000000",
+      "grid": [
+        "1/2",
+        "1"
+      ],
+      "dual_indices": [
+        761,
+        952,
+        1145,
+        1909
+      ],
+      "dual_weights": [
+        -25369928019,
+        -688885436647,
+        -148795434537,
+        -136949200796
+      ],
+      "dual_denominator": 1000000000000
+    },
+    "cap_90_percent_rejected": true,
+    "minimum_scale_lower": 0.9825370757444075,
+    "signed_control": {
+      "status": "verified_rounded_observation_control",
+      "lower": 0.0037265544,
+      "lower_exact": "4658193/1250000000",
+      "row": 190,
+      "dual_sign": -1,
+      "signed_moments": "all -1",
+      "architecture_residual": 0
+    }
+  },
+  {
+    "name": "field_notch_linear",
+    "kind": "compatible",
+    "rows": 1910,
+    "archived_physical_upper": 8.702456343111647e-08,
+    "archived_physical_lower": 0.0,
+    "archived_architecture_lower": 4.182273195595797e-10,
+    "restricted_grid": {
+      "lower": 0.0006214947222727596,
+      "lower_exact": "97108550355118687049/156250000000000000000000",
+      "grid": [
+        "1/2",
+        "1"
+      ],
+      "dual_indices": [
+        381,
+        763,
+        1336
+      ],
+      "dual_weights": [
+        55650792,
+        489323161453,
+        510621187755
+      ],
+      "dual_denominator": 1000000000000
+    },
+    "cap_90_percent_rejected": true,
+    "minimum_scale_lower": 0.9807807391591057,
+    "signed_control": {
+      "status": "verified_rounded_observation_control",
+      "lower": 0.0037265544,
+      "lower_exact": "4658193/1250000000",
+      "row": 190,
+      "dual_sign": -1,
+      "signed_moments": "all -1",
+      "architecture_residual": 0
+    }
+  },
+  {
+    "name": "field_notch_nonlinear",
+    "kind": "nonlinear",
+    "rows": 1910,
+    "archived_physical_upper": 0.0005972130867156751,
+    "archived_physical_lower": 0.0005971165678261722,
+    "archived_architecture_lower": 0.0003069314170989065
+  },
+  {
+    "name": "fixed_hole_0",
+    "kind": "compatible",
+    "rows": 90,
+    "archived_physical_upper": 9.558949218396273e-08,
+    "archived_physical_lower": 0.0,
+    "archived_architecture_lower": 2.503650487418247e-10,
+    "restricted_grid": {
+      "lower": 0.00509025129289578,
+      "lower_exact": "1653887499380778115228872597549755512280017151/324912740887474363789324062500000000000000000000",
+      "grid": [
+        "1/2",
+        "1"
+      ],
+      "dual_indices": [
+        48,
+        62,
+        71,
+        89
+      ],
+      "dual_weights": [
+        -8969644192,
+        108668119227,
+        554358714795,
+        -328003521786
+      ],
+      "dual_denominator": 1000000000000
+    },
+    "cap_90_percent_rejected": true,
+    "minimum_scale_lower": 0.9886905954564478,
+    "signed_control": {
+      "status": "verified_rounded_observation_control",
+      "lower": 0.0120057531,
+      "lower_exact": "120057531/10000000000",
+      "row": 8,
+      "dual_sign": -1,
+      "signed_moments": "all -1",
+      "architecture_residual": 0
+    }
+  },
+  {
+    "name": "fixed_hole_300",
+    "kind": "nonlinear",
+    "rows": 90,
+    "archived_physical_upper": 0.01259434903887301,
+    "archived_physical_lower": 0.01259426486267733,
+    "archived_architecture_lower": 0.008127293823394263
+  },
+  {
+    "name": "fixed_notch_0",
+    "kind": "compatible",
+    "rows": 90,
+    "archived_physical_upper": 8.679771216213327e-08,
+    "archived_physical_lower": 0.0,
+    "archived_architecture_lower": 1.8722598643371929e-10,
+    "restricted_grid": {
+      "lower": 0.0012230606279496918,
+      "lower_exact": "3057651569874229292522163290791509/2500000000000000000000000000000000000",
+      "grid": [
+        "1/2",
+        "1"
+      ],
+      "dual_indices": [
+        17,
+        35,
+        62
+      ],
+      "dual_weights": [
+        279591782,
+        484384497504,
+        515335910714
+      ],
+      "dual_denominator": 1000000000000
+    },
+    "cap_90_percent_rejected": true,
+    "minimum_scale_lower": 0.9850956387765624,
+    "signed_control": {
+      "status": "verified_rounded_observation_control",
+      "lower": 0.0072775294,
+      "lower_exact": "36387647/5000000000",
+      "row": 8,
+      "dual_sign": -1,
+      "signed_moments": "all -1",
+      "architecture_residual": 0
+    }
+  },
+  {
+    "name": "fixed_notch_300",
+    "kind": "nonlinear",
+    "rows": 90,
+    "archived_physical_upper": 0.0024929885509969336,
+    "archived_physical_lower": 0.002492938965230641,
+    "archived_architecture_lower": 0.0013568580501618303
+  },
+  {
+    "name": "q1_hole_0",
+    "kind": "compatible",
+    "rows": 3792,
+    "archived_physical_upper": 7.502685815270788e-08,
+    "archived_physical_lower": 0.0,
+    "archived_architecture_lower": 6.074320485633978e-10,
+    "restricted_grid": {
+      "lower": 0.0025645819746494833,
+      "lower_exact": "266644914756471954992444783181121536851489419291/103972077083991796412583700000000000000000000000000",
+      "grid": [
+        "1/2",
+        "1"
+      ],
+      "dual_indices": [
+        947,
+        2369,
+        2843,
+        3236,
+        3554
+      ],
+      "dual_weights": [
+        259164535993,
+        -171867688514,
+        -119687440464,
+        -4068651126,
+        -445211683903
+      ],
+      "dual_denominator": 1000000000000
+    },
+    "cap_90_percent_rejected": true,
+    "minimum_scale_lower": 0.9870783810751286,
+    "signed_control": {
+      "status": "verified_rounded_observation_control",
+      "lower": 0.0145973592,
+      "lower_exact": "18246699/1250000000",
+      "row": 236,
+      "dual_sign": -1,
+      "signed_moments": "all -1",
+      "architecture_residual": 0
+    }
+  },
+  {
+    "name": "q1_hole_300",
+    "kind": "nonlinear",
+    "rows": 3792,
+    "archived_physical_upper": 0.0033390849353503223,
+    "archived_physical_lower": 0.003339010829021115,
+    "archived_architecture_lower": 0.0010915481736295956
+  },
+  {
+    "name": "q1_notch_0",
+    "kind": "compatible",
+    "rows": 3632,
+    "archived_physical_upper": 9.341946899019848e-08,
+    "archived_physical_lower": 0.0,
+    "archived_architecture_lower": 5.259515078622966e-10,
+    "restricted_grid": {
+      "lower": 0.0007853888372958417,
+      "lower_exact": "1633170174644598919169117993833959631877440443134139115629/2079441541679835928251674000000000000000000000000000000000000",
+      "grid": [
+        "1/2",
+        "1"
+      ],
+      "dual_indices": [
+        1361,
+        2950,
+        3404
+      ],
+      "dual_weights": [
+        292996458919,
+        353796256621,
+        -353207284460
+      ],
+      "dual_denominator": 1000000000000
+    },
+    "cap_90_percent_rejected": true,
+    "minimum_scale_lower": 0.9802056383926314,
+    "signed_control": {
+      "status": "verified_rounded_observation_control",
+      "lower": 0.0039446853,
+      "lower_exact": "39446853/10000000000",
+      "row": 226,
+      "dual_sign": -1,
+      "signed_moments": "all -1",
+      "architecture_residual": 0
+    }
+  },
+  {
+    "name": "q1_notch_300",
+    "kind": "nonlinear",
+    "rows": 3632,
+    "archived_physical_upper": 0.0005640966635254506,
+    "archived_physical_lower": 0.0005639982246983157,
+    "archived_architecture_lower": 0.0002720260863460369
+  }
+]

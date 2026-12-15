@@ -1,0 +1,14 @@
+field_hole_broad80 0.0 2.647563840910318e-08 {'grid_minimax_41': 0.0, 'grid_minimax_137': 0.0, 'nonnegative_LS': 2.513e-06, 'sparse_L1': 1.2403e-05, 'smooth_L2': 3.6389e-05}
+field_hole_linear 0.0 5.1407075409630354e-08 {'grid_minimax_41': 3e-08, 'grid_minimax_137': 3e-09, 'nonnegative_LS': 3.503e-06, 'sparse_L1': 2.0341e-05, 'smooth_L2': 2.1828e-05}
+field_hole_nonlinear 0.0037232668758865675 0.003723310542376863 {'grid_minimax_41': 0.003723489, 'grid_minimax_137': 0.003723309, 'nonnegative_LS': 0.004151784, 'sparse_L1': 0.004150656, 'smooth_L2': 0.004153165}
+field_notch_broad80 0.0 2.38654903111005e-08 {'grid_minimax_41': 1e-09, 'grid_minimax_137': 0.0, 'nonnegative_LS': 1.915e-06, 'sparse_L1': 4.149e-06, 'smooth_L2': 1.6204e-05}
+field_notch_linear 0.0 8.702456343111647e-08 {'grid_minimax_41': 3.5e-08, 'grid_minimax_137': 3e-09, 'nonnegative_LS': 3.952e-06, 'sparse_L1': 8.217e-06, 'smooth_L2': 1.283e-05}
+field_notch_nonlinear 0.0005971165678261722 0.0005972130867156751 {'grid_minimax_41': 0.000597197, 'grid_minimax_137': 0.000597149, 'nonnegative_LS': 0.000714287, 'sparse_L1': 0.000714209, 'smooth_L2': 0.000713985}
+fixed_hole_0 0.0 9.558949218396273e-08 {'grid_minimax_41': 8.1e-08, 'grid_minimax_137': 5e-09, 'nonnegative_LS': 1.0803e-05, 'sparse_L1': 6.9258e-05, 'smooth_L2': 6.8763e-05}
+fixed_hole_300 0.01259426486267733 0.01259434903887301 {'grid_minimax_41': 0.012594344, 'grid_minimax_137': 0.012594315, 'nonnegative_LS': 0.015768581, 'sparse_L1': 0.015770005, 'smooth_L2': 0.015780984}
+fixed_notch_0 0.0 8.679771216213327e-08 {'grid_minimax_41': 7e-08, 'grid_minimax_137': 4e-09, 'nonnegative_LS': 6.767e-06, 'sparse_L1': 1.4562e-05, 'smooth_L2': 2.5214e-05}
+fixed_notch_300 0.002492938965230641 0.0024929885509969336 {'grid_minimax_41': 0.002493011, 'grid_minimax_137': 0.002492982, 'nonnegative_LS': 0.002787082, 'sparse_L1': 0.00278704, 'smooth_L2': 0.002786323}
+q1_hole_0 0.0 7.502685815270788e-08 {'grid_minimax_41': 9.7e-08, 'grid_minimax_137': 6e-09, 'nonnegative_LS': 1.827e-05, 'sparse_L1': 0.000138971, 'smooth_L2': 0.000224988}
+q1_hole_300 0.003339010829021115 0.0033390849353503223 {'grid_minimax_41': 0.003341438, 'grid_minimax_137': 0.003339127, 'nonnegative_LS': 0.004541361, 'sparse_L1': 0.004540981, 'smooth_L2': 0.004742002}
+q1_notch_0 0.0 9.341946899019848e-08 {'grid_minimax_41': 1.3e-08, 'grid_minimax_137': 1e-09, 'nonnegative_LS': 4.919e-06, 'sparse_L1': 3.5622e-05, 'smooth_L2': 5.3187e-05}
+q1_notch_300 0.0005639982246983157 0.0005640966635254506 {'grid_minimax_41': 0.000564123, 'grid_minimax_137': 0.000564056, 'nonnegative_LS': 0.000633627, 'sparse_L1': 0.000633632, 'smooth_L2': 0.000634118}

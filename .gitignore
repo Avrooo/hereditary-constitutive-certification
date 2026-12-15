@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.aux
+*.fls
+*.fdb_latexmk
+*.out
+*.spl
+/graphics/rendering/
+/graphics/inputs/DIC_raw.zip
+/experimental/Stress relaxation.zip
+/experimental/New folder (2).zip
+/experimental/lcei_003_009_t02_r02 (1).csv
+/experimental/lcei_003_009_t02_r02_frame_time_mapping (1).csv
+/experimental/select_frames.csv

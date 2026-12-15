@@ -1,0 +1,74 @@
+[
+  {
+    "geometry": "hole",
+    "amplitude": 0.025,
+    "gamma": 0,
+    "naive": 0.0008049495982500467,
+    "cancel": 0.0,
+    "mismatch_score": 0.0,
+    "exact_defect": 4.676977121559345e-16
+  },
+  {
+    "geometry": "hole",
+    "amplitude": 0.025,
+    "gamma": 300,
+    "naive": 0.006262350783414848,
+    "cancel": 0.004668644430581894,
+    "mismatch_score": 0.004663235117601484,
+    "exact_defect": 0.018708458587103634
+  },
+  {
+    "geometry": "hole",
+    "amplitude": 0.05,
+    "gamma": 0,
+    "naive": 0.0016152611115116732,
+    "cancel": 0.0,
+    "mismatch_score": 8.023820114697113e-06,
+    "exact_defect": 4.923362065256676e-16
+  },
+  {
+    "geometry": "hole",
+    "amplitude": 0.05,
+    "gamma": 300,
+    "naive": 0.006289537282591315,
+    "cancel": 0.004663021016473177,
+    "mismatch_score": 0.004655891033710759,
+    "exact_defect": 0.018696292383128338
+  },
+  {
+    "geometry": "notch",
+    "amplitude": 0.025,
+    "gamma": 0,
+    "naive": 0.00020314241142095583,
+    "cancel": 0.0,
+    "mismatch_score": 0.0,
+    "exact_defect": 2.7199922002230092e-16
+  },
+  {
+    "geometry": "notch",
+    "amplitude": 0.025,
+    "gamma": 300,
+    "naive": 0.0005748802141464673,
+    "cancel": 0.0004242419980999705,
+    "mismatch_score": 0.00042449130031699587,
+    "exact_defect": 0.001741928859236638
+  },
+  {
+    "geometry": "notch",
+    "amplitude": 0.05,
+    "gamma": 0,
+    "naive": 0.0004281688590233146,
+    "cancel": 0.0,
+    "mismatch_score": 0.0,
+    "exact_defect": 1.3805959413887292e-16
+  },
+  {
+    "geometry": "notch",
+    "amplitude": 0.05,
+    "gamma": 300,
+    "naive": 0.0005760083908213164,
+    "cancel": 0.00042518048180426423,
+    "mismatch_score": 0.0004232620063552422,
+    "exact_defect": 0.0017411079541394057
+  }
+]

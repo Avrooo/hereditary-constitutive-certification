@@ -1,0 +1,11 @@
+{
+  "exact_integer_upper_checks": 200,
+  "max_upper_overhead": 1.5309171720045882e-11,
+  "median_upper_overhead": 7.209442955072485e-12,
+  "affine_patch_tests": 36,
+  "max_strain_error": 7.91033905045424e-16,
+  "max_interior_residual": 4.85722573273506e-16,
+  "max_energy_error": 1.8735013540549517e-15,
+  "direct_integral_checks": 850,
+  "max_integral_error": 8.43769498715119e-15
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "filename": "Stress relaxation.zip",
+    "doi": "https://doi.org/10.5281/zenodo.14983287",
+    "source_url": "https://zenodo.org/records/14983287/files/Stress%20relaxation.zip?download=1",
+    "bytes": 80183980,
+    "sha256": "79b9887b989bc8b420b53cd07b0ea9301b5f00def955febedf451932ee2fd3ed",
+    "note": "Checksum of supplied original file."
+  },
+  {
+    "filename": "New folder (2).zip",
+    "doi": "https://doi.org/10.18434/mds2-3795",
+    "source_url": "https://data.nist.gov/od/ds/mds2-3795/lcei_data%2Flcei_003%2F009_T02_R02.7z",
+    "bytes": 11152465,
+    "sha256": "9db53b365a77275ca203e301929412b9457dd173a1c29e7642859753f226ed57",
+    "note": "Locally repacked DIC ZIP; archive hash will differ if reconstructed from the upstream 7z."
+  },
+  {
+    "filename": "lcei_003_009_t02_r02 (1).csv",
+    "doi": "https://doi.org/10.18434/mds2-3795",
+    "source_url": "https://data.nist.gov/od/ds/mds2-3795/lcei_data%2Flcei_003%2Fmts_data%2Flcei_003_009_t02_r02%2Flcei_003_009_t02_r02.csv",
+    "bytes": 10711637,
+    "sha256": "575c8855666417032d826e7956f5a8419bf083c2b71acf28340df69059314fcc",
+    "note": "Checksum of supplied original file."
+  },
+  {
+    "filename": "lcei_003_009_t02_r02_frame_time_mapping (1).csv",
+    "doi": "https://doi.org/10.18434/mds2-3795",
+    "source_url": "https://data.nist.gov/od/ds/mds2-3795/lcei_data%2Flcei_003%2Fmts_data%2Flcei_003_009_t02_r02%2Fframe_time_mapping%2Flcei_003_009_t02_r02_frame_time_mapping.csv",
+    "bytes": 466,
+    "sha256": "bc0bfc65d2bf265eb8eb2b41a42193ea5a995a7c1e0563bba50cd2830b6fb911",
+    "note": "Checksum of supplied original file."
+  },
+  {
+    "filename": "select_frames.csv",
+    "doi": "https://doi.org/10.18434/mds2-3795",
+    "source_url": "https://data.nist.gov/od/ds/mds2-3795/lcei_data%2Flcei_003%2Fmts_data%2Flcei_003_009_t02_r02%2Fframe_time_mapping%2Fselect_frames.csv",
+    "bytes": 288,
+    "sha256": "f303b1c8606eed59aad9b6449cb64154b48cf7c200d37c6182dbc0a1bb455ce6",
+    "note": "Checksum of supplied original file."
+  }
+]

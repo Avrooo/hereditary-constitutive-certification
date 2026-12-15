@@ -1,0 +1,41 @@
+{
+  "tri_hole": {
+    "time_index": 3,
+    "displacement": 0.05,
+    "signed_limits": [
+      -0.07870252657666088,
+      0.07870252657666088
+    ],
+    "difference_limits": [
+      -0.006151534035637701,
+      0.006151534035637701
+    ],
+    "field": "epsilon_xx"
+  },
+  "tri_notch": {
+    "time_index": 9,
+    "displacement": 0.05,
+    "signed_limits": [
+      -0.057653525063584586,
+      0.057653525063584586
+    ],
+    "difference_limits": [
+      -0.002118783086153035,
+      0.002118783086153035
+    ],
+    "field": "gamma_xy"
+  },
+  "DIC": {
+    "frames": [
+      4,
+      12,
+      35
+    ],
+    "color_limits_pct": [
+      2.562421322,
+      18.684104919
+    ],
+    "common_points": 3870,
+    "plot": "measured reference positions, point display only; no interpolation"
+  }
+}

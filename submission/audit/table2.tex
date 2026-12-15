@@ -1,0 +1,28 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=468bp,paperheight=215bp,margin=0bp]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,algpseudocode}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\begin{document}
+\fontsize{9.0}{10.25}\selectfont
+\textbf{Table 2:} Adaptive certificate-guided computation (pseudocode). Numerical gap studies continue to the gap target or budget, even when a decision is already available.\par\vspace{2pt}\hrule\vspace{2pt}
+\begin{algorithmic}[1]
+\Require Normalized observations $(A,y)$, caps $W$, decision tolerance $\varepsilon$, gap target $\tau$, budgets
+\Ensure Verified interval $[L,U]$, decision, feasible witness and separating certificate (when available)
+\State Initialize $I$ (up to 12 rows by row norm and data magnitude), $Q_j$ (nine points in $[0.05,1]$)
+\State $L\gets0$; $U\gets$ verified residual of the zero spectrum
+\While{numerical budget remains}
+  \State Solve restricted master (14); verify primal feasibility and dual normalization
+  \State \textbf{if} master fails or candidates cannot be verified \textbf{then break}
+  \State Verify residual on all rows; enclose all-rate supports including $q=0$
+  \State Update best verified $L,U$ (including arithmetic allowances); retain certificates
+  \State \textbf{if} $U-L\le\tau$ or (decision-only mode and $(U\le\varepsilon$ or $L>\varepsilon)$) \textbf{then break}
+  \State Evaluate $\Delta_{\rm obs},\Delta_{\rm master},\Delta_{\rm spec}$ using (15)
+  \State \textbf{if} omitted rows are genuinely violated \textbf{then} add violated rows to $I$
+  \State \textbf{else if} master accuracy is insufficient \textbf{then} improve accuracy or exit
+  \State \textbf{else} refine $Q_j$; use safeguarded bisection if the accelerated proposal stalls
+\EndWhile
+\State \Return $[L,U]$; compatible if $U\le\varepsilon$, incompatible if $L>\varepsilon$, unresolved otherwise
+\end{algorithmic}\vspace{2pt}\hrule
+\end{document}

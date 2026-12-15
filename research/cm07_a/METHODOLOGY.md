@@ -1,0 +1,50 @@
+# CM07-A1–A3: rate-uniform continuum observation certification
+
+## Scope and relation to the submission manuscript
+
+This is a separate extension of the 60-reference manuscript, not a replacement or a claim that the previous numerical experiments certify continuum PDEs. It uses the antiplane manufactured benchmark described in Section 7.1, with the original forward generator `manufactured_original.py`. The two fixed polynomial virtual fields are new. The reference material is known for verification purposes. The positive candidate spectrum is not prescribed in the discrimination optimization.
+
+## A1. Transfer theorem
+
+Fix a finite collection of *the same* normalized observation functionals and times for the exact and approximate kinematics, a relaxed incremental initial state, tensor directions C_j and finite physical caps W_j. Denote the hereditary response generators H_j(lambda), Hhat_j(lambda), and the right-hand sides y, yhat. Suppose for every finite lambda >= 0,
+
+    ||H_j(lambda)-Hhat_j(lambda)||_infty <= delta_j,
+    ||y-yhat||_infty <= delta_y.
+
+Let D and Dhat be the infima of the infinity-norm residual over identical positive measure classes with masses bounded by W_j. For any feasible common measure vector mu, the difference of its two residual vectors has norm at most eta = delta_y + sum_j W_j delta_j by positivity, the triangle inequality and finite caps. Reverse triangle inequality bounds the difference of the corresponding objectives by eta. Taking the infimum in each direction gives |D-Dhat| <= eta (attainment is not required). Consequently any verified [L,U] for Dhat transfers to [max(0,L-eta), U+eta] for D. The width is at most U-L+2eta. An assembly or arithmetic allowance may be included exactly once in eta or in [L,U].
+
+This is a statement about exact continuum kinematics at prescribed finite observations, NOT the discrepancy for all continuum equilibrium tests, or an error bound between differently normalized mesh-dependent row sets. Uncapped positive or signed measures have no corresponding uniform mass bound without further restrictions.
+
+## A2. Rate-uniform error bounds
+
+For a fixed normalized linear mechanical functional ell_ij applied to strain, let e_ij(t) be the difference of the exact and approximate scalar projected strain histories. Both histories are absolutely continuous and the initialization is consistent. Integration by parts for lambda > 0 gives the difference of the response at t as
+
+    e_ij(t)-exp(-lambda*t)*e_ij(0)-lambda*integral_0^t exp(-lambda*(t-s))*e_ij(s) ds
+  = exp(-lambda*t)*(e_ij(t)-e_ij(0))
+    + integral_0^t lambda*exp(-lambda*(t-s))*(e_ij(t)-e_ij(s)) ds.
+
+The weights are nonnegative and have total mass 1. Thus the absolute response error is at most max_{s in [0,t]} |e_ij(t)-e_ij(s)|, including lambda=0 (equilibrium). The same bound holds for the limiting infinitely fast rate. Taking the maximum over the chosen observations gives delta_j. If e is enclosed by a known interval at each time, upper-enclose this lag range. This is stronger than 2 sup|e| whenever the errors have a common sign or are correlated in time.
+
+A more general sufficient estimate follows from bounded observation functionals on the strain Hilbert space: if ||epsilon-ep_hat|| <= E(t), then |e_ij(t)| <= ||ell_ij|| E(t). For piecewise-linear interpolation of an exact history with bounded second derivative in that space, the time interpolation error is <= h_t^2 sup||epsilon''||/8 on each interval. A verified nodal strain error bound, such as an equilibrated-residual estimate, can be combined with this temporal term. At a sampled endpoint the interpolation error is zero; thus the bound can use E_node(t)+max(E_node)+E_time rather than 2(E_node+E_time). This estimate is uniform in lambda, not uniform in cap W if W is unbounded.
+
+### Conditional residual route beyond manufactured solutions (not implemented here)
+
+For a known quasistatic antiplane generating law with positive nonincreasing ramp coefficients m_l, m_0>0 and a monotone instantaneous nonlinear flux, suppose an equilibrated flux tau_k reproduces the exact applied load at t_k. Let sigma_h,k be the candidate discrete constitutive flux, R_k >= ||tau_k-sigma_h,k||_L2 a certified flux residual norm, and d_k an upper bound on the defect incurred by interpolating the exact continuous history in the generating constitutive law. With identical zero initial states, subtract the weak equations, test with u(t_k)-u_h,k, and expand the causal convolution in nodal errors. Strong monotonicity from m_0 times the gradient term and monotonicity of the nonlinear flux yield
+
+    m_0 E_k <= R_k + d_k + sum_{i=1}^{k-1} (m_{k-i-1}-m_{k-i}) E_i.
+
+Use upper bounds recursively and a positive lower bound for m_0. For the linear memory part d_k may be bounded by its finite physical mass times the interpolation error because the error is zero at the sampling endpoint; the nonlinear instantaneous term has no interpolation defect at a sample. This supplies a possible computable node estimator if the generating law, equilibrated flux, regularity, and certified integration are available. It does not solve the inverse problem of constructing such fluxes or estimating regularity for unknown experimental materials. The present code uses exact manufactured projected histories instead of claiming this general residual estimator has been implemented.
+
+## A3. Manufactured FE verification
+
+Domain (0,1)^2, homogeneous Dirichlet boundary. Exact displacement u=t^2 phi, phi=x(1-x)y(1-y). Original generating kernel 1+0.5 exp(-0.3 t)+exp(-2 t), with additional gamma |grad u|^2 grad u, gamma=0 or 20. This preserves the original nonlinear test and adds a compatible control. The forward generator is the original Q1 FE Newton solver, modified only to return histories and allow gamma=0. It uses the exact manufactured body load via weak flux integration. Its floating-point solutions are candidates, not themselves interval-enclosed PDE solves. For certification, their stored binary64 nodal values are interpreted exactly as rationals. A known manufactured exact solution supplies the error of the candidate; forward Newton accuracy is not needed for validity of the transfer bound.
+
+The fixed virtual fields v1=phi and v2=phi(x-1/2)^2 vanish on the boundary. Normalize by a_i=integral grad phi dot grad v_i: a1=1/45, a2=1/1050. Then exact projected history is t^2 in both rows. Exact nonlinear projection coefficients b_i=integral |grad phi|^2 grad phi dot grad v_i/a_i are 3/98 and 10/231. The physical cap for the single isotropic candidate spectral family is W=4. Exact applied normalized observations are y_i(t)=c(t)+gamma b_i t^6, where c(t) is the convolution of the original kernel with 2t. Positive exponential series and rational tail bounds enclose c(t). For terminal-only observations the entire continuum response class is {(a,a): 0<=a<=4}: nonnegative ramp, maximum response per mass at rate zero, and any point on the segment obtained with an equilibrium atom. The midpoint of the two targets lies inside [0,4]. Therefore D_cont=gamma|b1-b2|/2, exactly 0 for gamma=0 and 205/1617 for gamma=20. No exact optimum is asserted for the four-time system (times 1/4,1/2,3/4,1).
+
+FE projection integrals use integration by parts against the polynomial -Delta v_i and exact hat moments. An independently coded tensor-product Boole rule integrates the gradient products exactly (polynomial degree <=5 in each coordinate); it agrees exactly on all 12 stored FE histories. The approximate history is linear between time nodes. The projection error e_i(s)=s^2 minus a piecewise-linear rational function; endpoints and the stationary point of each quadratic piece supply exact extrema. The lag bound is consequently exact as an envelope, though conservative as an upper bound on the exponential average. The assembly allowance encloses exact rational-to-binary conversion and the target interval. The existing physical-cap solver encloses its lattice rounding and support maxima; the independent replay recomputes feasible residuals on the unrounded rational matrix and re-encloses dual supports with a different partition (same established support formula). No full independent solver implementation is claimed.
+
+Numerical gap target = 1e-7. Constitutive decision tolerance = 0.1 on these specifically normalized probes (illustrative, not a material uncertainty or the tolerance of prior examples). 12 histories at six mesh/time combinations and two generators, 24 optimization problems. All 24 attained the numerical gap. All 12 terminal continuum intervals enclose the analytic exact discrepancy. All 24 saved intervals passed independent replay; 8 corrected decisions are decisive and 16 remain unresolved. At 4x4 the compatible generator is falsely rejected by discrete-only analysis at both time resolutions and both observation schedules; the continuum correction prevents those four false rejections. On 24x24 with 16 intervals both generators are correctly resolved under both observation schedules. The lag bound reduces the original conservative transfer allowance by 22.05–49.97% in these cases.
+
+### Literature positioning
+
+Strict error estimation and space-time Galerkin error control for hereditary viscoelasticity are established. Relevant studies include the 2004 CMAME article “A posteriori error estimates for space–time finite element approximation of quasistatic hereditary linear viscoelasticity problems” (https://www.sciencedirect.com/science/article/pii/S0045782504002579), and Chamoin and Ladevèze, “A non-intrusive method for the calculation of strict and efficient bounds of calculated outputs of interest in linear viscoelasticity problems,” CMAME 2008, doi:10.1016/j.cma.2007.09.021. The contribution investigated here is the transfer of verified continuous-spectrum discrimination intervals to exact fixed continuum observations, using a physical-cap-weighted lag envelope. It is not a claim of novelty for viscoelastic a posteriori estimation itself or an exhaustive novelty clearance.

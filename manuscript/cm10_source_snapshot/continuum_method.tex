@@ -1,0 +1,68 @@
+\subsection{Transfer to exact continuum observation functionals}\label{sec:transfer}
+The preceding bounds certify a finite observation array. Even an exact solution of the discrete optimization cannot prevent a constitutive decision being altered by approximation of the deformation history. We therefore distinguish the discrete discrepancy $D_h$ from $D_c$, defined by evaluating the \emph{same} finite collection of normalized mechanical functionals at the same times on the exact continuum kinematics. This does not replace certification of every continuum equilibrium equation. Throughout this subsection the admissible positive measures, physical caps, tensor directions and initial conditions are shared by both problems.
+\begin{theorem}[Rate-uniform continuum transfer]\label{th:transfer}
+Suppose $\|y-y_h\|_\infty\le\delta_y$ and $\sup_{\lambda\ge0}\|H_j(\lambda)-H_{j,h}(\lambda)\|_\infty\le\delta_j$ for every family $j$. Then, with $\eta=\delta_y+\sum_j W_j\delta_j$,
+\begin{equation}
+ |D_c-D_h|\le\eta,\qquad D_c\in[\pos{L-\eta},U+\eta]
+ \label{eq:transfer}
+\end{equation}
+for every verified discrete interval $[L,U]$. Its conservative width is bounded by $U-L+2\eta$.
+\end{theorem}
+\begin{proof}
+For any common feasible spectrum the difference of the two mechanical residual vectors has infinity norm at most $\delta_y+\sum_j W_j\delta_j$, by the triangle inequality and the bounds on physical mass. Reverse triangle inequality bounds the difference of the two objective values. Taking the infima in both directions proves the first assertion; the second follows by combining it with the verified discrete bounds and nonnegativity of discrepancy.
+\end{proof}
+This argument depends on physical mass bounds and cannot be transferred without modification to the uncapped signed or positive classes. Assembly or rounding allowances must be counted once, either in the interval for $D_h$ or in $\eta$.
+
+Let $p_{ij}(t)$ and $p_{ij,h}(t)$ denote the exact and approximate projections of the strain history through the fixed normalized functional corresponding to observation $i$ and tensor direction $j$. Write $e_{ij}=p_{ij}-p_{ij,h}$. For absolutely continuous histories, integration by parts yields the hereditary error at $t=t_i$:
+\begin{equation}
+ E_{ij,\lambda}(t)=e^{-\lambda t}\{e_{ij}(t)-e_{ij}(0)\}
+ +\int_0^t\lambda e^{-\lambda(t-s)}\{e_{ij}(t)-e_{ij}(s)\}\dd s.
+\end{equation}
+The nonnegative weights have total mass one, including the limiting equilibrium case. Consequently
+\begin{equation}
+ \sup_{\lambda\ge0}\|H_j(\lambda)-H_{j,h}(\lambda)\|_\infty\le \max_i\max_{0\le s\le t_i}|e_{ij}(t_i)-e_{ij}(s)|=: \delta_j
+ \label{eq:lag_transfer}
+\end{equation}
+is a valid choice of generator error allowance. This rate-uniform lag envelope does not deteriorate at arbitrarily large rates. The bound can be evaluated from exact error histories, or conservatively from intervals enclosing the projected histories.
+
+If $p_h$ is linear between mechanical time nodes, decompose $p-p_h=(p-I_tp)+(I_tp-p_h)$, with $I_t$ the nodal time interpolant. Assume observation times are time nodes and $\|p''_{ij}\|_{L^\infty}\le M_{ij}$. The first term vanishes at these nodes and is bounded elsewhere by $M_{ij}h_t^2/8$. For the second, its lag extrema occur at nodes. Writing $e_{ij,k}=p_{ij}(t_k)-p_{ij,h}(t_k)$ gives the computable enclosure, when the nodal errors themselves are enclosed,
+\begin{equation}
+ \eta\le \delta_y+\eta_{\rm node}+\eta_{\rm time},\quad
+ \eta_{\rm node}=\sum_j W_j\max_{i,k:t_k=t_i}\max_{l\le k}|e_{ij,k}-e_{ij,l}|,
+ \qquad \eta_{\rm time}=\sum_j W_j\max_i M_{ij}h_t^2/8.
+ \label{eq:split_transfer}
+\end{equation}
+The nodal term can contain spatial, time-integration and algebraic errors of the forward mechanical solution. It is not a pure spatial discretization estimator. Bounds on pure spatial interpolation and on the remaining forward error can be supplied separately, using the triangle inequality. The bound in (\ref{eq:lag_transfer}) may be sharper than this split.
+
+\subsection{Goal-specific mechanical error enclosure}\label{sec:goal}
+Strict goal-oriented finite element error estimation for viscoelasticity is an established subject \cite{r61,r40}. Here the quantity of interest is the complete projected history entering (\ref{eq:lag_transfer}), not a single terminal displacement or a fitted material parameter. An inexpensive construction is available for known, spatially separable linear generating laws. Let $V$ be a Hilbert displacement space, $a$ a symmetric continuous coercive bilinear form, $F_t\in V^*$ the known applied load and $k(t)=k_\infty+\sum_m c_m e^{-r_mt}$, with $k_\infty>0$, $c_m\ge0$, $r_m>0$, the known generating relaxation kernel. The relaxed quasistatic state satisfies
+\begin{equation}
+ \int_0^t k(t-s)a(\dot u(s),v)\dd s=F_t(v),\qquad v\in V.
+\end{equation}
+For a bounded linear goal $\ell\in V^*$, choose $z\in V$ such that $a(v,z)=\ell(v)$ for all $v$. Then $p(t)=\ell(u(t))$ obeys the scalar equation
+\begin{equation}
+ \int_0^t k(t-s)\dot p(s)\dd s=f(t),\qquad f(t)=F_t(z).
+ \label{eq:goal_volterra}
+\end{equation}
+If an approximate goal solution $z_h$ is available with a certified energy error $E_z$, enclose $f(t)$ around $F_t(z_h)$ by $\|F_t\|_{a^*}E_z$, where $\|\cdot\|_{a^*}$ is the dual of $\sqrt{a(v,v)}$. The same construction applies to load derivatives when their dual norms are known. Thus a general certified goal solve can provide scalar load intervals, without requiring exact nodal displacement errors. We implement the case of exact polynomial goal solutions below.
+
+Assume $p(0)=0$, $f(0)=f'(0)=0$, $f\in C^2$ and $p\in C^2$. Differentiating (\ref{eq:goal_volterra}) twice, using $p'(0)=0$, and the bound $\int_0^t|k'(t-s)|\dd s\le k(0)-k_\infty$, gives
+\begin{equation}
+ \|p''\|_{L^\infty}\le\|f''\|_{L^\infty}/k_\infty=:M_p.
+\end{equation}
+Use an auxiliary uniform time grid of spacing $h_a$ containing the original mechanical nodes, and let $m_l=h_a^{-1}\int_{lh_a}^{(l+1)h_a} k(s)\dd s$. Replacing the exact $p$ by its auxiliary interpolant changes the convolution at a node by at most $d=(k(0)-k_\infty)M_ph_a^2/8$. This follows by integration by parts because the interpolation error vanishes at both integration endpoints. The exact projected nodal values satisfy
+\begin{equation}
+ m_0p_k\in f(t_k)+\sum_{i=1}^{k-1}(m_{k-i-1}-m_{k-i})p_i+[-d,d].
+ \label{eq:goal_recur}
+\end{equation}
+The interval recurrence uses positive lower bounds on $m_0$ and interval arithmetic on all load values and coefficients. Between auxiliary nodes the exact projection differs from its interpolant by at most $M_ph_a^2/8$. Since the original approximate projection is piecewise linear on this finer grid, the errors at the auxiliary nodes plus this last allowance enclose the entire lag range. Multiplication by the \emph{candidate} physical caps, not the generating moduli, yields the transfer allowance. The known-law goal equation is an error-estimation mechanism for manufactured or otherwise independently specified mechanical problems; it does not identify an unknown law from experimental data. General heterogeneous nonseparable kernels and nonlinear generating mechanics require other verified goal or residual estimates. The general transfer theorem remains applicable whenever those estimates are available.
+
+\subsection{Outer refinement and convergence}\label{sec:outer}
+Let $\tau_c>0$ be a continuum-width target and $\ep$ the constitutive decision threshold, independent of the numerical inner gap target. Each outer step computes a discrete verified interval with the inner algorithm of Table~\ref{tab:algo}, obtains mechanical and interpolation allowances, and transfers the interval via (\ref{eq:transfer}). The conservative width combines the observation, master and spectral defects with twice the transfer allowance. The tested controller doubles the spatial resolution when the nodal allowance dominates and otherwise doubles the temporal resolution; the inner algorithm handles spectral and master accuracy. It returns the verified interval if a budget or precision limit is encountered. The following guarantee concerns a safeguarded controller, not arbitrary dominance-based refinement.
+\begin{theorem}[Conditional interval convergence and decision stability]\label{th:outer}
+Consider fixed normalized continuum functionals and finite physical caps. Suppose a family of approximations admits valid computable allowances $\eta(h,h_t)$ tending to zero along every sequence $h,h_t\to0$; and for every such approximation the verified inner gap can be made arbitrarily small, including all assembly and arithmetic allowances. Assume a refinement schedule that, in the absence of stopping or a resource limit, forces both $h,h_t\to0$ and the verified inner gap to zero. Then the transferred intervals converge to $D_c$. For any positive width target the algorithm eventually obtains an interval no wider than that target. If $D_c\ne\ep$, continued refinement eventually determines the correct constitutive decision.
+\end{theorem}
+\begin{proof}
+By Theorem~\ref{th:transfer}, each interval contains the same $D_c$ and its width is no larger than the verified inner gap plus $2\eta$. Both terms tend to zero by the assumptions. Hence both endpoints converge to $D_c$. For a strictly separated decision the margin $|D_c-\ep|$ is positive; an interval containing $D_c$ and narrower than that margin lies entirely on the appropriate side of the threshold. The width assertion follows directly from convergence to zero.
+\end{proof}
+A possible fairness safeguard is to force both mechanical resolutions to be refined and the inner target to decrease at regular outer-step intervals, unless a requested stopping criterion is already met. Monotonicity of individual error components is not required. Error-budget dominance alone need not enforce these conditions when spatial and temporal errors interact. At equality $D_c=\ep$, an incompatible decision is impossible, but the upper endpoint need not reach the threshold in finitely many steps. A width-based stopping rule can therefore return an unresolved result; a rule that insists on a decisive result has no general finite termination guarantee at equality. The theorem presumes estimator reduction and sufficient arithmetic precision rather than establishing them for arbitrary continuum problems.

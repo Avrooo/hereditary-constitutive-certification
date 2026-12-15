@@ -1,0 +1,83 @@
+{
+  "archives": [
+    {
+      "archive": "cm04_core_reproducibility.zip",
+      "sha256": "e756f33bd34182bdaa04adb021caf4bfe3ec1078170e36ead4d17030ce655ee7",
+      "destination": "research/legacy/cm04_core_reproducibility",
+      "members": 36
+    },
+    {
+      "archive": "cm04_2_reproducibility.zip",
+      "sha256": "de043c92552c20fe75a1ac3a34bc1fdb6b8dbdc08bb9958c3344dc65834dac26",
+      "destination": "research/legacy/cm04_2_reproducibility",
+      "members": 23
+    },
+    {
+      "archive": "cm04_3_reproducibility.zip",
+      "sha256": "fe1f73376f07d1b27560cd599e07b62583a796cdbbf724eb7a62a81fb57f0494",
+      "destination": "research/legacy/cm04_3_reproducibility",
+      "members": 40
+    },
+    {
+      "archive": "cm04_4_reproducibility.zip",
+      "sha256": "7943f6f784b50bdfb17551dad090d1526f262009e70397d7b11491cc103f5086",
+      "destination": "research/legacy/cm04_4_reproducibility",
+      "members": 53
+    },
+    {
+      "archive": "cm04_5_reproducibility.zip",
+      "sha256": "5cffea16c087b0c56e405c930a86f8542085bbccbcbfa1f70765d08bcb5dd03a",
+      "destination": "research/legacy/cm04_5_reproducibility",
+      "members": 32
+    },
+    {
+      "archive": "cm05_reproducibility.zip",
+      "sha256": "4b789b8c96b46a341e01cdb777c010031a8330426526daa0212c20c8993d65a5",
+      "destination": "research/legacy/cm05_reproducibility",
+      "members": 30
+    },
+    {
+      "archive": "cm05_2_reproducibility.zip",
+      "sha256": "65c8d2481c2f259b2bb812e09aeafd64ad83fd5480ba71a9ccedf3db49fdc138",
+      "destination": "research/legacy/cm05_2_reproducibility",
+      "members": 37
+    },
+    {
+      "archive": "CMAME_V3_Independent_Pilot.zip",
+      "sha256": "a4b5e670ec3e441802217adb83ade8da090d740defe2501bffd9ba31dfa35740",
+      "destination": "research",
+      "members": 6
+    },
+    {
+      "archive": "CMAME_V3_A2_B2_C1_Reproducibility.zip",
+      "sha256": "54c8024a2313294e145960c33ad8ee1805fadc69c891d1f320e46ef58eb88231",
+      "destination": "research/v3_stage2",
+      "members": 45
+    },
+    {
+      "archive": "CMAME_V3_C2_D1_D3_E1_Reproducibility.zip",
+      "sha256": "7c870aa7586e57323d2aa8534cc57c6e60dab53b5432577d99fd641c88e5f580",
+      "destination": "research",
+      "members": 60
+    },
+    {
+      "archive": "CMAME_V3_E2_F1_F2_Reproducibility.zip",
+      "sha256": "1e3c3dd8226d70161bcd77dd4647044db2ad0501ca01a51f06627dac12c165e3",
+      "destination": "research",
+      "members": 51
+    },
+    {
+      "archive": "CMAME_Experimental_Raw_Data_Replay.zip",
+      "sha256": "caf0bed4ba6d6c568becb423ec04b4d35c43e94607bba82079417c29be89404e",
+      "destination": "experimental",
+      "members": 15
+    },
+    {
+      "archive": "CMAME_NIST_Synchronized_Replay.zip",
+      "sha256": "df3a292856ec66a5a7f687df6326a67b8d6e184295cb60068cd6c67e1404cc7b",
+      "destination": "experimental",
+      "members": 12
+    }
+  ],
+  "dependency_conflicts": []
+}

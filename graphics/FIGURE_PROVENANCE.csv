@@ -1,0 +1,17 @@
+Final figure,File stem,Inputs (relative to inputs/),Scientific provenance and display decisions,PNG width px,PNG height px,Renderer
+1,CMAME_Overview,V4/V5 method + v3_stage3/cluster_refit.json,Actual paired bounds; nested sets and workflow schematic; no dimensional physical claims.,4109,4371,Matplotlib
+2,geometry,q1.py,Archived Q1 setup at n=12 and its displacement control points; reference geometry.,4300,1690,Matplotlib
+3,strain_fields,"field_{hole,notch}_{linear,nonlinear}.npz; tri_reconstructed_*.npz",Recovered histories; constant-strain triangles; step 3/9 of 10; signed difference; see triangle_recovery.json and rendering_parameters_2d.json.,4423,3727,Matplotlib
+4,two_dim,v3_stage3/ablation.json,Joint method; 14 planar systems; separate upper/lower endpoints; gap target and decision tolerance labeled.,4210,2410,Matplotlib
+5,frontier,v3_frontier_summary.csv,"16 certified intervals, paired by benchmark at two tolerances.",3625,2023,Matplotlib
+6,cluster,v3_stage3/cluster_refit.json,Eight compatible cases; restricted lower versus continuous upper bounds.,3625,2038,Matplotlib
+7,E_scalability,v3_stage3/scalability_summary.csv; v3_stage3/warm.json,"Successful runs; FE assembly plus combined solver/verification timings; recorded nominal gaps, no interpolated convergence.",4255,3175,Matplotlib
+8,C_3D_geometry_loading,v3_stage4/hex_4_0_0.npz; v3_stage4/hex_8_1_0.npz,"VTK orthographic, original hex mesh and phase mask, unit cube, shared archived load; arrows schematic direction only.",4608,3035,VTK + Matplotlib labels
+9,new_3D_strain_fields,"v3_stage4/hex_8_{0,1}_{0,1200}.npz","Element-center Q1 derivatives at step 10/12, displacement 0.055; cutaway z<0.5; shared sequential limits over positive pair ranges, independent absolute-difference limits.",4519,3421,VTK + Matplotlib labels
+10,D_spatial_dual_certificates,"v3_stage4/hex_{4,8}_{0,1}_1200.npz; hex_results.json; certificate_weight_summary.csv (all in v3_stage4)","VTK; actual nonzero aggregated nodal weights, reaction included in denominator; known phase geometry.",4106,3610,VTK + Matplotlib labels
+11,F_observation_subsets,v3_stage4/diagnostic_summary.csv,"32 archived decisions; upper/lower decisive endpoints, epsilon=1e-5.",3742,2319,Matplotlib
+12,uncertainty,v3_stage4/uncertainty_summary.csv,Actual lower bounds and decision counts; zero markers at explicitly labeled floor.,4255,1870,Matplotlib
+13,G_elastomer_histories,experimental_replay/elastomer_replay.csv,Ten raw-data replay records; normalized cap 20; hypothetical uncertainty allowances.,4188,2260,Matplotlib
+14,H_synchronized_force_DIC,nist_replay_final/synchronization.csv; experimental_replay/nist_field_statistics.csv,36 synchronized observations; zero omitted on log axis; fitted stress converted to force using recorded cross-section.,4210,2545,Matplotlib
+15,nist_fields_replay,DIC_raw.zip; nist_replay_final/synchronization.csv,Common 3870 tracked points; exported axial strain epsilon_y in percent; frame 4/12/35; no interpolation.,3637,2770,Matplotlib
+Supplement,new_3D_strain_fields_mesh,"v3_stage4/hex_8_{0,1}_{0,1200}.npz","Same fields and limits as Fig. 9, optional mesh overlay.",4519,3421,VTK + Matplotlib labels

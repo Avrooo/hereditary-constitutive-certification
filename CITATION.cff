@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software release and the original experimental datasets where applicable."
+title: "Certified discrimination of hereditary constitutive models by error-controlled mechanical and spectral refinement: reproducibility software and data"
+type: software
+version: "2.0.0"
+authors:
+  - family-names: Avro
+    given-names: Sakib Shahrear
+    affiliation: Department of Aerospace and Mechanical Engineering, The University of Texas at El Paso
+keywords:
+  - computational mechanics
+  - hereditary viscoelasticity
+  - constitutive discrimination
+  - continuum error control
+  - adaptive refinement
+  - certificate verification

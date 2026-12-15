@@ -1,0 +1,33 @@
+{
+  "frames": 36,
+  "common_points": 3870,
+  "unfiltered_triangles": 7713,
+  "coordinate_range": [
+    8.394494027,
+    37.106563415,
+    0.5695649100000001
+  ],
+  "frame4": {
+    "frame": 4,
+    "export_time_s": 4.0,
+    "points": 3872,
+    "common_points": 3870,
+    "axial_p05_pct": 8.92920207955,
+    "axial_median_pct": 10.795999527,
+    "axial_p95_pct": 12.509939289499998,
+    "spread_pct_points": 3.580737209949998,
+    "median_axial_displacement_mm": 3.9404814244999997
+  },
+  "frame35": {
+    "frame": 35,
+    "export_time_s": 35.0,
+    "points": 3870,
+    "common_points": 3870,
+    "axial_p05_pct": 5.4020855189,
+    "axial_median_pct": 11.1002702715,
+    "axial_p95_pct": 14.99900097855,
+    "spread_pct_points": 9.59691545965,
+    "median_axial_displacement_mm": 4.135029554000001
+  },
+  "note": "DIC export time labels are not synchronized physical trigger times; no load-frame or mapping CSV supplied."
+}

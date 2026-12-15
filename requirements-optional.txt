@@ -1,0 +1,2 @@
+# Optional historical moment-cone and semidefinite comparisons; choose compatible versions.
+cvxpy

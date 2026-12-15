@@ -1,0 +1,72 @@
+[
+  {
+    "material": "Cheetah",
+    "exact_replay": true,
+    "breakpoints": 13919,
+    "extended_prefix_slope": "33965595547503/33333387957200",
+    "timing_lower": "0"
+  },
+  {
+    "material": "Dragon Skin 20",
+    "exact_replay": true,
+    "breakpoints": 2395,
+    "extended_prefix_slope": "9459699825943/10000016389520",
+    "timing_lower": "955131209094057678805341439966928014780023/4832882511234399410551549910000000000000000"
+  },
+  {
+    "material": "Dragon Skin 30",
+    "exact_replay": true,
+    "breakpoints": 2141,
+    "extended_prefix_slope": "45550074647894/50000081940605",
+    "timing_lower": "2629255764927900281535772570397/13366221495027509660777220469000"
+  },
+  {
+    "material": "Ecoflex 00-20",
+    "exact_replay": true,
+    "breakpoints": 2262,
+    "extended_prefix_slope": "8440013831757/10000016388338",
+    "timing_lower": "763260061459815536337440220541331949083349/3268349782763425673606814301100000000000000"
+  },
+  {
+    "material": "Ecoflex 00-30",
+    "exact_replay": true,
+    "breakpoints": 2077,
+    "extended_prefix_slope": "50949991968669/50000081952295",
+    "timing_lower": "13925928824113320468643855392209571677/59751097934631570900000000000000000000"
+  },
+  {
+    "material": "Ecoflex 00-50",
+    "exact_replay": true,
+    "breakpoints": 2136,
+    "extended_prefix_slope": "76239971351633/100000163892240",
+    "timing_lower": "81233372423251390576961875025142511/412984659107682615450249649800000000"
+  },
+  {
+    "material": "Filaflex 60A",
+    "exact_replay": true,
+    "breakpoints": 5437,
+    "extended_prefix_slope": "85746211219817/100000163888750",
+    "timing_lower": "0"
+  },
+  {
+    "material": "FsCO-BMI689",
+    "exact_replay": true,
+    "breakpoints": 1981,
+    "extended_prefix_slope": "97500159790237/100000163887430",
+    "timing_lower": "118811893076173735088916719461988513183567027/574255920647849988499457500248750000000000000"
+  },
+  {
+    "material": "Mold Max 14NV",
+    "exact_replay": true,
+    "breakpoints": 2323,
+    "extended_prefix_slope": "102997094931791/100000163887400",
+    "timing_lower": "5571634923482738200909114464723/28086293981433767950562314945000"
+  },
+  {
+    "material": "Mold Star 30",
+    "exact_replay": true,
+    "breakpoints": 2218,
+    "extended_prefix_slope": "24925040850679/25000040973600",
+    "timing_lower": "6095991059215019191878832753/29062547631810000000000000000"
+  }
+]

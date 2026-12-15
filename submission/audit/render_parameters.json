@@ -1,0 +1,111 @@
+{
+  "figure3": {
+    "hole": {
+      "pair_limits": [
+        0.004848282173842089,
+        0.07870252657666088
+      ],
+      "difference_limits": [
+        -0.006151534035637701,
+        0.006151534035637701
+      ],
+      "step": 3
+    },
+    "notch": {
+      "pair_limits": [
+        0.006475722650352948,
+        0.057653525063584586
+      ],
+      "difference_limits": [
+        -0.002118783086153035,
+        0.002118783086153035
+      ],
+      "step": 9
+    }
+  },
+  "figure9": {
+    "VTK": "9.6.2",
+    "camera": {
+      "direction": [
+        0.502854798040964,
+        -0.6931241810834908,
+        0.5164454682582873
+      ],
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "projection": "orthographic",
+      "render_resolution": [
+        1800,
+        1300
+      ],
+      "antialiasing": "FXAA + depth peeling",
+      "geometry_scale": 0.82,
+      "field_scale": 0.56,
+      "certificate_scale": 0.78,
+      "field_render_resolution": [
+        1850,
+        1280
+      ],
+      "scene_lights": [
+        [
+          4,
+          -5.5,
+          4.8,
+          1.0
+        ],
+        [
+          -2.8,
+          3.4,
+          5.6,
+          0.72
+        ],
+        [
+          0,
+          0,
+          7.5,
+          0.4
+        ]
+      ]
+    },
+    "strain": {
+      "0": {
+        "index": 10,
+        "normalized_time": 0.8333333333333334,
+        "displacement": 0.055,
+        "field": "epsilon_xx",
+        "shared_pair_limits": [
+          0.03596124755455092,
+          0.07678636741182197
+        ],
+        "pair_colormap": "turbo",
+        "difference_limits": [
+          0,
+          0.005446234093572727
+        ],
+        "cutaway": "cell centers z<0.5",
+        "cell_centered": true
+      },
+      "1": {
+        "index": 10,
+        "normalized_time": 0.8333333333333334,
+        "displacement": 0.055,
+        "field": "gamma_xy",
+        "shared_pair_limits": [
+          0.011679253185900407,
+          0.05305112221108909
+        ],
+        "pair_colormap": "turbo",
+        "difference_limits": [
+          0,
+          0.00236059209884569
+        ],
+        "cutaway": "cell centers z<0.5",
+        "cell_centered": true
+      }
+    },
+    "weights": {}
+  }
+}

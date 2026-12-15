@@ -1,0 +1,34 @@
+{
+  "title": "Certified discrimination of hereditary constitutive models by error-controlled mechanical and spectral refinement: reproducibility software and data",
+  "description": "<p>Research software and derived numerical data for certified discrimination of hereditary constitutive models by error-controlled mechanical and spectral refinement. Includes physical all-rate certification, finite element generators, numerical certificates, continuum error transfer, adaptive refinement, goal-oriented estimation, spatial antiplane MECR comparisons, experimental replay and scientific visualization.</p><p>The author-supplied submission PDF is preserved unchanged. The preceding editable LaTeX snapshot is separately identified. Original third-party raw measurements are referenced by their own dataset DOIs and are not redistributed. No journal acceptance or publication is claimed.</p>",
+  "creators": [
+    {
+      "name": "Avro, Sakib Shahrear",
+      "affiliation": "Department of Aerospace and Mechanical Engineering, The University of Texas at El Paso"
+    }
+  ],
+  "upload_type": "software",
+  "version": "2.0.0",
+  "keywords": [
+    "computational mechanics",
+    "hereditary viscoelasticity",
+    "constitutive model discrimination",
+    "finite element method",
+    "continuous relaxation spectra",
+    "reproducibility",
+    "continuum error control",
+    "adaptive refinement"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.14983287",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.18434/mds2-3795",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
